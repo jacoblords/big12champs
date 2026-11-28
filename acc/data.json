@@ -49,14 +49,14 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T21:11Z",
+ "fetchedAt": "2026-11-28T21:15Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T17:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T21:11Z",
+  "checkedAt": "2026-11-28T21:15Z",
   "nextResultCheck": "2026-11-28T23:00Z",
-  "updatedAt": "2026-11-28T21:11Z",
+  "updatedAt": "2026-11-28T21:15Z",
   "espnCalls": 5,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
@@ -14909,14 +14909,22 @@
      [
       1283,
       294
+     ],
+     [
+      1321,
+      280
+     ],
+     [
+      1332,
+      275
      ]
     ],
     "final": false,
-    "detail": "8:37 - 2nd",
+    "detail": "7:29 - 2nd",
     "homeScore": 0,
     "awayScore": 6,
     "state": "in",
-    "possession": "259"
+    "possession": "258"
    }
   },
   {
@@ -15167,14 +15175,34 @@
      [
       1405,
       598
+     ],
+     [
+      1405,
+      594
+     ],
+     [
+      1411,
+      582
+     ],
+     [
+      1453,
+      590
+     ],
+     [
+      1485,
+      614
+     ],
+     [
+      1521,
+      607
      ]
     ],
     "final": false,
-    "detail": "6:35 - 2nd",
+    "detail": "4:02 - 2nd",
     "homeScore": 7,
     "awayScore": 3,
     "state": "in",
-    "possession": null
+    "possession": "228"
    }
   },
   {
@@ -15300,6 +15328,10 @@
      ],
      [
       557,
+      990
+     ],
+     [
+      608,
       990
      ],
      [
@@ -15503,10 +15535,18 @@
      [
       868,
       660
+     ],
+     [
+      892,
+      655
+     ],
+     [
+      900,
+      654
      ]
     ],
     "final": false,
-    "detail": "0:32 - 1st",
+    "detail": "15:00 - 2nd",
     "homeScore": 0,
     "awayScore": 0,
     "state": "in",
@@ -15697,10 +15737,18 @@
      [
       900,
       208
+     ],
+     [
+      906,
+      226
+     ],
+     [
+      943,
+      216
      ]
     ],
     "final": false,
-    "detail": "End of 1st",
+    "detail": "14:17 - 2nd",
     "homeScore": 7,
     "awayScore": 10,
     "state": "in",

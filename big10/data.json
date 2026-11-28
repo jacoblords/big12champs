@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T21:11Z",
+ "fetchedAt": "2026-11-28T21:15Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T17:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T21:11Z",
+  "checkedAt": "2026-11-28T21:15Z",
   "nextResultCheck": "2026-11-28T23:30Z",
-  "updatedAt": "2026-11-28T21:11Z",
-  "espnCalls": 2,
+  "updatedAt": "2026-11-28T21:15Z",
+  "espnCalls": 3,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -14661,14 +14661,30 @@
      [
       762,
       220
+     ],
+     [
+      800,
+      217
+     ],
+     [
+      838,
+      201
+     ],
+     [
+      882,
+      168
+     ],
+     [
+      887,
+      207
      ]
     ],
     "final": false,
-    "detail": "1:40 - 1st",
-    "homeScore": 0,
+    "detail": "0:13 - 1st",
+    "homeScore": 3,
     "awayScore": 14,
     "state": "in",
-    "possession": "26"
+    "possession": null
    }
   },
   {
@@ -14855,10 +14871,22 @@
      [
       900,
       417
+     ],
+     [
+      908,
+      340
+     ],
+     [
+      948,
+      318
+     ],
+     [
+      967,
+      315
      ]
     ],
     "final": false,
-    "detail": "15:00 - 2nd",
+    "detail": "13:18 - 2nd",
     "homeScore": 10,
     "awayScore": 0,
     "state": "in",
@@ -14891,7 +14919,16 @@
    "spread": "MSU -2.5",
    "overUnder": 46.5,
    "venue": "SHI Stadium",
-   "city": "Piscataway, NJ"
+   "city": "Piscataway, NJ",
+   "wp": {
+    "pts": [],
+    "final": false,
+    "detail": "11/28 - 4:15 PM EST",
+    "homeScore": null,
+    "awayScore": null,
+    "state": "pre",
+    "possession": null
+   }
   },
   {
    "id": "401858538",

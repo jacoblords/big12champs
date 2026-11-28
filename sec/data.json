@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T21:11Z",
+ "fetchedAt": "2026-11-28T21:15Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T17:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T21:11Z",
+  "checkedAt": "2026-11-28T21:15Z",
   "nextResultCheck": "2026-11-28T23:10Z",
-  "updatedAt": "2026-11-28T21:11Z",
-  "espnCalls": 4,
+  "updatedAt": "2026-11-28T21:15Z",
+  "espnCalls": 3,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -14856,14 +14856,34 @@
      [
       1405,
       598
+     ],
+     [
+      1405,
+      594
+     ],
+     [
+      1411,
+      582
+     ],
+     [
+      1453,
+      590
+     ],
+     [
+      1485,
+      614
+     ],
+     [
+      1521,
+      607
      ]
     ],
     "final": false,
-    "detail": "6:35 - 2nd",
+    "detail": "4:02 - 2nd",
     "homeScore": 7,
     "awayScore": 3,
     "state": "in",
-    "possession": null
+    "possession": "228"
    }
   },
   {
@@ -14994,6 +15014,10 @@
      [
       608,
       990
+     ],
+     [
+      608,
+      990
      ]
     ],
     "final": false,
@@ -15030,7 +15054,16 @@
    "spread": "OU -1.5",
    "overUnder": 41.5,
    "venue": "Memorial Stadium",
-   "city": "Columbia, MO"
+   "city": "Columbia, MO",
+   "wp": {
+    "pts": [],
+    "final": false,
+    "detail": "11/28 - 4:15 PM EST",
+    "homeScore": null,
+    "awayScore": null,
+    "state": "pre",
+    "possession": null
+   }
   },
   {
    "id": "401856765",
