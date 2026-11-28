@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T20:31Z",
+ "fetchedAt": "2026-11-28T20:46Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T17:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T20:31Z",
+  "checkedAt": "2026-11-28T20:46Z",
   "nextResultCheck": "2026-11-28T23:30Z",
-  "updatedAt": "2026-11-28T20:31Z",
-  "espnCalls": 6,
+  "updatedAt": "2026-11-28T20:46Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -14533,13 +14533,54 @@
    "venue": "Rose Bowl",
    "city": "Pasadena, CA",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      6,
+      454
+     ],
+     [
+      35,
+      465
+     ],
+     [
+      67,
+      490
+     ],
+     [
+      86,
+      448
+     ],
+     [
+      121,
+      426
+     ],
+     [
+      160,
+      425
+     ],
+     [
+      201,
+      403
+     ],
+     [
+      233,
+      417
+     ],
+     [
+      240,
+      399
+     ],
+     [
+      274,
+      371
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 3:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
-    "possession": null
+    "detail": "10:26 - 1st",
+    "homeScore": 0,
+    "awayScore": 0,
+    "state": "in",
+    "possession": "30"
    }
   },
   {
@@ -14570,12 +14611,53 @@
    "venue": "SECU Stadium",
    "city": "College Park, MD",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      0,
+      192
+     ],
+     [
+      11,
+      227
+     ],
+     [
+      50,
+      228
+     ],
+     [
+      73,
+      218
+     ],
+     [
+      85,
+      278
+     ],
+     [
+      106,
+      260
+     ],
+     [
+      106,
+      259
+     ],
+     [
+      120,
+      303
+     ],
+     [
+      127,
+      296
+     ],
+     [
+      136,
+      298
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 3:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
+    "detail": "12:44 - 1st",
+    "homeScore": 7,
+    "awayScore": 0,
+    "state": "in",
     "possession": null
    }
   },

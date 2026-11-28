@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T20:31Z",
+ "fetchedAt": "2026-11-28T20:46Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T17:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T20:31Z",
+  "checkedAt": "2026-11-28T20:46Z",
   "nextResultCheck": "2026-11-28T23:00Z",
-  "updatedAt": "2026-11-28T20:31Z",
-  "espnCalls": 9,
+  "updatedAt": "2026-11-28T20:46Z",
+  "espnCalls": 5,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -14765,10 +14765,62 @@
      [
       445,
       433
+     ],
+     [
+      488,
+      448
+     ],
+     [
+      493,
+      466
+     ],
+     [
+      507,
+      467
+     ],
+     [
+      513,
+      455
+     ],
+     [
+      532,
+      440
+     ],
+     [
+      574,
+      405
+     ],
+     [
+      613,
+      378
+     ],
+     [
+      615,
+      362
+     ],
+     [
+      656,
+      328
+     ],
+     [
+      685,
+      302
+     ],
+     [
+      725,
+      311
+     ],
+     [
+      768,
+      275
+     ],
+     [
+      802,
+      312
      ]
     ],
     "final": false,
-    "detail": "7:35 - 1st",
+    "detail": "1:38 - 1st",
     "homeScore": 0,
     "awayScore": 3,
     "state": "in",
@@ -14875,10 +14927,78 @@
      [
       398,
       531
+     ],
+     [
+      428,
+      522
+     ],
+     [
+      470,
+      518
+     ],
+     [
+      506,
+      477
+     ],
+     [
+      511,
+      426
+     ],
+     [
+      519,
+      438
+     ],
+     [
+      557,
+      428
+     ],
+     [
+      586,
+      404
+     ],
+     [
+      620,
+      429
+     ],
+     [
+      654,
+      441
+     ],
+     [
+      700,
+      454
+     ],
+     [
+      734,
+      448
+     ],
+     [
+      740,
+      443
+     ],
+     [
+      773,
+      444
+     ],
+     [
+      818,
+      472
+     ],
+     [
+      854,
+      469
+     ],
+     [
+      890,
+      492
+     ],
+     [
+      900,
+      492
      ]
     ],
     "final": false,
-    "detail": "7:52 - 1st",
+    "detail": "End of 1st",
     "homeScore": 0,
     "awayScore": 0,
     "state": "in",
@@ -14915,10 +15035,10 @@
    "wp": {
     "pts": [],
     "final": false,
-    "detail": "11/28 - 3:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
+    "detail": "15:00 - 1st",
+    "homeScore": 0,
+    "awayScore": 0,
+    "state": "in",
     "possession": null
    }
   },
@@ -14950,13 +15070,70 @@
    "venue": "Allegacy Federal Credit Union Stadium",
    "city": "Winston-Salem, NC",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      0,
+      765
+     ],
+     [
+      5,
+      775
+     ],
+     [
+      15,
+      754
+     ],
+     [
+      28,
+      769
+     ],
+     [
+      62,
+      772
+     ],
+     [
+      98,
+      785
+     ],
+     [
+      104,
+      805
+     ],
+     [
+      113,
+      815
+     ],
+     [
+      141,
+      826
+     ],
+     [
+      163,
+      826
+     ],
+     [
+      196,
+      805
+     ],
+     [
+      238,
+      783
+     ],
+     [
+      243,
+      755
+     ],
+     [
+      243,
+      754
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 3:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
-    "possession": null
+    "detail": "10:57 - 1st",
+    "homeScore": 0,
+    "awayScore": 0,
+    "state": "in",
+    "possession": "150"
    }
   },
   {
@@ -14987,12 +15164,53 @@
    "venue": "Stanford Stadium",
    "city": "Stanford, CA",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      0,
+      200
+     ],
+     [
+      6,
+      214
+     ],
+     [
+      30,
+      223
+     ],
+     [
+      41,
+      200
+     ],
+     [
+      58,
+      186
+     ],
+     [
+      86,
+      150
+     ],
+     [
+      106,
+      158
+     ],
+     [
+      118,
+      136
+     ],
+     [
+      143,
+      125
+     ],
+     [
+      143,
+      128
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 3:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
+    "detail": "12:29 - 1st",
+    "homeScore": 0,
+    "awayScore": 7,
+    "state": "in",
     "possession": null
    }
   },
