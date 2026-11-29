@@ -49,16 +49,16 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T03:16Z",
+ "fetchedAt": "2026-11-29T03:27Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T08:31Z",
   "scheduleFields": 2,
   "fpiCheckedAt": "2026-11-29T02:31Z",
   "fpiRun": "2026-11-28T09:00Z",
   "cfpCheckedAt": "2026-11-29T02:31Z",
-  "checkedAt": "2026-11-29T03:16Z",
+  "checkedAt": "2026-11-29T03:27Z",
   "nextResultCheck": "2026-11-29T05:30Z",
-  "updatedAt": "2026-11-29T03:16Z",
+  "updatedAt": "2026-11-29T03:27Z",
   "espnCalls": 2,
   "wpRules": 2,
   "titleCheckedAt": "2026-11-28T17:49Z"
@@ -5229,11 +5229,59 @@
      [
       723,
       383
+     ],
+     [
+      761,
+      316
+     ],
+     [
+      780,
+      301
+     ],
+     [
+      819,
+      297
+     ],
+     [
+      857,
+      301
+     ],
+     [
+      857,
+      299
+     ],
+     [
+      865,
+      300
+     ],
+     [
+      884,
+      285
+     ],
+     [
+      884,
+      291
+     ],
+     [
+      900,
+      291
+     ],
+     [
+      900,
+      304
+     ],
+     [
+      900,
+      330
+     ],
+     [
+      900,
+      339
      ]
     ],
     "final": false,
-    "detail": "2:17 - 1st",
-    "homeScore": 0,
+    "detail": "14:37 - 2nd",
+    "homeScore": 3,
     "awayScore": 3,
     "state": "in",
     "possession": "328"
@@ -5267,13 +5315,70 @@
    "homeFBS": true,
    "awayFBS": true,
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      0,
+      496
+     ],
+     [
+      18,
+      530
+     ],
+     [
+      42,
+      536
+     ],
+     [
+      78,
+      537
+     ],
+     [
+      88,
+      537
+     ],
+     [
+      135,
+      539
+     ],
+     [
+      144,
+      534
+     ],
+     [
+      177,
+      534
+     ],
+     [
+      233,
+      576
+     ],
+     [
+      251,
+      560
+     ],
+     [
+      289,
+      541
+     ],
+     [
+      333,
+      510
+     ],
+     [
+      371,
+      479
+     ],
+     [
+      371,
+      477
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 10:00 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
-    "possession": null
+    "detail": "8:49 - 1st",
+    "homeScore": 0,
+    "awayScore": 0,
+    "state": "in",
+    "possession": "204"
    }
   }
  ],
