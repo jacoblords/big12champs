@@ -53,6 +53,8 @@ jobs:
       FORCE: ${{ (github.event_name != 'schedule' && github.event.inputs.force != 'false' || github.event.inputs.restore != '') && '--force-build' || '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: true  # vendor/cfb-kit: the shared game card and chart, inlined into the pages
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

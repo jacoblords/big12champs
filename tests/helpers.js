@@ -104,4 +104,11 @@ function finishOf(ctx, m) {
   };
 }
 
-module.exports = { reducedSeason, standingsTable, seeds, replayFinal, sampleSeason };
+// A page template with cfb-kit's shared UI inlined, as fetch_data.py's with_cfbui() does.
+function withCfbui(page) {
+  const ui = path.join(__dirname, "..", "vendor", "cfb-kit", "ui");
+  return page.replace("/*__CFBUI_CSS__*/", () => fs.readFileSync(path.join(ui, "cfb-ui.css"), "utf8"))
+    .replace("/*__CFBUI__*/", () => fs.readFileSync(path.join(ui, "cfb-ui.js"), "utf8"));
+}
+
+module.exports = { reducedSeason, standingsTable, seeds, replayFinal, sampleSeason, withCfbui };

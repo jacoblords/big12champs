@@ -10,7 +10,8 @@ const path = require("path");
 const vm = require("vm");
 
 const root = path.join(__dirname, "..");
-const script = [...fs.readFileSync(path.join(root, "title.html"), "utf8").matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join("\n");
+const { withCfbui } = require("./helpers.js");
+const script = [...withCfbui(fs.readFileSync(path.join(root, "title.html"), "utf8")).matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]).join("\n");
 const fixture = JSON.parse(fs.readFileSync(path.join(__dirname, "fixtures", "season-2026-11-09.json"), "utf8"));
 const PNG = "data:image/png;base64,iVBORw0KGgo=";
 
