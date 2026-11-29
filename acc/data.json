@@ -49,14 +49,14 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T00:31Z",
+ "fetchedAt": "2026-11-29T00:46Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T00:31Z",
+  "checkedAt": "2026-11-29T00:46Z",
   "nextResultCheck": "2026-11-29T03:30Z",
-  "updatedAt": "2026-11-29T00:31Z",
+  "updatedAt": "2026-11-29T00:46Z",
   "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
@@ -17266,12 +17266,69 @@
    "venue": "California Memorial Stadium",
    "city": "Berkeley, CA",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      4,
+      219
+     ],
+     [
+      25,
+      222
+     ],
+     [
+      45,
+      222
+     ],
+     [
+      81,
+      247
+     ],
+     [
+      113,
+      273
+     ],
+     [
+      123,
+      265
+     ],
+     [
+      160,
+      288
+     ],
+     [
+      184,
+      286
+     ],
+     [
+      221,
+      273
+     ],
+     [
+      254,
+      340
+     ],
+     [
+      277,
+      326
+     ],
+     [
+      310,
+      315
+     ],
+     [
+      372,
+      284
+     ],
+     [
+      384,
+      286
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 7:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
+    "detail": "8:36 - 1st",
+    "homeScore": 3,
+    "awayScore": 0,
+    "state": "in",
     "possession": null
    }
   }
