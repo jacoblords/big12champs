@@ -54,10 +54,10 @@
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-29T05:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T05:31Z",
+  "checkedAt": "2026-11-29T05:46Z",
   "nextResultCheck": null,
   "updatedAt": "2026-11-29T04:46Z",
-  "espnCalls": 2,
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-29T02:31Z",
   "wpRules": 2,
@@ -17344,7 +17344,7 @@
     }
    ]
   },
-  "predAt": "2026-11-29T05:31Z"
+  "predAt": "2026-11-29T05:46Z"
  },
  "exact": {
   "key": "9ef92c4c8c8f78e5",
