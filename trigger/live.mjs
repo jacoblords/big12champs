@@ -35,6 +35,20 @@ export function inOrder(pts) {
   return keep.reverse().map((i) => pts[i]);
 }
 
+// The score after each scoring play: [seconds from kickoff, away, home], from 0-0, one entry per
+// change, in game order (a play ESPN files out of place keeps the time before it). Gameday Stakes
+// shows it as you scrub a chart; its fetch.py's score_track builds the same.
+export function scoreTrack(plays) {
+  const sc = [[0, 0, 0]];
+  for (const pl of plays || []) {
+    const a = parseInt(pl && pl.awayScore, 10), h = parseInt(pl && pl.homeScore, 10);
+    if (!Number.isInteger(a) || !Number.isInteger(h)) continue;
+    const last = sc[sc.length - 1];
+    if (a !== last[1] || h !== last[2]) sc.push([Math.max(playSeconds(pl), last[0]), a, h]);
+  }
+  return sc.slice(0, 100);
+}
+
 // ESPN's game summary, cut down to what a game card draws: the same shape fetch_data.py stores
 // as a game's "wp".
 export function slim(d) {
@@ -60,7 +74,7 @@ export function slim(d) {
   const num = (v) => (v == null || v === "" || !Number.isFinite(parseFloat(v)) ? null : Math.trunc(parseFloat(v)));
   // the team with the ball, while the game is on (ESPN marks neither between a score and the kickoff)
   const ball = stype.state === "in" ? (comp.competitors || []).find((c) => c.possession === true) : null;
-  return { pts, final: !!stype.completed, detail: stype.shortDetail || null, homeScore: num(score.home), awayScore: num(score.away),
+  return { pts, sc: scoreTrack(d.scoringPlays), final: !!stype.completed, detail: stype.shortDetail || null, homeScore: num(score.home), awayScore: num(score.away),
     state: stype.state || null, // ESPN's "pre", "in" or "post": a game can sit at "pre" past its kickoff time
     possession: ball && /^\d{1,12}$/.test(String(ball.id)) ? String(ball.id) : null };
 }
