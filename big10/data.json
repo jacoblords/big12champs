@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T04:20Z",
+ "fetchedAt": "2026-11-29T04:31Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T04:20Z",
-  "nextResultCheck": "2026-11-29T03:30Z",
-  "updatedAt": "2026-11-29T04:20Z",
-  "espnCalls": 2,
+  "checkedAt": "2026-11-29T04:31Z",
+  "nextResultCheck": null,
+  "updatedAt": "2026-11-29T04:31Z",
+  "espnCalls": 3,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-29T02:31Z",
   "wpRules": 2,
-  "titleCheckedAt": "2026-11-28T17:49Z"
+  "titleCheckedAt": "2026-11-29T04:31Z"
  },
  "calendar": [
   {
@@ -16625,13 +16625,13 @@
    "awayName": "WASH",
    "neutral": false,
    "confFlag": true,
-   "completed": false,
+   "completed": true,
    "canceled": false,
    "postponed": false,
-   "winner": null,
-   "homeScore": null,
-   "awayScore": null,
-   "pHome": 0.8737,
+   "winner": "264",
+   "homeScore": 27,
+   "awayScore": 33,
+   "pHome": null,
    "predAt": "2026-11-28T11:31Z",
    "conf": true,
    "homeFBS": true,
@@ -16649,60 +16649,56 @@
       874
      ],
      [
-      14,
-      870
+      55,
+      881
      ],
      [
       91,
       861
      ],
      [
-      100,
-      859
+      141,
+      852
      ],
      [
       190,
       829
      ],
      [
-      216,
-      823
+      252,
+      830
      ],
      [
       296,
       808
      ],
      [
-      332,
-      811
-     ],
-     [
-      411,
-      842
+      367,
+      828
      ],
      [
       415,
       829
      ],
      [
-      422,
-      819
+      415,
+      831
      ],
      [
       448,
       816
      ],
      [
-      489,
-      802
+      480,
+      800
      ],
      [
       495,
       808
      ],
      [
-      565,
-      824
+      524,
+      812
      ],
      [
       610,
@@ -16738,59 +16734,55 @@
      ],
      [
       903,
-      832
+      811
      ],
      [
       907,
       636
      ],
      [
-      926,
-      787
+      947,
+      815
      ],
      [
       988,
       779
      ],
      [
-      1000,
-      786
+      1009,
+      799
      ],
      [
       1049,
       708
      ],
      [
-      1049,
-      708
-     ],
-     [
-      1068,
-      675
+      1055,
+      693
      ],
      [
       1105,
       716
      ],
      [
-      1171,
-      667
+      1143,
+      678
      ],
      [
       1212,
       652
      ],
      [
-      1251,
-      632
+      1246,
+      648
      ],
      [
       1282,
       643
      ],
      [
-      1331,
-      595
+      1289,
+      649
      ],
      [
       1371,
@@ -16805,52 +16797,48 @@
       574
      ],
      [
-      1491,
-      608
+      1496,
+      568
      ],
      [
       1496,
       556
      ],
      [
-      1504,
-      566
+      1531,
+      588
      ],
      [
       1546,
       612
      ],
      [
-      1577,
-      584
-     ],
-     [
-      1646,
-      555
+      1613,
+      589
      ],
      [
       1682,
       594
      ],
      [
-      1686,
-      598
+      1682,
+      603
      ],
      [
       1693,
       583
      ],
      [
-      1734,
-      606
+      1714,
+      573
      ],
      [
       1745,
       586
      ],
      [
-      1761,
-      594
+      1750,
+      601
      ],
      [
       1768,
@@ -16885,15 +16873,15 @@
       771
      ],
      [
-      1942,
-      770
+      1951,
+      779
      ],
      [
       1983,
       621
      ],
      [
-      2041,
+      2061,
       736
      ],
      [
@@ -16901,44 +16889,40 @@
       710
      ],
      [
-      2147,
-      717
+      2182,
+      676
      ],
      [
       2219,
       654
      ],
      [
-      2256,
-      627
-     ],
-     [
-      2332,
-      588
+      2296,
+      604
      ],
      [
       2349,
       517
      ],
      [
-      2358,
-      514
+      2349,
+      515
      ],
      [
       2393,
       503
      ],
      [
-      2430,
-      449
+      2421,
+      432
      ],
      [
       2445,
       444
      ],
      [
-      2506,
-      440
+      2471,
+      448
      ],
      [
       2517,
@@ -16969,20 +16953,16 @@
       391
      ],
      [
-      2700,
-      384
-     ],
-     [
       2710,
-      102
+      130
      ],
      [
       2717,
       148
      ],
      [
-      2740,
-      148
+      2725,
+      162
      ],
      [
       2768,
@@ -16990,15 +16970,15 @@
      ],
      [
       2795,
-      95
+      71
      ],
      [
       2802,
       105
      ],
      [
-      2857,
-      119
+      2811,
+      116
      ],
      [
       2892,
@@ -17033,60 +17013,56 @@
       282
      ],
      [
-      3105,
-      281
+      3149,
+      322
      ],
      [
       3189,
       213
      ],
      [
-      3229,
-      217
+      3268,
+      274
      ],
      [
       3311,
       283
      ],
      [
-      3319,
-      272
+      3328,
+      305
      ],
      [
       3348,
       296
      ],
      [
-      3373,
-      381
-     ],
-     [
-      3402,
-      374
+      3383,
+      426
      ],
      [
       3411,
       440
      ],
      [
-      3448,
-      591
+      3428,
+      484
      ],
      [
       3469,
       598
      ],
      [
-      3531,
-      543
+      3494,
+      499
      ],
      [
       3531,
       542
      ],
      [
-      3548,
-      510
+      3536,
+      570
      ],
      [
       3561,
@@ -17122,15 +17098,57 @@
      ],
      [
       3720,
-      148
+      193
+     ],
+     [
+      3720,
+      551
+     ],
+     [
+      3840,
+      24
+     ],
+     [
+      3840,
+      0
+     ],
+     [
+      3840,
+      425
+     ],
+     [
+      3840,
+      331
+     ],
+     [
+      3840,
+      0
      ]
     ],
-    "final": false,
-    "detail": "OT",
+    "final": true,
+    "detail": "Final/2OT",
     "homeScore": 27,
-    "awayScore": 27,
-    "state": "in",
-    "possession": "264"
+    "awayScore": 33,
+    "state": "post",
+    "possession": null
+   },
+   "moved": {
+    "26": [
+     0.1263,
+     1
+    ],
+    "84": [
+     0.1263,
+     1
+    ],
+    "2294": [
+     0.8737,
+     0
+    ],
+    "2483": [
+     0.8737,
+     0
+    ]
    }
   }
  ],
@@ -17287,93 +17305,63 @@
   "leaders": {}
  },
  "exact": {
-  "key": "e84c247bad4def53",
-  "gameIds": [
-   "401858541"
-  ],
-  "games": 1,
+  "key": "9ef92c4c8c8f78e5",
+  "gameIds": [],
+  "games": 0,
   "budgetSec": 180,
-  "finishes": 2,
+  "finishes": 1,
   "elapsedSec": 0,
   "coinTossShare": 0,
   "teams": [
    {
     "id": "26",
-    "p": 0.12629999999999997,
+    "p": 1,
     "first": 0,
-    "pWinOut": 0.12629999999999997,
-    "clinched": false,
+    "pWinOut": 1,
+    "clinched": true,
     "eliminated": false,
-    "winOutGuaranteed": false,
+    "winOutGuaranteed": true,
     "best": {
      "mask": 0,
-     "prob": 0.12629999999999997
+     "prob": 1
     },
     "need": {
-     "games": 1,
+     "games": 0,
      "homeWins": 0,
-     "prob": 0.12629999999999997
+     "prob": 1
     },
-    "games": [
-     {
-      "pH": 0,
-      "pA": 1,
-      "needH": false,
-      "needA": true
-     }
-    ]
+    "games": []
    },
    {
     "id": "84",
-    "p": 0.12629999999999997,
-    "first": 0.12629999999999997,
-    "pWinOut": 0.12629999999999997,
-    "clinched": false,
+    "p": 1,
+    "first": 1,
+    "pWinOut": 1,
+    "clinched": true,
     "eliminated": false,
-    "winOutGuaranteed": false,
+    "winOutGuaranteed": true,
     "best": {
      "mask": 0,
-     "prob": 0.12629999999999997
+     "prob": 1
     },
     "need": {
-     "games": 1,
+     "games": 0,
      "homeWins": 0,
-     "prob": 0.12629999999999997
+     "prob": 1
     },
-    "games": [
-     {
-      "pH": 0,
-      "pA": 1,
-      "needH": false,
-      "needA": true
-     }
-    ]
+    "games": []
    },
    {
     "id": "2294",
-    "p": 0.8737,
+    "p": 0,
     "first": 0,
-    "pWinOut": 0.8737,
+    "pWinOut": 0,
     "clinched": false,
-    "eliminated": false,
+    "eliminated": true,
     "winOutGuaranteed": false,
-    "best": {
-     "mask": 1,
-     "prob": 0.8737
-    },
-    "need": {
-     "games": 1,
-     "homeWins": 1,
-     "prob": 0.8737
-    },
-    "games": [
-     {
-      "pH": 1,
-      "pA": 0,
-      "needH": true,
-      "needA": false
-     }
-    ]
+    "best": null,
+    "need": null,
+    "games": []
    },
    {
     "id": "30",
@@ -17385,40 +17373,19 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "2483",
-    "p": 0.8737,
-    "first": 0.8737,
-    "pWinOut": 1,
+    "p": 0,
+    "first": 0,
+    "pWinOut": 0,
     "clinched": false,
-    "eliminated": false,
-    "winOutGuaranteed": true,
-    "best": {
-     "mask": 1,
-     "prob": 0.8737
-    },
-    "need": {
-     "games": 1,
-     "homeWins": 1,
-     "prob": 0.8737
-    },
-    "games": [
-     {
-      "pH": 1,
-      "pA": 0,
-      "needH": true,
-      "needA": false
-     }
-    ]
+    "eliminated": true,
+    "winOutGuaranteed": false,
+    "best": null,
+    "need": null,
+    "games": []
    },
    {
     "id": "194",
@@ -17430,14 +17397,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "275",
@@ -17449,14 +17409,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "356",
@@ -17468,14 +17421,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "77",
@@ -17487,14 +17433,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "135",
@@ -17506,14 +17445,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "213",
@@ -17525,14 +17457,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "264",
@@ -17544,14 +17469,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "130",
@@ -17563,14 +17481,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "158",
@@ -17582,14 +17493,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "2509",
@@ -17601,14 +17505,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "120",
@@ -17620,14 +17517,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "127",
@@ -17639,14 +17529,7 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    },
    {
     "id": "164",
@@ -17658,16 +17541,9 @@
     "winOutGuaranteed": false,
     "best": null,
     "need": null,
-    "games": [
-     {
-      "pH": 0,
-      "pA": 0,
-      "needH": false,
-      "needA": false
-     }
-    ]
+    "games": []
    }
   ],
-  "computedAt": "2026-11-29T03:27Z"
+  "computedAt": "2026-11-29T04:31Z"
  }
 }

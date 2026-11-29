@@ -49,16 +49,16 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T04:20Z",
+ "fetchedAt": "2026-11-29T04:31Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T08:31Z",
   "scheduleFields": 2,
   "fpiCheckedAt": "2026-11-29T02:31Z",
   "fpiRun": "2026-11-28T09:00Z",
   "cfpCheckedAt": "2026-11-29T02:31Z",
-  "checkedAt": "2026-11-29T04:20Z",
+  "checkedAt": "2026-11-29T04:31Z",
   "nextResultCheck": "2026-11-29T05:30Z",
-  "updatedAt": "2026-11-29T04:20Z",
+  "updatedAt": "2026-11-29T04:31Z",
   "espnCalls": 2,
   "wpRules": 2,
   "titleCheckedAt": "2026-11-28T17:49Z"
@@ -5485,14 +5485,22 @@
      [
       1799,
       235
+     ],
+     [
+      1799,
+      305
+     ],
+     [
+      1799,
+      436
      ]
     ],
     "final": false,
-    "detail": "0:01 - 2nd",
-    "homeScore": 6,
+    "detail": "Halftime",
+    "homeScore": 13,
     "awayScore": 10,
     "state": "in",
-    "possession": "328"
+    "possession": null
    }
   },
   {
@@ -5767,14 +5775,46 @@
      [
       1512,
       298
+     ],
+     [
+      1529,
+      296
+     ],
+     [
+      1564,
+      297
+     ],
+     [
+      1602,
+      265
+     ],
+     [
+      1645,
+      273
+     ],
+     [
+      1680,
+      273
+     ],
+     [
+      1687,
+      280
+     ],
+     [
+      1696,
+      282
+     ],
+     [
+      1704,
+      266
      ]
     ],
     "final": false,
-    "detail": "4:45 - 2nd",
+    "detail": "1:28 - 2nd",
     "homeScore": 7,
     "awayScore": 14,
     "state": "in",
-    "possession": null
+    "possession": "278"
    }
   }
  ],
