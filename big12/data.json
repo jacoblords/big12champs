@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T11:01Z",
+ "fetchedAt": "2026-11-29T18:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-29T17:01Z",
   "fpiCheckedAt": "2026-11-29T11:01Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-29T17:01Z",
+  "checkedAt": "2026-11-29T18:01Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-11-29T11:01Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-11-29T18:01Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-29T14:31Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-11-28T17:49Z"
+  "titleCheckedAt": "2026-11-29T18:01Z"
  },
  "calendar": [
   {
@@ -16717,7 +16717,7 @@
   "timeValid": true,
   "tv": "ABC",
   "spread": "UTAH -2.5",
-  "overUnder": 59.5,
+  "overUnder": 60.5,
   "venue": "AT&T Stadium",
   "city": "Arlington, TX",
   "name": "Edward Jones Big 12 Championship",

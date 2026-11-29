@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T11:31Z",
+ "fetchedAt": "2026-11-29T18:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-29T17:01Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-29T17:01Z",
+  "checkedAt": "2026-11-29T18:01Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-11-29T11:31Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-11-29T18:01Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-29T14:31Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-11-28T17:49Z"
+  "titleCheckedAt": "2026-11-29T18:01Z"
  },
  "calendar": [
   {
@@ -19345,19 +19345,39 @@
   "awayScore": null,
   "timeValid": true,
   "tv": "ABC",
-  "spread": "MIA -2.5",
-  "overUnder": 57.5,
+  "spread": "MIA -3",
+  "overUnder": 58.5,
   "venue": "Bank of America Stadium",
   "city": "Charlotte, NC",
   "name": "ACC Championship",
   "tbd": false,
   "leaders": {
+   "2390": [
+    {
+     "cat": "Passing",
+     "name": "Darian Mensah",
+     "pos": "QB",
+     "line": "296/394, 3748 YDS, 34 TD, 4 INT"
+    },
+    {
+     "cat": "Rushing",
+     "name": "Mark Fletcher Jr.",
+     "pos": "RB",
+     "line": "140 CAR, 652 YDS, 13 TD"
+    },
+    {
+     "cat": "Receiving",
+     "name": "Malachi Toney",
+     "pos": "WR",
+     "line": "73 REC, 1027 YDS, 13 TD"
+    }
+   ],
    "154": [
     {
      "cat": "Passing",
      "name": "Gio Lopez",
      "pos": "QB",
-     "line": "184/275, 2701 YDS, 21 TD, 1 INT"
+     "line": "197/297, 2917 YDS, 23 TD, 1 INT"
     },
     {
      "cat": "Rushing",
@@ -19369,27 +19389,7 @@
      "cat": "Receiving",
      "name": "Carlos Hernandez",
      "pos": "WR",
-     "line": "75 REC, 1184 YDS, 8 TD"
-    }
-   ],
-   "2390": [
-    {
-     "cat": "Passing",
-     "name": "Darian Mensah",
-     "pos": "QB",
-     "line": "267/354, 3317 YDS, 29 TD, 4 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Javian Mallory",
-     "pos": "RB",
-     "line": "94 CAR, 624 YDS, 9 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Malachi Toney",
-     "pos": "WR",
-     "line": "73 REC, 1027 YDS, 13 TD"
+     "line": "80 REC, 1270 YDS, 8 TD"
     }
    ]
   },

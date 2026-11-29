@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T14:31Z",
+ "fetchedAt": "2026-11-29T18:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-29T08:31Z",
   "scheduleFields": 2,
   "fpiCheckedAt": "2026-11-29T14:31Z",
   "fpiRun": "2026-11-29T09:00Z",
   "cfpCheckedAt": "2026-11-29T14:31Z",
-  "checkedAt": "2026-11-29T17:01Z",
+  "checkedAt": "2026-11-29T18:01Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-11-29T14:31Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-11-29T18:01Z",
+  "espnCalls": 1,
   "wpRules": 3,
-  "titleCheckedAt": "2026-11-28T17:49Z"
+  "titleCheckedAt": "2026-11-29T18:01Z"
  },
  "calendar": [
   {
@@ -6638,51 +6638,51 @@
   "awayScore": null,
   "timeValid": true,
   "tv": "CBS",
-  "spread": "BOIS -15.5",
-  "overUnder": 58.5,
+  "spread": "BOIS -16.5",
+  "overUnder": 57.5,
   "venue": "Albertsons Stadium",
   "city": "Boise, ID",
   "name": "Pac-12 Championship",
   "tbd": false,
   "leaders": {
+   "68": [
+    {
+     "cat": "Passing",
+     "name": "Maddux Madsen",
+     "pos": "QB",
+     "line": "214/316, 2664 YDS, 21 TD, 4 INT"
+    },
+    {
+     "cat": "Rushing",
+     "name": "Dylan Riley",
+     "pos": "RB",
+     "line": "231 CAR, 1468 YDS, 14 TD"
+    },
+    {
+     "cat": "Receiving",
+     "name": "Rasean Jones",
+     "pos": "WR",
+     "line": "67 REC, 1076 YDS, 8 TD"
+    }
+   ],
    "21": [
     {
      "cat": "Passing",
      "name": "Stone Saunders",
      "pos": "QB",
-     "line": "78/140, 959 YDS, 3 TD, 5 INT"
+     "line": "85/165, 1072 YDS, 4 TD, 6 INT"
     },
     {
      "cat": "Rushing",
      "name": "Javion Kinnard",
      "pos": "RB",
-     "line": "140 CAR, 812 YDS, 5 TD"
+     "line": "141 CAR, 813 YDS, 5 TD"
     },
     {
      "cat": "Receiving",
      "name": "Jaylon Hawkins",
      "pos": "WR",
      "line": "31 REC, 509 YDS, 4 TD"
-    }
-   ],
-   "68": [
-    {
-     "cat": "Passing",
-     "name": "Maddux Madsen",
-     "pos": "QB",
-     "line": "194/289, 2363 YDS, 20 TD, 3 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Dylan Riley",
-     "pos": "RB",
-     "line": "213 CAR, 1360 YDS, 11 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Rasean Jones",
-     "pos": "WR",
-     "line": "60 REC, 940 YDS, 8 TD"
     }
    ]
   },
