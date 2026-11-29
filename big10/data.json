@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T04:31Z",
+ "fetchedAt": "2026-11-29T04:46Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T04:31Z",
+  "checkedAt": "2026-11-29T04:46Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-11-29T04:31Z",
-  "espnCalls": 3,
+  "updatedAt": "2026-11-29T04:46Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-29T02:31Z",
   "wpRules": 2,
-  "titleCheckedAt": "2026-11-29T04:31Z"
+  "titleCheckedAt": "2026-11-29T04:46Z"
  },
  "calendar": [
   {
@@ -17282,10 +17282,10 @@
   "id": "401869534",
   "week": 14,
   "date": "2026-12-06T01:00Z",
-  "home": "-1",
-  "away": "-2",
-  "homeName": "TBD",
-  "awayName": "TBD",
+  "home": "26",
+  "away": "84",
+  "homeName": "UCLA",
+  "awayName": "IU",
   "neutral": true,
   "confFlag": false,
   "completed": false,
@@ -17296,13 +17296,55 @@
   "awayScore": null,
   "timeValid": true,
   "tv": "Fox",
-  "spread": null,
-  "overUnder": null,
+  "spread": "IU -11.5",
+  "overUnder": 39.5,
   "venue": "Lucas Oil Stadium",
   "city": "Indianapolis, IN",
   "name": "Big Ten Championship",
-  "tbd": true,
-  "leaders": {}
+  "tbd": false,
+  "leaders": {
+   "26": [
+    {
+     "cat": "Passing",
+     "name": "Ty Dieffenbach",
+     "pos": "QB",
+     "line": "99/166, 1406 YDS, 8 TD, 4 INT"
+    },
+    {
+     "cat": "Rushing",
+     "name": "Wayne Knight",
+     "pos": "RB",
+     "line": "157 CAR, 875 YDS, 13 TD"
+    },
+    {
+     "cat": "Receiving",
+     "name": "Semaj Morgan",
+     "pos": "WR",
+     "line": "45 REC, 562 YDS, 3 TD"
+    }
+   ],
+   "84": [
+    {
+     "cat": "Passing",
+     "name": "Josh Hoover",
+     "pos": "QB",
+     "line": "131/219, 1981 YDS, 20 TD, 2 INT"
+    },
+    {
+     "cat": "Rushing",
+     "name": "Lee Beebe Jr.",
+     "pos": "RB",
+     "line": "165 CAR, 880 YDS, 4 TD"
+    },
+    {
+     "cat": "Receiving",
+     "name": "Charlie Becker",
+     "pos": "WR",
+     "line": "59 REC, 1117 YDS, 11 TD"
+    }
+   ]
+  },
+  "predAt": "2026-11-29T04:46Z"
  },
  "exact": {
   "key": "9ef92c4c8c8f78e5",
