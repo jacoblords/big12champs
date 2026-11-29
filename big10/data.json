@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-28T23:59Z",
+ "fetchedAt": "2026-11-29T00:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-28T23:59Z",
+  "checkedAt": "2026-11-29T00:01Z",
   "nextResultCheck": "2026-11-29T00:15Z",
-  "updatedAt": "2026-11-28T23:59Z",
-  "espnCalls": 3,
+  "updatedAt": "2026-11-29T00:01Z",
+  "espnCalls": 4,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -16067,13 +16067,13 @@
      ],
      [
       2876,
-      284
+      282
      ]
     ],
     "final": false,
     "detail": "12:04 - 4th",
     "homeScore": 14,
-    "awayScore": 17,
+    "awayScore": 18,
     "state": "in",
     "possession": null
    }
@@ -16104,7 +16104,16 @@
    "spread": "IU -23.5",
    "overUnder": 53.5,
    "venue": "Memorial Stadium (Bloomington, IN)",
-   "city": "Bloomington, IN"
+   "city": "Bloomington, IN",
+   "wp": {
+    "pts": [],
+    "final": false,
+    "detail": "11/28 - 7:00 PM EST",
+    "homeScore": null,
+    "awayScore": null,
+    "state": "pre",
+    "possession": null
+   }
   },
   {
    "id": "401858541",
@@ -16887,6 +16896,6 @@
     ]
    }
   ],
-  "computedAt": "2026-11-28T23:59Z"
+  "computedAt": "2026-11-29T00:01Z"
  }
 }
