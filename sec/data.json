@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T00:46Z",
+ "fetchedAt": "2026-11-29T01:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T00:46Z",
+  "checkedAt": "2026-11-29T01:01Z",
   "nextResultCheck": "2026-11-29T03:00Z",
-  "updatedAt": "2026-11-29T00:46Z",
-  "espnCalls": 4,
+  "updatedAt": "2026-11-29T01:01Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -16355,12 +16355,64 @@
      [
       947,
       131
+     ],
+     [
+      981,
+      122
+     ],
+     [
+      1009,
+      130
+     ],
+     [
+      1021,
+      135
+     ],
+     [
+      1050,
+      156
+     ],
+     [
+      1055,
+      132
+     ],
+     [
+      1055,
+      133
+     ],
+     [
+      1063,
+      141
+     ],
+     [
+      1109,
+      152
+     ],
+     [
+      1147,
+      148
+     ],
+     [
+      1182,
+      140
+     ],
+     [
+      1182,
+      134
+     ],
+     [
+      1196,
+      126
+     ],
+     [
+      1223,
+      110
      ]
     ],
     "final": false,
-    "detail": "14:13 - 2nd",
+    "detail": "9:37 - 2nd",
     "homeScore": 0,
-    "awayScore": 0,
+    "awayScore": 3,
     "state": "in",
     "possession": "2633"
    }
@@ -16393,13 +16445,82 @@
    "venue": "Bryant-Denny Stadium",
    "city": "Tuscaloosa, AL",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      0,
+      873
+     ],
+     [
+      9,
+      868
+     ],
+     [
+      27,
+      867
+     ],
+     [
+      53,
+      832
+     ],
+     [
+      76,
+      820
+     ],
+     [
+      107,
+      815
+     ],
+     [
+      129,
+      808
+     ],
+     [
+      152,
+      786
+     ],
+     [
+      152,
+      790
+     ],
+     [
+      156,
+      780
+     ],
+     [
+      163,
+      778
+     ],
+     [
+      207,
+      797
+     ],
+     [
+      238,
+      786
+     ],
+     [
+      245,
+      782
+     ],
+     [
+      290,
+      764
+     ],
+     [
+      320,
+      750
+     ],
+     [
+      330,
+      757
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 7:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
-    "possession": null
+    "detail": "9:30 - 1st",
+    "homeScore": 0,
+    "awayScore": 7,
+    "state": "in",
+    "possession": "2"
    }
   }
  ],

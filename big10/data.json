@@ -49,15 +49,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T00:46Z",
+ "fetchedAt": "2026-11-29T01:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T00:46Z",
+  "checkedAt": "2026-11-29T01:01Z",
   "nextResultCheck": "2026-11-29T03:00Z",
-  "updatedAt": "2026-11-29T00:46Z",
-  "espnCalls": 4,
+  "updatedAt": "2026-11-29T01:01Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
   "wpRules": 2,
@@ -16251,14 +16251,58 @@
      [
       891,
       904
+     ],
+     [
+      893,
+      898
+     ],
+     [
+      900,
+      897
+     ],
+     [
+      906,
+      903
+     ],
+     [
+      912,
+      905
+     ],
+     [
+      951,
+      917
+     ],
+     [
+      964,
+      930
+     ],
+     [
+      975,
+      929
+     ],
+     [
+      1016,
+      934
+     ],
+     [
+      1051,
+      934
+     ],
+     [
+      1084,
+      945
+     ],
+     [
+      1104,
+      959
      ]
     ],
     "final": false,
-    "detail": "End of 1st",
-    "homeScore": 0,
+    "detail": "11:36 - 2nd",
+    "homeScore": 7,
     "awayScore": 0,
     "state": "in",
-    "possession": "2509"
+    "possession": null
    }
   },
   {
@@ -16289,12 +16333,73 @@
    "venue": "Autzen Stadium",
    "city": "Eugene, OR",
    "wp": {
-    "pts": [],
+    "pts": [
+     [
+      3,
+      874
+     ],
+     [
+      14,
+      870
+     ],
+     [
+      55,
+      881
+     ],
+     [
+      91,
+      861
+     ],
+     [
+      100,
+      859
+     ],
+     [
+      141,
+      852
+     ],
+     [
+      190,
+      829
+     ],
+     [
+      216,
+      823
+     ],
+     [
+      252,
+      830
+     ],
+     [
+      296,
+      808
+     ],
+     [
+      332,
+      811
+     ],
+     [
+      367,
+      828
+     ],
+     [
+      411,
+      842
+     ],
+     [
+      415,
+      829
+     ],
+     [
+      415,
+      831
+     ]
+    ],
     "final": false,
-    "detail": "11/28 - 7:30 PM EST",
-    "homeScore": null,
-    "awayScore": null,
-    "state": "pre",
+    "detail": "8:05 - 1st",
+    "homeScore": 0,
+    "awayScore": 3,
+    "state": "in",
     "possession": null
    }
   }

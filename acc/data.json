@@ -49,14 +49,14 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-29T00:46Z",
+ "fetchedAt": "2026-11-29T01:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-28T17:01Z",
   "fpiCheckedAt": "2026-11-28T23:31Z",
   "fpiRun": "2026-11-28T09:00Z",
-  "checkedAt": "2026-11-29T00:46Z",
+  "checkedAt": "2026-11-29T01:01Z",
   "nextResultCheck": "2026-11-29T03:30Z",
-  "updatedAt": "2026-11-29T00:46Z",
+  "updatedAt": "2026-11-29T01:01Z",
   "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-28T20:31Z",
@@ -17322,12 +17322,68 @@
      [
       384,
       286
+     ],
+     [
+      384,
+      284
+     ],
+     [
+      396,
+      279
+     ],
+     [
+      421,
+      341
+     ],
+     [
+      435,
+      387
+     ],
+     [
+      473,
+      368
+     ],
+     [
+      502,
+      352
+     ],
+     [
+      535,
+      337
+     ],
+     [
+      566,
+      368
+     ],
+     [
+      566,
+      363
+     ],
+     [
+      572,
+      378
+     ],
+     [
+      580,
+      377
+     ],
+     [
+      613,
+      330
+     ],
+     [
+      640,
+      284
+     ],
+     [
+      672,
+      241
      ]
     ],
     "final": false,
-    "detail": "8:36 - 1st",
-    "homeScore": 3,
-    "awayScore": 0,
+    "detail": "3:48 - 1st",
+    "homeScore": 6,
+    "awayScore": 7,
     "state": "in",
     "possession": null
    }
