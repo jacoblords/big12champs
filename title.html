@@ -198,6 +198,7 @@ a { color: var(--accent); }
 .wp { display: grid; gap: 2px; }
 .wp-lab { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .wp-lab b { color: var(--ink); font-weight: 600; }
+.wp-s { font-style: normal; color: var(--ink); font-weight: 700; margin-left: 6px; }
 .wp svg { display: block; width: 100%; height: 90px; border-block: 1px dotted var(--line); }
 .wp .q { stroke: var(--line); stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
 .wp .m { stroke: var(--muted); vector-effect: non-scaling-stroke; }
@@ -467,8 +468,8 @@ function app(DATA) {
     const labels = ["1st", "2nd", "3rd", "4th"].map((q, n) => `<span style="left:${((n * 900 + 450) / tMax * 100).toFixed(1)}%">${q}</span>`).join("")
       + (tMax > 3600 ? `<span style="left:${((3600 + tMax) / 2 / tMax * 100).toFixed(1)}%">OT</span>` : "");
     const pB = v(pts[pts.length - 1][1]) / 1000, final = done(g);
-    wpData.set(String(g.id), { pts, tMax, final, flip: A.home });
-    const lab = (s, p) => `<div class="wp-lab"><span>${esc(s.abbr)}</span><b data-now="${winPct(p, final)}">${winPct(p, final)}</b></div>`;
+    wpData.set(String(g.id), { pts, tMax, final, flip: A.home, sc: w.sc });
+    const lab = (s, p) => `<div class="wp-lab"><span>${esc(s.abbr)}<i class="wp-s"></i></span><b data-now="${winPct(p, final)}">${winPct(p, final)}</b></div>`;
     // the line is B's odds from the top, so A's area sits above the middle
     return `<div class="wp" role="img" aria-label="ESPN win probability: ${esc(A.abbr)} ${winPct(1 - pB, final)}, ${esc(B.abbr)} ${winPct(pB, final)}">
       ${lab(A, 1 - pB)}<div class="wp-plot" data-gid="${esc(g.id)}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
@@ -484,8 +485,16 @@ function app(DATA) {
   return { liveIds: () => L.map((l) => l.title).filter(underWay).map((g) => g.id) };
 }
 
-// hover (or drag a finger) along a chart: the clock at that moment and both teams' odds then
+// hover (or drag a finger) along a chart: the clock at that moment, both teams' odds then, and the
+// score then beside each name
 const wpData = new Map();
+// The score at a moment, from a chart's score track (sc: [seconds, away, home] at each change,
+// from fetch_data.py or the live worker): the last change at or before it. None without a track.
+function scoreAt(sc, t) {
+  let s = null;
+  for (const e of sc || []) { if (e[0] > t) break; s = e; }
+  return s;
+}
 function gameClock(t) {
   if (t >= 3600) return "OT";
   const q = Math.floor(t / 900), left = 900 - (t % 900);
@@ -506,11 +515,15 @@ function readWp(plot, clientX) {
   hl.querySelector(".wp-t").textContent = final ? "Final" : gameClock(pts[lo][0]);
   const [top, bottom] = box.querySelectorAll(".wp-lab b");
   top.textContent = winPct(1 - pB, final); bottom.textContent = winPct(pB, final);
+  // the track is [t, away, home]; the chart's top team is the home team when flipped
+  const s = scoreAt(d.sc, pts[lo][0]), [sTop, sBottom] = box.querySelectorAll(".wp-s");
+  sTop.textContent = s ? s[d.flip ? 2 : 1] : ""; sBottom.textContent = s ? s[d.flip ? 1 : 2] : "";
 }
 function leaveWp(plot) {
   const hl = plot.querySelector(".wp-hl"), box = plot.closest(".wp");
   if (hl) hl.hidden = true;
   if (box) for (const b of box.querySelectorAll(".wp-lab b")) b.textContent = b.dataset.now;
+  if (box) for (const s of box.querySelectorAll(".wp-s")) s.textContent = "";
 }
 const wpPlot = (el) => (el && el.closest ? el.closest(".wp-plot") : null);
 document.addEventListener("pointermove", (e) => { const p = wpPlot(e.target); if (p) readWp(p, e.clientX); });
@@ -527,7 +540,8 @@ const isWp = (w) => !!w && typeof w === "object" && Array.isArray(w.pts) && w.pt
   && w.pts.every((p) => Array.isArray(p) && p.length === 2 && p.every(Number.isFinite))
   && ["homeScore", "awayScore"].every((k) => w[k] === null || Number.isInteger(w[k]))
   && (w.detail === null || typeof w.detail === "string") && typeof w.final === "boolean"
-  && (w.state == null || ["pre", "in", "post"].includes(w.state)) && isPossession(w.possession);
+  && (w.state == null || ["pre", "in", "post"].includes(w.state)) && isPossession(w.possession)
+  && (w.sc == null || (Array.isArray(w.sc) && w.sc.length <= 100 && w.sc.every((e) => Array.isArray(e) && e.length === 3 && e.every(Number.isInteger))));
 function applyLive(d, byId) {
   for (const l of d.leagues) {
     const g = l.title, w = g && byId[g.id];

@@ -751,7 +751,7 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(set(fake.summaries), started(now))
         self.assertEqual(self.changed, "changed=true")
         g = next(x for x in written["games"] if x["id"] == fake.summaries[0])
-        self.assertEqual(g["wp"], {"pts": [[450, 600], [1350, 700], [2250, 900]], "final": False,
+        self.assertEqual(g["wp"], {"pts": [[450, 600], [1350, 700], [2250, 900]], "sc": [[0, 0, 0]], "final": False,
                                    "detail": "3rd 7:30", "homeScore": 24, "awayScore": 10, "state": None, "possession": None})
         # asked again next run while it's on; once ESPN says final, never again
         fake = FakeESPN(final=False, summary_final=True)
@@ -883,6 +883,18 @@ class FetchTests(unittest.TestCase):
         self.assertEqual(len(wp["pts"]), F.WP_POINTS)
         self.assertEqual(wp["pts"][0][1], 0)
         self.assertEqual(wp["pts"][-1][1], 998)
+
+    def test_score_track(self):
+        """The score after each scoring play, for scrubbing a chart: the same cases, and the same
+        answer, as trigger/live.mjs's scoreTrack in tests/trigger.test.js."""
+        at = lambda q, clock, away, home: {"period": {"number": q}, "clock": {"displayValue": clock}, "awayScore": away, "homeScore": home}
+        d = dict(summary(False), scoringPlays=[at(1, "11:32", 0, 3), at(2, "5:16", 7, 3), at(1, "1:00", 7, 10),
+                                               at(2, "4:00", 7, 10), {"awayScore": None}, at(5, "", 14, 10)])
+        with mock.patch.object(F, "get", lambda url, raw=False: d):
+            _, wp = F.fetch_winprob("1")
+        self.assertEqual(wp["sc"], [[0, 0, 0], [208, 0, 3], [1484, 7, 3], [1484, 7, 10], [3720, 14, 10]])
+        self.assertEqual(F.score_track(None), [[0, 0, 0]])
+        self.assertEqual(len(F.score_track([at(1, "15:00", k, 0) for k in range(1, 200)])), 100)
 
     def test_out_of_order_plays_are_dropped(self):
         """Three real ESPN feeds with plays filed out of place (tests/fixtures/wp-out-of-order.json):

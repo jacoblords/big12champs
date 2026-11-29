@@ -43,7 +43,8 @@ SCHEDULE_TTL = dt.timedelta(hours=24)
 SCHEDULE_FIELDS = 2
 # Bumped when fetch_winprob changes how it reads ESPN's plays: the next run reads every stored
 # chart again, a final one included (otherwise never re-read). 2: drops plays filed out of order.
-WP_RULES = 2
+# 3: keeps the score track (sc).
+WP_RULES = 3
 FPI_TTL = dt.timedelta(hours=6)
 # The CFP committee publishes Tuesday nights from early November; checked as often as FPI.
 CFP_TTL = dt.timedelta(hours=6)
@@ -329,9 +330,25 @@ def in_order(pts):
     return [pts[i] for i in reversed(keep)]
 
 
+def score_track(scoring_plays):
+    """The score after each of ESPN's scoring plays: [seconds from kickoff, away, home], from 0-0,
+    one entry per change, in game order (a play filed out of place keeps the time before it), at
+    most 100. The pages show it as you scrub a chart; trigger/live.mjs's scoreTrack matches this."""
+    sc = [[0, 0, 0]]
+    for pl in scoring_plays or []:
+        try:
+            a, h = int(pl["awayScore"]), int(pl["homeScore"])
+        except (KeyError, TypeError, ValueError):
+            continue
+        if [a, h] != sc[-1][1:]:
+            sc.append([max(play_seconds(pl), sc[-1][0]), a, h])
+    return sc[:100]
+
+
 def fetch_winprob(gid):
     """ESPN's in-game win probability for one game, thinned to WP_POINTS (time, home win odds in
-    thousandths) points, plus the game's live score and clock. final: ESPN says the game is over,
+    thousandths) points, plus the game's live score and clock and the score as it changed (sc, see
+    score_track). final: ESPN says the game is over,
     so it needn't be asked again."""
     try:
         d = get(f"{SITE}/summary?event={gid}")
@@ -360,7 +377,7 @@ def fetch_winprob(gid):
     # the team with the ball while the game is on, as the live-scores worker reports it (live.mjs)
     ball = next((str(c.get("id")) for c in comp.get("competitors") or [] if c.get("possession") is True), None) \
         if stype.get("state") == "in" else None
-    return gid, {"pts": pts, "final": bool(stype.get("completed")), "detail": stype.get("shortDetail"),
+    return gid, {"pts": pts, "sc": score_track(d.get("scoringPlays")), "final": bool(stype.get("completed")), "detail": stype.get("shortDetail"),
                  "homeScore": num(score.get("home")), "awayScore": num(score.get("away")),
                  # ESPN's "pre", "in" or "post": a game can sit at "pre" past its kickoff time
                  "state": stype.get("state") or None,
