@@ -76,11 +76,18 @@ const ask = (cache, ids) => cache.fetch(new Request("https://live/?ids=" + ids))
 test("slim: ESPN's summary cut to a game card's chart, score and clock, as fetch_data.py stores it", async () => {
   const { slim, WP_POINTS } = await lib();
   assert.deepStrictEqual(slim(espnSummary()), {
-    pts: [[450, 500], [1350, 667], [2250, 833]], final: false, detail: "10:00 - 4th", homeScore: 35, awayScore: 26, state: "in", possession: "254",
+    pts: [[450, 500], [1350, 667], [2250, 833]], sc: [[0, 0, 0]], final: false, detail: "10:00 - 4th", homeScore: 35, awayScore: 26, state: "in", possession: "254",
   });
   assert.strictEqual(slim(espnSummary({ final: true })).possession, null, "nobody has the ball once it's over");
   assert.strictEqual(slim(espnSummary({ n: 500 })).pts.length, WP_POINTS);
-  assert.deepStrictEqual(slim({}), { pts: [], final: false, detail: null, homeScore: null, awayScore: null, state: null, possession: null });
+  assert.deepStrictEqual(slim({}), { pts: [], sc: [[0, 0, 0]], final: false, detail: null, homeScore: null, awayScore: null, state: null, possession: null });
+});
+
+test("slim: the score after each scoring play, for scrubbing a chart", async () => {
+  const { slim } = await lib();
+  const at = (q, clock, away, home) => ({ period: { number: q }, clock: { displayValue: clock }, awayScore: away, homeScore: home });
+  const d = { ...espnSummary(), scoringPlays: [at(1, "11:32", 0, 3), at(2, "5:16", 7, 3), at(1, "1:00", 7, 10), at(2, "4:00", 7, 10), { awayScore: null }, at(5, "", 14, 10)] };
+  assert.deepStrictEqual(slim(d).sc, [[0, 0, 0], [208, 0, 3], [1484, 7, 3], [1484, 7, 10], [3720, 14, 10]]);
 });
 
 test("slim: plays ESPN files out of place are dropped, the same ones fetch_data.py drops", async () => {
