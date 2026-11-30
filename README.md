@@ -201,8 +201,8 @@ public; it publishes no rate limits and sends `Cache-Control: max-age=1`, so cac
 The published `data.json` files are the only copy of what ESPN can't give again: each finished
 game's `moved` odds and last line, the week's starting odds, FPI as of each run. So after every
 deploy the workflow's `archive` job commits all five to the `data-history` branch
-([`archive.py`](archive.py)): `<league>/data.json` one key per line, with the inlined logos moved
-to `logos/<hash>.png` so a deploy adds tens of KB, not hundreds, and `odds.jsonl`, a line per league each time its
+([`archive.py`](archive.py)): `<league>/data.json` one key per line, with its logos left out
+(`fetch_data.py` fetches them again after a restore) so a deploy adds a few KB, and `odds.jsonl`, a line per league each time its
 title-game odds change, for trending a team across the season. Each deploy's Pages artifact is
 also kept 90 days as a second copy.
 
@@ -285,3 +285,13 @@ python3 -m http.server -d site                  # then open http://localhost:800
 `fetch_data.py` also writes `<league>-path.html`, a single self-contained page with the data
 embedded. Set `SEASON` (or `--season`) for another year. The deploy workflow runs one step per
 league; each writes its page every run, so a deploy for one league's change carries all five.
+
+## Names, logos and data
+
+Team and conference names, logos and colors belong to their schools and conferences, and
+Monster Energy's claw to Monster Energy. They're shown only to say which team or league is
+which, and nothing in this repository licenses them. The site isn't affiliated with or endorsed
+by the NCAA, ESPN, the CFP or any school or conference. The build fetches logos from ESPN and
+serves them with the pages; the `data-history` branch keeps no logos (a restore fetches them
+again). Its commits from before December 2026 still carry the ones kept then. Schedules,
+results and odds come from ESPN's public API.

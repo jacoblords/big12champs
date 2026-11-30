@@ -613,12 +613,14 @@ def main():
     elif not teams:
         teams = fetch_teams(league, args.season); changed.append("teams")
     else:
-        # one-time backfill for data published before dark-mode logos existed
-        missing = [t for t in teams if "logoDark" not in t]
+        # A team logo whose key is missing is fetched: data restored from data-history (which keeps
+        # no logos), or published before dark-mode logos existed. A null one is a logo ESPN
+        # doesn't have, and stays null.
+        missing = [(t, key) for t in teams for key in ("logo", "logoDark") if key not in t]
         if missing:
-            for t, uri in zip(missing, pmap(lambda t: fetch_logo(t["id"], dark=True), missing)):
-                t["logoDark"] = uri
-            changed.append(f"dark logos for {len(missing)} teams")
+            for (t, key), uri in zip(missing, pmap(lambda m: fetch_logo(m[0]["id"], dark=m[1] == "logoDark"), missing)):
+                t[key] = uri
+            changed.append(f"{len(missing)} team logos")
     if not calendar and not args.offline:
         calendar = fetch_calendar(league, args.season); changed.append("calendar")
 
