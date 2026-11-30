@@ -460,6 +460,7 @@ function app(DATA) {
   }
 
   $("foot").innerHTML = `<span>Schedules, lines, win odds, season leaders and live win probability from ESPN; CFP rankings from the committee's latest Top 25. Updated ${esc(new Date(DATA.fetchedAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))}.</span>
+    <span>Team names and logos belong to their schools and conferences. Not affiliated with the NCAA, ESPN, the CFP or any conference.</span>
     <span>Every league's race, paths and tiebreakers: <a href="${up}">Big 12</a>, ${DATA.leagues.filter((l) => l.path).map((l) => `<a href="${up + l.path}">${esc(l.name)}</a>`).join(", ")}.</span>`;
   return { liveIds: () => L.map((l) => l.title).filter(underWay).map((g) => g.id) };
 }

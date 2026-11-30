@@ -446,6 +446,20 @@ class FetchTests(unittest.TestCase):
         self.run_fetch(written, kick + dt.timedelta(days=1), fake)
         self.assertEqual((self.title_calls(fake), fake.summaries), ([], []))
 
+    def test_logos_left_out_of_restored_data_are_fetched_once_and_a_null_one_left_alone(self):
+        now = first_kickoff() - dt.timedelta(hours=1)
+        prev = self.fresh_prev(now)
+        del prev["teams"][0]["logo"]; del prev["teams"][0]["logoDark"]  # restored from data-history
+        prev["teams"][1]["logoDark"] = None  # ESPN has no dark logo for it
+        fake = FakeESPN()
+        written, _ = self.run_fetch(prev, now, fake)
+        self.assertEqual(sorted("/500-dark/" in u for u in fake.urls), [False, True], "team 0's two logos, nothing for team 1")
+        self.assertTrue(written["teams"][0]["logo"].startswith("data:image/png;base64,"))
+        self.assertIsNone(written["teams"][1]["logoDark"])
+        fake2 = FakeESPN()
+        self.run_fetch(written, now, fake2)
+        self.assertEqual(fake2.urls, [], "nothing left to fetch")
+
     def test_dark_logos_backfilled_once_for_older_data(self):
         now = first_kickoff() - dt.timedelta(hours=1)
         prev = self.fresh_prev(now)

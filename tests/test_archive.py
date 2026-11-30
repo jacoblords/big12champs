@@ -54,23 +54,34 @@ class ArchiveTests(unittest.TestCase):
     def rows(self):
         return [json.loads(l) for l in (self.history / "odds.jsonl").read_text().splitlines()]
 
-    def test_restore_gives_back_the_published_files_byte_for_byte(self):
+    def test_restore_gives_back_the_published_files_without_their_logos(self):
         self.assertEqual(A.record(self.site, self.history), list(F.LEAGUES))
         A.restore(self.history, self.dir / "out")
         for lg in F.LEAGUES.values():
-            self.assertEqual((self.dir / "out" / lg["path"] / "data.json").read_text(),
-                             (self.site / lg["path"] / "data.json").read_text(), lg["id"])
+            back = json.loads((self.dir / "out" / lg["path"] / "data.json").read_text())
+            self.assertEqual(back, A.slim(self.datas[lg["id"]]), lg["id"])
+            # the keys are gone, not null, so fetch_data.py fetches them again
+            self.assertTrue(all("logo" not in t and "logoDark" not in t for t in back["teams"]))
+            self.assertNotIn("logo", back["leagues"][0])
+            self.assertNotIn("logo", back["leagues"][0]["sponsor"])
 
-    def test_history_keeps_logos_as_files_once_and_one_key_per_line(self):
+    def test_history_keeps_no_logos_and_one_key_per_line(self):
+        (self.history / "logos").mkdir(parents=True)
+        (self.history / "logos" / "0123456789abcdef.png").write_bytes(PNG1)  # kept by an older version
         A.record(self.site, self.history)
-        self.assertEqual(sorted(p.name for p in (self.history / "logos").iterdir()),
-                         sorted(A.slim(F.png_uri(p), self.history)[len("logos/"):] for p in (PNG1, PNG2)))
+        self.assertFalse((self.history / "logos").exists(), "the branch's next commit drops the old logos")
         text = (self.history / "sec" / "data.json").read_text()
         self.assertNotIn("data:image", text)
+        self.assertNotIn("logos/", text)
         self.assertGreater(text.count("\n"), 100)
         d = json.loads(text)
-        self.assertRegex(d["teams"][0]["logo"], A.LOGO)
         self.assertEqual(d["games"], self.datas["sec"]["games"])  # nothing but the logos changes
+
+    def test_an_older_commit_with_logo_files_restores_them_inlined(self):
+        (self.history / "logos").mkdir(parents=True)
+        (self.history / "logos" / "0123456789abcdef.png").write_bytes(PNG1)
+        d = {"teams": [{"logo": "logos/0123456789abcdef.png", "logoDark": "logos/fedcba9876543210.png"}]}
+        self.assertEqual(A.unslim(d, self.history), {"teams": [{"logo": F.png_uri(PNG1)}]}, "a missing file leaves the key out")
 
     def test_unchanged_data_records_nothing_and_logs_no_new_odds(self):
         A.record(self.site, self.history)
@@ -108,7 +119,7 @@ class ArchiveTests(unittest.TestCase):
         self.assertFalse((self.dir / "out").exists())
 
     def test_only_inlined_pngs_and_their_paths_are_touched(self):
-        d = {"a": "logos/notahash.png", "b": "data:image/svg+xml;base64,AAAA", "c": [1, None, "x"]}
+        d = {"a": "logos/notahash.png", "b": "data:image/svg+xml;base64,AAAA", "c": [1, None, "x"], "d": None}
         self.assertEqual(A.slim(d, self.history), d)
         self.assertEqual(A.unslim(d, self.history), d)
 

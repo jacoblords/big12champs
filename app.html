@@ -1969,7 +1969,8 @@ function defaultTeam() {
   $("foot").innerHTML = `<div><b>Data last changed ${when(DATA.fetchedAt)}</b>${meta.checkedAt ? `, last checked ${when(meta.checkedAt)}` : ""}.${P.length ? ` A result counts once ESPN calls the game final, checked every 15 minutes Thursday to Sunday${GAMEDAY ? ", when live scores and win probability refresh too; this page picks up each update on its own while it's open" : ""}; between results, only ESPN's pregame odds move the title odds.` : ""} Times are in your time zone.</div>
   <div>Sources, all from ESPN: results and schedules (<code>site.api.espn.com/…/scoreboard?groups=${LG.group}&amp;week=N</code>), Matchup Predictor win odds (<code>sports.core.api.espn.com/…/competitions/{id}/predictor</code>) and FPI (<code>…/seasons/{year}/powerindex</code>)${CFP_DAY ? `, and the CFP committee's rankings of ${CFP_DAY} (<code>…/rankings</code>), shown as the small number before a team's name` : ""}. A scheduled job fetches them and everyone shares the copy; your browser never calls ESPN.</div>
   ${DATA.exact && DATA.exact.skipped ? `<div>Exact odds were skipped for this data: ${esc(DATA.exact.skipped)}. The odds shown are from ${N_MAIN.toLocaleString("en-US")} simulations, typically within half a point.</div>` : ""}
-  <div>Tiebreakers: <a href="${TEXT.policy.url}" target="_blank" rel="noopener">${TEXT.policy.title}</a>. Not affiliated with the ${esc(LG.name)} or ESPN.</div>`;
+  <div>Tiebreakers: <a href="${TEXT.policy.url}" target="_blank" rel="noopener">${TEXT.policy.title}</a>.</div>
+  <div>Team names and logos belong to their schools and conferences. Not affiliated with the ${esc(LG.name)}, the NCAA, ESPN or any school.</div>`;
   if (GAMEDAY) {
     for (const id of ["picker", "locks", "team", "method", "rules"]) $(id).hidden = true;
     $("gameday").hidden = false;

@@ -8,20 +8,23 @@ after every deploy the archive job commits each league's data.json to data-histo
 script is what it runs:
 
   record SITE HISTORY    copy each league's SITE/<path>/data.json to HISTORY/<league>/data.json,
-                         one key per line so git diffs and deltas stay small, with every inlined
-                         PNG (most of the file) moved to HISTORY/logos/<hash>.png; and append
-                         each league's title-game odds to HISTORY/odds.jsonl when they changed
+                         one key per line so git diffs and deltas stay small, with every logo
+                         left out (they're ESPN's and the conferences', can be fetched again,
+                         and aren't ours to keep in a public repository); and append each
+                         league's title-game odds to HISTORY/odds.jsonl when they changed
   trend ODDS SITE        write each league's SITE/<path>/trend.json for the page's odds chart:
                          odds-backfill.jsonl (what odds.jsonl began too late for), ODDS
                          (data-history's odds.jsonl), and the odds SITE is about to publish
-  restore HISTORY OUT    the reverse: OUT/<path>/data.json as published, logos inlined again,
-                         for update.yml's "restore" input to start every league from (all
-                         of them must be there)
+  restore HISTORY OUT    the reverse: OUT/<path>/data.json as published but without its logos,
+                         which fetch_data.py fetches again, for update.yml's "restore" input to
+                         start every league from (all of them must be there). Commits from before
+                         logos were left out kept them as HISTORY/logos/<hash>.png: those are
+                         inlined again
 
 odds.jsonl, one line per league per change, is the season's trend:
   {"at": "2026-11-15T03:16Z", "league": "big12", "week": 12, "odds": {"<team id>": 0.4127, ...}}
 """
-import argparse, base64, hashlib, json, re
+import argparse, json, re, shutil
 from pathlib import Path
 
 import fetch_data as F
@@ -32,34 +35,39 @@ LOGO = re.compile(r"logos/[0-9a-f]{16}\.png")
 BACKFILL = Path(__file__).resolve().parent / "odds-backfill.jsonl"
 
 
+_DROP = object()
+
+
 def _walk(x, fn):
+    """x with fn applied to every leaf; a dict entry whose value fn turns into _DROP is left out."""
     if isinstance(x, dict):
-        return {k: _walk(v, fn) for k, v in x.items()}
+        out = {}
+        for k, v in x.items():
+            w = _walk(v, fn)
+            if w is not _DROP:
+                out[k] = w
+        return out
     if isinstance(x, list):
         return [_walk(v, fn) for v in x]
     return fn(x)
 
 
-def slim(data, history):
-    """data with every inlined PNG written to history/logos/ and referenced by that path."""
-    out = history / "logos"
-
-    def to_file(v):
-        if not isinstance(v, str) or not v.startswith(PNG):
-            return v
-        png = base64.b64decode(v[len(PNG):])
-        name = f"logos/{hashlib.sha256(png).hexdigest()[:16]}.png"
-        if not (history / name).exists():
-            out.mkdir(parents=True, exist_ok=True)
-            (history / name).write_bytes(png)
-        return name
-    return _walk(data, to_file)
+def slim(data, history=None):
+    """data with every inlined PNG (the team, conference and sponsor logos) left out: the key
+    goes, so fetch_data.py knows to fetch it again (a key that's there but null is a logo ESPN
+    doesn't have, which it leaves alone)."""
+    return _walk(data, lambda v: _DROP if isinstance(v, str) and v.startswith(PNG) else v)
 
 
 def unslim(data, history):
-    """slim's reverse: each logos/<hash>.png path inlined again from history."""
-    return _walk(data, lambda v: F.png_uri((history / v).read_bytes())
-                 if isinstance(v, str) and LOGO.fullmatch(v) else v)
+    """For commits from before logos were left out: each logos/<hash>.png path inlined again from
+    history, or left out when the file isn't there."""
+    def back(v):
+        if not (isinstance(v, str) and LOGO.fullmatch(v)):
+            return v
+        f = history / v
+        return F.png_uri(f.read_bytes()) if f.exists() else _DROP
+    return _walk(data, back)
 
 
 def odds_row(data):
@@ -87,6 +95,9 @@ def last_odds(log):
 def record(site, history):
     """Copy every league's published data into history; returns the leagues whose data changed."""
     history.mkdir(parents=True, exist_ok=True)
+    # logos were kept here once; they're no longer, so the branch's next commit drops them
+    if (history / "logos").is_dir():
+        shutil.rmtree(history / "logos")
     log = history / "odds.jsonl"
     last = last_odds(log)
     changed, rows = [], []
