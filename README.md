@@ -156,7 +156,14 @@ bare domain pointing at GitHub Pages (185.199.108-111.153) and a `www` CNAME to
 - **Adding a league:** see [docs/adding-a-league.md](docs/adding-a-league.md): the rules
   research, the tests to write first, and the places a league is wired in.
   `tools/final_fixture.py <league> <season>` builds a finished-season test fixture.
-- **Page:** [`app.html`](app.html), a template; `fetch_data.py` inlines the engine. Once every conference game is final it shows
+- **Page:** [`app.html`](app.html), a template; `fetch_data.py` inlines the engine.
+- **Game cards and charts:** [cfb-kit's shared UI](https://github.com/jacoblords/cfb-kit/tree/main/ui),
+  which Gameday Stakes draws too: a git submodule at `vendor/cfb-kit`, pinned to a release tag,
+  inlined into each page by `with_cfbui()` in `fetch_data.py` the way the engine is. The gameday
+  card fills its slots (the "Biggest stakes" tag, the line and venue, what the result did, the
+  stakes table), and the title weekend posters use its chart with the home team on top when
+  listed first. Run `git submodule update --init` after cloning. To take a newer cfb-kit,
+  check out its tag in `vendor/cfb-kit` and commit the new pin in its own PR. Once every conference game is final it shows
   final standings: each team's seed or "Out" and how the tiebreakers decided it, with no odds,
   paths or rooting guide.
 

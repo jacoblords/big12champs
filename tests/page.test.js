@@ -7,12 +7,12 @@ const fs = require("fs");
 const path = require("path");
 const vm = require("vm");
 const { solve } = require("../exact.js");
-const { reducedSeason } = require("./helpers.js");
+const { reducedSeason, withCfbui } = require("./helpers.js");
 
 const root = path.join(__dirname, "..");
 const pageScripts = (() => {
-  const html = fs.readFileSync(path.join(root, "app.html"), "utf8")
-    .replace("/*__ENGINE__*/", fs.readFileSync(path.join(root, "engine.js"), "utf8"));
+  const html = withCfbui(fs.readFileSync(path.join(root, "app.html"), "utf8"))
+    .replace("/*__ENGINE__*/", () => fs.readFileSync(path.join(root, "engine.js"), "utf8"));
   return [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
 })();
 
@@ -1030,7 +1030,7 @@ test("gameday: the slate with kickoff, TV, line and what each game does to the r
   const gd = text(els.gameday.innerHTML);
   assert.match(gd, /FS1/);
   assert.match(gd, /UCF -6\.5 · O\/U 52\.5 · Acrisure Bounce House/);
-  assert.match(gd, /Sat · time TBD · FOX/, "an unset kickoff shows its day in Eastern time, not 5 hours early");
+  assert.match(gd, /Sat · TBA · FOX/, "an unset kickoff shows its day in Eastern time, not 5 hours early");
   assert.equal((els.gameday.innerHTML.match(/Biggest stakes/g) || []).length, 1);
   assert.match(gd, /Title-game odds If UTAH If TCU/);
   // r/CFB: not offered yet, more than two hours before kickoff (Friday 23:00Z; it's 18:00Z)
@@ -1110,12 +1110,12 @@ test("gameday: a game past its kickoff time that ESPN hasn't started shows its k
   const pre = { pts: [], final: false, detail: "11/20 - 12:00 PM EST", homeScore: null, awayScore: null, state: "pre" };
   for (const wp of [pre, { ...pre, state: undefined }]) { // with ESPN's state, and older data without it
     const { card, modes } = await at(wp);
-    assert.doesNotMatch(card, /class="live"|12:00 PM EST/);
-    assert.match(text(card), /Fri \d+:00 [AP]M/, "its kickoff, in the reader's time");
+    assert.doesNotMatch(card, /cfb-live|12:00 PM EST/);
+    assert.match(text(card), /Fri \d+(:\d\d)?[AP]M/, "its kickoff, in the reader's time");
     assert.doesNotMatch(modes, /dot/, "nothing is live yet");
   }
   const { card, modes } = await at({ ...pre, detail: "14:55 - 1st", homeScore: 0, awayScore: 0, state: "in" });
-  assert.match(card, /<span class="live">14:55 - 1st<\/span>/);
+  assert.match(card, /<span class="cfb-pill cfb-live">LIVE<\/span> 14:55 - 1st/);
   assert.match(modes, /dot/);
 });
 
@@ -1239,7 +1239,7 @@ test("gameday: ranked teams carry their CFP rank in the race and on the game car
   await settle();
   const html = els.gameday.innerHTML;
   assert.match(html, /<b><span class="rk"[^>]*><span class="vh">CFP No\. <\/span>2<\/span>UTAH<\/b>/);
-  assert.match(html, /<span><span class="rk"[^>]*><span class="vh">CFP No\. <\/span>23<\/span>TCU<\/span>/);
+  assert.match(html, /<span class="cfb-rk" title="CFP ranking[^"]*"><span class="cfb-vh">CFP No\. <\/span>23<\/span>TCU/);
 });
 
 test("gameday: the race lists every team by its odds now, with the week's start and the change", async () => {
@@ -1268,7 +1268,7 @@ test("gameday: picking a team in the race highlights its games and its row in ev
   const html = els.gameday.innerHTML;
   assert.match(html, new RegExp(`data-rt="${utah}" aria-pressed="true"`));
   const cards = html.split("<article").slice(1);
-  const mine = cards.filter((c) => /^ data-gid="\d+" class="gc[^"]* mine/.test(c));
+  const mine = cards.filter((c) => /^ class="cfb-card [^"]*\bgc\b[^"]* mine/.test(c));
   assert.equal(mine.length, 1, "Utah's one game this week");
   assert.match(mine[0], /Utah/);
   const rowsMe = (html.match(/<span class="t me" role="cell">[^]*?UTAH<\/span>/g) || []).length;
@@ -1370,7 +1370,7 @@ test("gameday: a past week shows its results, its start-to-end odds and the game
   assert.doesNotMatch(html, /Biggest stakes|If [A-Z]+<\/span>/, "no stakes left to show");
   // following BYU: the games that moved it come first, biggest first
   handlers.click({ target: { closest: (q) => (q === "[data-rt]" ? { dataset: { rt: String(ix("BYU")) } } : null) } });
-  const order = [...els.gameday.innerHTML.matchAll(/data-gid="(\d+)" class="gc([^"]*)"/g)];
+  const order = [...els.gameday.innerHTML.matchAll(/class="cfb-card [^"]*\bgc\b[^"]*" data-gid="(\d+)"/g)];
   const byu = w10.filter((g) => g.home === id("BYU") || g.away === id("BYU"));
   const lead = [...byu, w10[2], w10[4]].map((g) => g.id).filter((g, k, a) => a.indexOf(g) === k);
   assert.deepEqual(order.slice(0, lead.length).map((m) => m[1]), lead);
@@ -1468,65 +1468,46 @@ test("gameday: a game under way shows ESPN's clock, the score and its win-probab
   await settle();
   const cards = els.gameday.innerHTML.split("<article").slice(1);
   const live = cards.find((c) => c.includes("gameId/" + g0.id)), fin = cards.find((c) => c.includes("gameId/" + g1.id));
-  assert.match(live, /<span class="live">3rd 4:12<\/span>/);
+  assert.match(live, /<span class="cfb-pill cfb-live">LIVE<\/span> 3rd 4:12/);
   assert.match(text(live), /Iowa State 14 UCF 21/);
-  assert.match(live, /role="img" aria-label="ESPN win probability: ISU 18%, UCF 82%"/);
+  assert.match(live, /<figure class="cfb-wp" aria-label="ESPN win probability: ISU 18%, UCF 82%"/);
   assert.match(live, /<polyline points="0\.0,48\.0 100\.0,28\.0 166\.7,65\.6"/, "home odds downward, a 60-minute axis");
   assert.match(live, /Title-game odds/, "stakes stay up while it's being played");
   assert.doesNotMatch(live, /Has the ball/, "no possession reported: no ball");
   assert.match(fin, /Final/);
-  assert.match(fin, /class="gc-team won">.*Utah.*27/);
+  assert.match(fin, /class="cfb-trow cfb-won">.*Utah.*27/);
   assert.match(fin, />OT</, "overtime gets its own stretch of the axis");
   assert.doesNotMatch(fin, /Title-game odds/);
 });
 
-test("gameday: hovering a win-probability chart shows the clock then, both teams' odds and the score; leaving restores them", async () => {
+test("gameday: a win-probability chart carries what scrubbing it shows: the clock, both teams' odds, Final at the end", async () => {
+  // cfb-ui (vendor/cfb-kit/ui) draws the chart and runs the scrubbing; its own tests cover the
+  // pointer, touch and keyboard. Here: this page hands it the right game, and wires it up.
+  const UI = require("../vendor/cfb-kit/ui/cfb-ui.js");
   const wk = gameday();
   const [g0, g1] = wk.games.filter((g) => g.week === 12);
   g0.wp = { pts: [[0, 600], [1200, 350], [2000, 820]], sc: [[0, 0, 0], [300, 7, 0], [1200, 7, 3], [1900, 14, 21]], final: false, detail: "3rd 4:12", homeScore: 21, awayScore: 14 };
   g1.wp = { pts: [[0, 300], [3600, 0], [3840, 0]], final: true, detail: "Final/OT", homeScore: 20, awayScore: 27 };
-  const { els, handlers } = renderGameday(wk, { Date: clockAt("2026-11-21T08:00Z") });
+  const { els, sandbox } = renderGameday(wk, { Date: clockAt("2026-11-21T08:00Z") });
   await settle();
+  assert.equal(typeof sandbox.document._cfbDetach, "function", "the page wired up cfb-ui's scrubbing");
   const card = (g) => els.gameday.innerHTML.split("<article").find((c) => c.includes("gameId/" + g.id));
-  assert.match(card(g0), /<div class="wp-plot" data-gid="[^"]+"><svg[\s\S]*<\/svg><div class="wp-hl" hidden><span class="wp-t"><\/span><\/div><\/div>/);
+  const data = (g) => JSON.parse(card(g).match(/data-cfb-wp="([^"]+)"/)[1].replace(/&quot;/g, '"').replace(/&amp;/g, "&"));
   assert.match(card(g0), /<b data-now="18%">18%<\/b>/);
-  // a stub chart: 600px wide, two odds labels and two scores beside the names
-  const mk = (now) => ({ dataset: { now }, textContent: now });
-  const chart = (now) => {
-    const t = { textContent: "" }, hl = { hidden: true, style: {}, querySelector: () => t };
-    const labs = now.map(mk), scores = [{ textContent: "" }, { textContent: "" }];
-    const box = { querySelectorAll: (q) => (q === ".wp-s" ? scores : labs) };
-    return { t, hl, labs, scores, plot: { dataset: {}, getBoundingClientRect: () => ({ left: 0, width: 600 }), querySelector: () => hl, closest: (q) => (q === ".wp" ? box : null) } };
-  };
-  const ev = (plot, x, rel) => ({ target: { closest: (q) => (q === ".wp-plot" ? plot : null) }, relatedTarget: rel, clientX: x });
-  const live = chart(["18%", "82%"]);
-  live.plot.dataset.gid = String(g0.id);
-  handlers.pointermove(ev(live.plot, 250, null)); // 1500s in: the play at 1200
-  assert.equal(live.hl.hidden, false);
-  assert.equal(live.hl.style.left, "33.33%");
-  assert.equal(live.t.textContent, "2nd 10:00");
-  assert.deepEqual(live.labs.map((b) => b.textContent), ["65%", "35%"]);
-  assert.deepEqual(live.scores.map((b) => String(b.textContent)), ["7", "3"], "away on top, home below, as of the play at 1200");
-  handlers.pointermove(ev(live.plot, 400, null)); // 2400s: past the last play
-  assert.equal(live.hl.hidden, true);
-  assert.deepEqual(live.labs.map((b) => b.textContent), ["18%", "82%"]);
-  handlers.pointerdown(ev(live.plot, 10, null));
-  assert.equal(live.t.textContent, "1st 15:00");
-  assert.deepEqual(live.scores.map((b) => String(b.textContent)), ["0", "0"]);
-  handlers.pointerout(ev(live.plot, 0, { closest: () => null }));
-  assert.equal(live.hl.hidden, true);
-  assert.deepEqual(live.labs.map((b) => b.textContent), ["18%", "82%"]);
-  assert.deepEqual(live.scores.map((b) => b.textContent), ["", ""]);
+  assert.match(card(g0), /role="slider"[^>]*aria-valuetext="ESPN win probability: ISU 18%, UCF 82%"/);
+  const live = data(g0);
+  // the score track (from fetch_data.py or the live worker) gives the score at that moment
+  assert.deepEqual(UI.readout(live, UI.indexAt(live, 1500 / 3600)), { i: 1, t: 1200, pHome: 0.35, clock: "2nd 10:00", away: "65%", home: "35%", score: { away: 7, home: 3 } });
+  assert.deepEqual(UI.readout(live, 0).score, { away: 0, home: 0 });
+  assert.equal(UI.indexAt(live, 2400 / 3600), -1, "past the last play: nothing yet");
   // a final: 0% and 100% only at the end, the overtime marked; ESPN's 0 before it is still 99.9%
-  const fin = chart(["100%", "0%"]);
-  fin.plot.dataset.gid = String(g1.id);
-  handlers.pointermove(ev(fin.plot, 600, null));
-  assert.equal(fin.t.textContent, "Final");
-  assert.deepEqual(fin.labs.map((b) => b.textContent), ["100%", "0%"]);
-  handlers.pointermove(ev(fin.plot, 570, null));
-  assert.equal(fin.t.textContent, "OT");
-  assert.deepEqual(fin.labs.map((b) => b.textContent), ["99.9%", "0.1%"]);
-  assert.deepEqual(fin.scores.map((b) => b.textContent), ["", ""], "a chart stored without a score track shows no score");
+  const fin = data(g1);
+  assert.equal(fin.final, true);
+  const end = UI.readout(fin, fin.pts.length - 1);
+  assert.deepEqual([end.clock, end.away, end.home], ["Final", "100%", "0%"]);
+  const ot = UI.readout(fin, UI.indexAt(fin, 3700 / fin.tMax));
+  assert.deepEqual([ot.clock, ot.away, ot.home], ["OT", "99.9%", "0.1%"]);
+  assert.equal(ot.score, null, "a chart stored without a score track shows no score");
 });
 
 test("gameday: a live game is never 0% or 100% — ESPN's 999-in-1000 is 99.9%, as on Gamecast; a final shows the result", async () => {
@@ -1550,7 +1531,7 @@ test("gameday: a picked team's game comes first, then the games that move it, bi
   const wk = gameday();
   const { els, handlers } = renderGameday(wk, { Date: clockAt(FRIDAY_WK12) });
   await settle();
-  const order = () => [...els.gameday.innerHTML.matchAll(/<article data-gid="(\d+)" class="gc([^"]*)"/g)].map((m) => ({ id: m[1], dim: / dim/.test(m[2]) }));
+  const order = () => [...els.gameday.innerHTML.matchAll(/<article class="cfb-card ([^"]*)" data-gid="(\d+)"/g)].map((m) => ({ id: m[2], dim: / dim\b/.test(m[1]) }));
   const kickoffOrder = order().map((c) => c.id);
   assert.ok(order().every((c) => !c.dim), "nothing dimmed until a team is picked");
   const byu = wk.teams.findIndex((t) => t.abbr === "BYU");
@@ -1704,7 +1685,7 @@ test("gameday: a football marks the team with the ball in a game under way, and 
   const { els } = renderGameday(wk, { Date: clockAt("2026-11-21T08:00Z") });
   await settle();
   const card = (g) => els.gameday.innerHTML.split("<article").find((c) => c.includes("gameId/" + g.id));
-  const rows = card(g0).split('<div class="gc-team');
+  const rows = card(g0).split('<div class="cfb-trow');
   assert.match(rows[1], /Has the ball/, "the away team, listed first");
   assert.doesNotMatch(rows[2], /Has the ball/);
   assert.doesNotMatch(card(g1), /Has the ball/);

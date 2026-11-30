@@ -102,7 +102,7 @@ def build(site):
         e["teams"] = json.loads(F.page_data({"teams": e["teams"]}, root, "../"))["teams"]
     (out / "page-data.json").write_text(json.dumps(data, separators=(",", ":")))
     here = Path(__file__).resolve().parent
-    tpl = (here / "title.html").read_text().replace('/*__LIVE__*/""', json.dumps(live_url), 1)
+    tpl = F.with_cfbui((here / "title.html").read_text()).replace('/*__LIVE__*/""', json.dumps(live_url), 1)
     desc = ("Every Power Four and Pac-12 championship game on one page: kickoff, TV, the line, a tale of the tape, "
             "and live scores and win probability on title weekend.")
     tags = [("name", "description", desc), ("property", "og:type", "website"), ("property", "og:site_name", "Title Paths"),

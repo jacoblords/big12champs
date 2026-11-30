@@ -14,6 +14,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+        with:
+          submodules: true  # vendor/cfb-kit: the shared game card and chart, inlined into the pages
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
@@ -56,7 +58,9 @@ jobs:
             for (const dir of ["site", "site/sec", "site/acc", "site/big10", "site/pac12"]) {
               const html = fs.readFileSync(dir + "/index.html", "utf8");
               const scripts = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-              if (scripts.length !== 2) throw new Error(dir + ": expected 2 scripts, found " + scripts.length);
+              // the cfb-kit shared UI, the engine, the page
+              if (scripts.length !== 3 || !scripts[0].includes("CfbUI")) throw new Error(dir + ": expected 3 scripts (cfb-ui, engine, page), found " + scripts.length);
+              if (html.includes("/*__CFBUI") || !html.includes(".cfb-card")) throw new Error(dir + ": cfb-ui not inlined");
               scripts.forEach((s) => new vm.Script(s));
               const d = JSON.parse(fs.readFileSync(dir + "/data.json", "utf8"));
               // the page loads page-data.json: data.json with each team logo as a file that exists
@@ -70,7 +74,7 @@ jobs:
               // each league has a gameday page: the same template with GAMEDAY on, its own data copy one level down
               const gd = fs.readFileSync(dir + "/gameday/index.html", "utf8");
               const gdScripts = [...gd.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-              if (gdScripts.length !== 2 || !gdScripts[1].includes("const GAMEDAY = true;")) throw new Error(dir + ": gameday page not built as one");
+              if (gdScripts.length !== 3 || !gdScripts[2].includes("const GAMEDAY = true;")) throw new Error(dir + ": gameday page not built as one");
               gdScripts.forEach((s) => new vm.Script(s));
               const gpd = JSON.parse(fs.readFileSync(dir + "/gameday/page-data.json", "utf8"));
               for (const t of gpd.teams) for (const u of [t.logo, t.logoDark]) {
@@ -89,11 +93,12 @@ jobs:
               if (Math.abs(total - 2) > 1e-9) throw new Error(dir + ": title-game odds sum to " + total);
               console.log("ok:", dir, d.exact.finishes, "finishes");
             }
-            // the title weekend page: one script, its own data with every league
+            // the title weekend page: the cfb-kit shared UI and its own script, its own data with every league
             const tw = fs.readFileSync("site/title-weekend/index.html", "utf8");
             const twScripts = [...tw.matchAll(/<script>([\s\S]*?)<\/script>/g)].map((m) => m[1]);
-            if (twScripts.length !== 1) throw new Error("title-weekend: expected 1 script, found " + twScripts.length);
-            new vm.Script(twScripts[0]);
+            if (twScripts.length !== 2 || !twScripts[0].includes("CfbUI")) throw new Error("title-weekend: expected 2 scripts (cfb-ui, page), found " + twScripts.length);
+            if (tw.includes("/*__CFBUI")) throw new Error("title-weekend: cfb-ui not inlined");
+            twScripts.forEach((s) => new vm.Script(s));
             const twd = JSON.parse(fs.readFileSync("site/title-weekend/page-data.json", "utf8"));
             if (twd.leagues.map((l) => l.id).join() !== "big12,sec,acc,big10,pac12") throw new Error("title-weekend: leagues " + twd.leagues.map((l) => l.id));
             console.log("ok: site/title-weekend");

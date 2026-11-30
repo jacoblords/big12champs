@@ -4,6 +4,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap">
 <style>
+/*__CFBUI_CSS__*/
 /* Title weekend: every league's championship game on one page. The league pages' sheet (tokens,
    type, header), with each game as a poster in its two teams' colors. */
 :root {
@@ -195,25 +196,15 @@ a { color: var(--accent); }
 .run a b { font-family: var(--display); font-weight: 700; letter-spacing: 0.04em; font-size: 1rem; }
 .band .tbdq { font-family: var(--display); font-weight: 700; font-size: clamp(1.6rem, 5vw, 2.4rem); text-transform: uppercase; text-align: center; padding-block: 10px 4px; opacity: 0.9; }
 /* in-game win probability, as on the gameday pages */
-.wp { display: grid; gap: 2px; }
-.wp-lab { display: flex; justify-content: space-between; font-size: 0.78rem; color: var(--muted); font-variant-numeric: tabular-nums; }
-.wp-lab b { color: var(--ink); font-weight: 600; }
-.wp-s { font-style: normal; color: var(--ink); font-weight: 700; margin-left: 6px; }
-.wp svg { display: block; width: 100%; height: 90px; border-block: 1px dotted var(--line); }
-.wp .q { stroke: var(--line); stroke-dasharray: 2 3; vector-effect: non-scaling-stroke; }
-.wp .m { stroke: var(--muted); vector-effect: non-scaling-stroke; }
-.wp .f { opacity: 0.3; }
-.wp .l { fill: none; stroke: var(--ink); stroke-width: 1.5; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
-.wp-plot { position: relative; cursor: crosshair; touch-action: pan-y; }
-.wp-hl { position: absolute; top: 0; bottom: 0; width: 0; border-left: 1.5px solid var(--ink); pointer-events: none; }
-.wp-t { position: absolute; top: -2px; transform: translate(-50%, -100%); background: var(--ink); color: var(--surface); font-size: 0.68rem; font-weight: 600; padding: 1px 6px; border-radius: 5px; white-space: nowrap; font-variant-numeric: tabular-nums; }
-.wp-q { position: relative; height: 1.2em; font-size: 0.68rem; color: var(--muted); }
-.wp-q span { position: absolute; transform: translateX(-50%); }
+/* the win-probability chart: cfb-kit's shared one (vendor/cfb-kit/ui), in this page's colors */
+.cfb-wp { --cfb-surface: var(--surface); --cfb-ink: var(--ink); --cfb-muted: var(--muted); --cfb-line: var(--line); --cfb-accent: var(--accent); }
+.cfb-wp svg { height: 90px; }
+.cfb-wp-lab { font-size: 0.78rem; }
 footer { padding-block: 30px 40px; font-size: 0.85rem; color: var(--muted); display: grid; gap: 6px; }
 /* the team with the ball, in a game under way */
-.ball { display: inline-block; width: 1.15em; height: 0.75em; margin-left: 0.4em; vertical-align: -0.05em; flex: none; }
-.side .nm .ball { width: 0.62em; height: 0.4em; vertical-align: 0.15em; margin-left: 0.25em; }
-.slot .m .ball { margin-left: 0.25em; }
+.cfb-ball { display: inline-block; width: 1.15em; height: 0.75em; margin-left: 0.4em; vertical-align: -0.05em; flex: none; }
+.side .nm .cfb-ball { width: 0.62em; height: 0.4em; vertical-align: 0.15em; margin-left: 0.25em; }
+.slot .m .cfb-ball { margin-left: 0.25em; }
 </style>
 
 <div class="wrap" id="page" aria-busy="true">
@@ -229,14 +220,14 @@ footer { padding-block: 30px 40px; font-size: 0.85rem; color: var(--muted); disp
   <footer id="foot"></footer>
 </div>
 
+<script>/*__CFBUI__*/</script>
 <script>
 "use strict";
 // the live-scores worker (trigger/worker.mjs), from the LIVE_URL build setting; "" means none
 const LIVE_URL = /*__LIVE__*/"";
 const $ = (id) => document.getElementById(id);
-// The team with the ball in a game under way: a small football by its name (ESPN's summary, via
-// the live-scores worker). Outlined in white so it reads on a team color too.
-const BALL = `<svg class="ball" viewBox="0 0 22 14" role="img" aria-label="Has the ball"><title>Has the ball</title><ellipse cx="11" cy="7" rx="10" ry="6" fill="#8a4b22" stroke="#fff" stroke-width="1.2"/><path d="M7 7h8M9 5.4v3.2M11 5.4v3.2M13 5.4v3.2" stroke="#fff" stroke-width="1.1" stroke-linecap="round"/></svg>`;
+// The team with the ball in a game under way: cfb-ui's football (vendor/cfb-kit/ui).
+const BALL = CfbUI.BALL;
 const isPossession = (v) => v == null || (typeof v === "string" && /^\d{1,12}$/.test(v));
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const safeColor = (c) => (/^#[0-9a-fA-F]{6}$/.test(c || "") ? c : /^#[0-9a-fA-F]{3}$/.test(c || "") ? "#" + c.slice(1).replace(/./g, "$&$&") : "#666666");
@@ -453,31 +444,19 @@ function app(DATA) {
     const a = list(A, ca), b = list(B, cb);
     return a || b ? `<div class="blk"><h3>Players to watch</h3><div class="lead"><ul aria-label="${esc(A.abbr)}">${a}</ul><ul aria-label="${esc(B.abbr)}">${b}</ul></div><p class="note">ESPN's season leaders.</p></div>` : "";
   }
-  // ESPN's in-game win probability: the first team's side on top, shaded toward whoever leads
+  // ESPN's in-game win probability, by cfb-ui (vendor/cfb-kit/ui): the poster's first team on
+  // top, each side in its band color. Scrub it with a pointer, a finger or the arrow keys.
   function wpChart(g, A, B, ca, cb) {
-    const w = wp(g), pts = (w && w.pts) || [];
-    if (pts.length < 2 || (!liveNow(g) && !done(g))) return "";
-    const W = 300, H = 80, mid = H / 2, tMax = Math.max(3600, pts[pts.length - 1][0]);
-    // stored as the home team's odds; the chart's top is A
-    const v = (x) => (A.home ? 1000 - x : x);
-    const X = (t) => ((t / tMax) * W).toFixed(1), Y = (x) => ((Math.min(Math.max(v(x), 0), 1000) / 1000) * H).toFixed(1);
-    const line = pts.map(([t, x]) => `${X(t)},${Y(x)}`).join(" ");
-    const area = `0,${mid} ${line} ${X(pts[pts.length - 1][0])},${mid}`;
-    const id = "wp" + String(g.id).replace(/[^0-9A-Za-z]/g, "");
-    const quarters = [900, 1800, 2700].map((t) => `<line x1="${X(t)}" x2="${X(t)}" y1="0" y2="${H}" class="q"/>`).join("");
-    const labels = ["1st", "2nd", "3rd", "4th"].map((q, n) => `<span style="left:${((n * 900 + 450) / tMax * 100).toFixed(1)}%">${q}</span>`).join("")
-      + (tMax > 3600 ? `<span style="left:${((3600 + tMax) / 2 / tMax * 100).toFixed(1)}%">OT</span>` : "");
-    const pB = v(pts[pts.length - 1][1]) / 1000, final = done(g);
-    wpData.set(String(g.id), { pts, tMax, final, flip: A.home, sc: w.sc });
-    const lab = (s, p) => `<div class="wp-lab"><span>${esc(s.abbr)}<i class="wp-s"></i></span><b data-now="${winPct(p, final)}">${winPct(p, final)}</b></div>`;
-    // the line is B's odds from the top, so A's area sits above the middle
-    return `<div class="wp" role="img" aria-label="ESPN win probability: ${esc(A.abbr)} ${winPct(1 - pB, final)}, ${esc(B.abbr)} ${winPct(pB, final)}">
-      ${lab(A, 1 - pB)}<div class="wp-plot" data-gid="${esc(g.id)}"><svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
-      <defs><clipPath id="${id}a"><rect x="0" y="0" width="${W}" height="${mid}"/></clipPath><clipPath id="${id}h"><rect x="0" y="${mid}" width="${W}" height="${mid}"/></clipPath></defs>
-      ${quarters}<line x1="0" x2="${W}" y1="${mid}" y2="${mid}" class="m"/>
-      <polygon points="${area}" fill="${ca}" clip-path="url(#${id}a)" class="f"/><polygon points="${area}" fill="${cb}" clip-path="url(#${id}h)" class="f"/>
-      <polyline points="${line}" class="l"/></svg><div class="wp-hl" hidden><span class="wp-t"></span></div></div>
-      <div class="wp-q" aria-hidden="true">${labels}</div>${lab(B, pB)}</div>`;
+    const w = wp(g);
+    if (!w || !w.pts || w.pts.length < 2 || (!liveNow(g) && !done(g))) return "";
+    const [as, hs] = score(g), win = winnerOf(g);
+    const side = (s, sc) => ({ id: s.id, abbr: s.abbr, name: s.name, score: sc == null ? undefined : sc });
+    const [away, home] = A.home ? [B, A] : [A, B];
+    return CfbUI.chart({
+      id: String(g.id), date: g.date, state: done(g) ? "post" : "in", canceled: !!g.canceled,
+      winner: win ? (win === g.home ? "home" : "away") : null,
+      away: side(away, as), home: side(home, hs), wp: w,
+    }, { top: A.home ? "home" : "away", colors: [ca, cb] });
   }
 
   $("foot").innerHTML = `<span>Schedules, lines, win odds, season leaders and live win probability from ESPN; CFP rankings from the committee's latest Top 25. Updated ${esc(new Date(DATA.fetchedAt).toLocaleString("en-US", { month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }))}.</span>
@@ -485,50 +464,8 @@ function app(DATA) {
   return { liveIds: () => L.map((l) => l.title).filter(underWay).map((g) => g.id) };
 }
 
-// hover (or drag a finger) along a chart: the clock at that moment, both teams' odds then, and the
-// score then beside each name
-const wpData = new Map();
-// The score at a moment, from a chart's score track (sc: [seconds, away, home] at each change,
-// from fetch_data.py or the live worker): the last change at or before it. None without a track.
-function scoreAt(sc, t) {
-  let s = null;
-  for (const e of sc || []) { if (e[0] > t) break; s = e; }
-  return s;
-}
-function gameClock(t) {
-  if (t >= 3600) return "OT";
-  const q = Math.floor(t / 900), left = 900 - (t % 900);
-  return `${["1st", "2nd", "3rd", "4th"][q]} ${Math.floor(left / 60)}:${String(Math.round(left % 60)).padStart(2, "0")}`;
-}
-function readWp(plot, clientX) {
-  const d = wpData.get(plot.dataset.gid), box = plot.closest(".wp");
-  if (!d || !box) return;
-  const r = plot.getBoundingClientRect(), f = Math.min(Math.max((clientX - r.left) / r.width, 0), 1);
-  const t = f * d.tMax, pts = d.pts, last = pts.length - 1;
-  if (t > pts[last][0]) return leaveWp(plot);
-  let lo = 0, hi = last;
-  while (lo < hi) { const m = (lo + hi + 1) >> 1; if (pts[m][0] <= t) lo = m; else hi = m - 1; }
-  const pB = (d.flip ? 1000 - pts[lo][1] : pts[lo][1]) / 1000, final = d.final && lo === last;
-  const hl = plot.querySelector(".wp-hl");
-  hl.hidden = false;
-  hl.style.left = `${((pts[lo][0] / d.tMax) * 100).toFixed(2)}%`;
-  hl.querySelector(".wp-t").textContent = final ? "Final" : gameClock(pts[lo][0]);
-  const [top, bottom] = box.querySelectorAll(".wp-lab b");
-  top.textContent = winPct(1 - pB, final); bottom.textContent = winPct(pB, final);
-  // the track is [t, away, home]; the chart's top team is the home team when flipped
-  const s = scoreAt(d.sc, pts[lo][0]), [sTop, sBottom] = box.querySelectorAll(".wp-s");
-  sTop.textContent = s ? s[d.flip ? 2 : 1] : ""; sBottom.textContent = s ? s[d.flip ? 1 : 2] : "";
-}
-function leaveWp(plot) {
-  const hl = plot.querySelector(".wp-hl"), box = plot.closest(".wp");
-  if (hl) hl.hidden = true;
-  if (box) for (const b of box.querySelectorAll(".wp-lab b")) b.textContent = b.dataset.now;
-  if (box) for (const s of box.querySelectorAll(".wp-s")) s.textContent = "";
-}
-const wpPlot = (el) => (el && el.closest ? el.closest(".wp-plot") : null);
-document.addEventListener("pointermove", (e) => { const p = wpPlot(e.target); if (p) readWp(p, e.clientX); });
-document.addEventListener("pointerdown", (e) => { const p = wpPlot(e.target); if (p) readWp(p, e.clientX); });
-document.addEventListener("pointerout", (e) => { const p = wpPlot(e.target); if (p && wpPlot(e.relatedTarget) !== p) leaveWp(p); });
+// scrubbing the charts (pointer, finger, arrow keys): cfb-ui's, for every chart, now and redrawn
+CfbUI.attach(document);
 
 // Load, show, then follow along while the page is on screen: page-data.json every minute (a new
 // build: results, lines, a matchup set), and the live worker every 30 seconds while a title game is

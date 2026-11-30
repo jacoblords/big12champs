@@ -50,6 +50,19 @@ FPI_TTL = dt.timedelta(hours=6)
 CFP_TTL = dt.timedelta(hours=6)
 CFP_FINAL_AFTER = dt.timedelta(days=6)  # selection day: Sunday after the title games
 HERE = Path(__file__).resolve().parent
+# cfb-kit's shared game card and win-probability chart (a git submodule; Gameday Stakes draws
+# them too), inlined into each page like engine.js so a page stays one file plus its data.
+CFBUI = HERE / "vendor" / "cfb-kit" / "ui"
+
+
+def with_cfbui(page):
+    """A page template with cfb-ui's script and stylesheet in place of its two placeholders."""
+    js, css = (CFBUI / "cfb-ui.js").read_text(), (CFBUI / "cfb-ui.css").read_text()
+    if "</script" in js.lower() or "</style" in css.lower():
+        raise ValueError("cfb-ui would close its own <script> or <style> early")
+    if page.count("/*__CFBUI__*/") != 1 or page.count("/*__CFBUI_CSS__*/") != 1:
+        raise ValueError("a page needs one /*__CFBUI__*/ and one /*__CFBUI_CSS__*/")
+    return page.replace("/*__CFBUI_CSS__*/", css, 1).replace("/*__CFBUI__*/", js, 1)
 
 calls = 0
 
@@ -870,7 +883,7 @@ def main():
                 print(f"exact odds unavailable ({e}); the page will use simulation")
                 data.pop("exact", None)
     payload = json.dumps(data, separators=(",", ":"))
-    tpl = ((HERE / "app.html").read_text().replace("/*__ENGINE__*/", (HERE / "engine.js").read_text())
+    tpl = (with_cfbui((HERE / "app.html").read_text()).replace("/*__ENGINE__*/", (HERE / "engine.js").read_text())
            .replace('/*__LIVE__*/""', json.dumps(live_url()), 1)
            .replace("<title>Title Paths</title>", f"<title>{league['name']} Title Paths</title>", 1))
     # Written every run, changed or not: one deploy carries every league's page, so a run that
