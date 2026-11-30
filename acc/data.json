@@ -7,45 +7,34 @@
    "name": "Big 12",
    "path": "",
    "group": 4,
-   "logo": "logos/c046db7181745023.png",
-   "logoDark": "logos/1570a062998c6a04.png",
    "sponsor": {
-    "name": "Monster Energy",
-    "logo": "logos/af1676412c64e865.png"
+    "name": "Monster Energy"
    }
   },
   {
    "id": "sec",
    "name": "SEC",
    "path": "sec/",
-   "group": 8,
-   "logo": "logos/6e4d4654eba315be.png",
-   "logoDark": "logos/6e4d4654eba315be.png"
+   "group": 8
   },
   {
    "id": "acc",
    "name": "ACC",
    "path": "acc/",
-   "group": 1,
-   "logo": "logos/5afb22e530e72b68.png",
-   "logoDark": "logos/ca6afd1f284debd1.png"
+   "group": 1
   },
   {
    "id": "big10",
    "name": "Big Ten",
    "path": "big10/",
-   "group": 5,
-   "logo": "logos/c7eb872c98c059d8.png",
-   "logoDark": "logos/d829bbbe10b6b319.png"
+   "group": 5
   },
   {
    "id": "pac12",
    "name": "Pac-12",
    "path": "pac12/",
    "group": 9,
-   "lastConfWeek": 12,
-   "logo": "logos/f791cb82b7179397.png",
-   "logoDark": "logos/a561f8576da7470c.png"
+   "lastConfWeek": 12
   }
  ],
  "season": 2026,
@@ -54,7 +43,7 @@
   "scheduleCheckedAt": "2026-11-30T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-30T19:20Z",
+  "checkedAt": "2026-11-30T19:36Z",
   "nextResultCheck": null,
   "updatedAt": "2026-11-30T18:30Z",
   "espnCalls": 0,
@@ -148,8 +137,6 @@
    "short": "Miami",
    "color": "#f47423",
    "alt": "#035131",
-   "logo": "logos/5f87096e8a2f7ec4.png",
-   "logoDark": "logos/5f87096e8a2f7ec4.png",
    "fpi": 24.375
   },
   {
@@ -159,8 +146,6 @@
    "short": "Wake Forest",
    "color": "#ceb888",
    "alt": "#2c2a29",
-   "logo": "logos/30e79970a09a54f1.png",
-   "logoDark": "logos/2e2536e6c1ecf742.png",
    "fpi": 20.992
   },
   {
@@ -170,8 +155,6 @@
    "short": "SMU",
    "color": "#a80000",
    "alt": "#0033a1",
-   "logo": "logos/af50e47ef263370b.png",
-   "logoDark": "logos/e7f80c2504adc060.png",
    "fpi": 7.357
   },
   {
@@ -181,8 +164,6 @@
    "short": "Duke",
    "color": "#00539b",
    "alt": "#ffffff",
-   "logo": "logos/6cf601582bbafea9.png",
-   "logoDark": "logos/f5b02e8d7a589be0.png",
    "fpi": 10.627
   },
   {
@@ -192,8 +173,6 @@
    "short": "Louisville",
    "color": "#c9001f",
    "alt": "#ffffff",
-   "logo": "logos/7d50e503e7a06a47.png",
-   "logoDark": "logos/7d50e503e7a06a47.png",
    "fpi": 15.145
   },
   {
@@ -203,8 +182,6 @@
    "short": "Clemson",
    "color": "#f56600",
    "alt": "#ffffff",
-   "logo": "logos/3e4ea44ef0928ef0.png",
-   "logoDark": "logos/43d5833b70c2039e.png",
    "fpi": 5.9
   },
   {
@@ -214,8 +191,6 @@
    "short": "Pitt",
    "color": "#003594",
    "alt": "#ffb81c",
-   "logo": "logos/d9d5d28605f68ebc.png",
-   "logoDark": "logos/7c1fd9c7fa4e3550.png",
    "fpi": 2.456
   },
   {
@@ -225,8 +200,6 @@
    "short": "Virginia Tech",
    "color": "#6a2c3e",
    "alt": "#cf4520",
-   "logo": "logos/4b5a14d5d45e4040.png",
-   "logoDark": "logos/585659dcdbc5f9b2.png",
    "fpi": 0.938
   },
   {
@@ -236,8 +209,6 @@
    "short": "North Carolina",
    "color": "#7bafd4",
    "alt": "#13294b",
-   "logo": "logos/f4ef3bb47d4a4600.png",
-   "logoDark": "logos/176b07e1ae9b5431.png",
    "fpi": 8.396
   },
   {
@@ -247,8 +218,6 @@
    "short": "Florida St",
    "color": "#782f40",
    "alt": "#ceb888",
-   "logo": "logos/6c260600cc11616a.png",
-   "logoDark": "logos/6c260600cc11616a.png",
    "fpi": 4.231
   },
   {
@@ -258,8 +227,6 @@
    "short": "Stanford",
    "color": "#8c1515",
    "alt": "#ffffff",
-   "logo": "logos/50bdbbb4d5e3c76d.png",
-   "logoDark": "logos/79f1bec51971a71e.png",
    "fpi": -5.087
   },
   {
@@ -269,8 +236,6 @@
    "short": "Virginia",
    "color": "#232d4b",
    "alt": "#f84c1e",
-   "logo": "logos/89f41bb84662035d.png",
-   "logoDark": "logos/9dba307cf96d8cdb.png",
    "fpi": 6.534
   },
   {
@@ -280,8 +245,6 @@
    "short": "NC State",
    "color": "#cc0000",
    "alt": "#ffffff",
-   "logo": "logos/5d19554cfa93aae1.png",
-   "logoDark": "logos/5d19554cfa93aae1.png",
    "fpi": -0.242
   },
   {
@@ -291,8 +254,6 @@
    "short": "Boston College",
    "color": "#8c2232",
    "alt": "#dbcca6",
-   "logo": "logos/5eb318a66941c49a.png",
-   "logoDark": "logos/5e2f5a6e800152b1.png",
    "fpi": -4.856
   },
   {
@@ -302,8 +263,6 @@
    "short": "Syracuse",
    "color": "#000e54",
    "alt": "#ff431b",
-   "logo": "logos/b0683da7845f99a2.png",
-   "logoDark": "logos/eeab9ac512db9431.png",
    "fpi": -0.114
   },
   {
@@ -313,8 +272,6 @@
    "short": "California",
    "color": "#041e42",
    "alt": "#ffc72c",
-   "logo": "logos/f8967741e1b50a8e.png",
-   "logoDark": "logos/b07e654d48956a24.png",
    "fpi": -6.872
   },
   {
@@ -324,8 +281,6 @@
    "short": "Georgia Tech",
    "color": "#b3a369",
    "alt": "#ffffff",
-   "logo": "logos/a85cc9b41ddb188a.png",
-   "logoDark": "logos/d187456a62830e2a.png",
    "fpi": -4.881
   }
  ],

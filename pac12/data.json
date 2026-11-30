@@ -7,45 +7,34 @@
    "name": "Big 12",
    "path": "",
    "group": 4,
-   "logo": "logos/c046db7181745023.png",
-   "logoDark": "logos/1570a062998c6a04.png",
    "sponsor": {
-    "name": "Monster Energy",
-    "logo": "logos/af1676412c64e865.png"
+    "name": "Monster Energy"
    }
   },
   {
    "id": "sec",
    "name": "SEC",
    "path": "sec/",
-   "group": 8,
-   "logo": "logos/6e4d4654eba315be.png",
-   "logoDark": "logos/6e4d4654eba315be.png"
+   "group": 8
   },
   {
    "id": "acc",
    "name": "ACC",
    "path": "acc/",
-   "group": 1,
-   "logo": "logos/5afb22e530e72b68.png",
-   "logoDark": "logos/ca6afd1f284debd1.png"
+   "group": 1
   },
   {
    "id": "big10",
    "name": "Big Ten",
    "path": "big10/",
-   "group": 5,
-   "logo": "logos/c7eb872c98c059d8.png",
-   "logoDark": "logos/d829bbbe10b6b319.png"
+   "group": 5
   },
   {
    "id": "pac12",
    "name": "Pac-12",
    "path": "pac12/",
    "group": 9,
-   "lastConfWeek": 12,
-   "logo": "logos/f791cb82b7179397.png",
-   "logoDark": "logos/a561f8576da7470c.png"
+   "lastConfWeek": 12
   }
  ],
  "season": 2026,
@@ -56,7 +45,7 @@
   "fpiCheckedAt": "2026-11-29T14:31Z",
   "fpiRun": "2026-11-29T09:00Z",
   "cfpCheckedAt": "2026-11-30T15:00Z",
-  "checkedAt": "2026-11-30T19:20Z",
+  "checkedAt": "2026-11-30T19:36Z",
   "nextResultCheck": null,
   "updatedAt": "2026-11-30T08:00Z",
   "espnCalls": 0,
@@ -148,8 +137,6 @@
    "short": "Boise St",
    "color": "#0033a0",
    "alt": "#d64309",
-   "logo": "logos/e3f99f13eb201228.png",
-   "logoDark": "logos/e3f99f13eb201228.png",
    "fpi": 9.396
   },
   {
@@ -159,8 +146,6 @@
    "short": "Texas St",
    "color": "#501214",
    "alt": "#6a5638",
-   "logo": "logos/bce6a1d6ee85c199.png",
-   "logoDark": "logos/bce6a1d6ee85c199.png",
    "fpi": 3.611
   },
   {
@@ -170,8 +155,6 @@
    "short": "San Diego St",
    "color": "#a6192e",
    "alt": "#000000",
-   "logo": "logos/f13560f6d1b73ed3.png",
-   "logoDark": "logos/dbd06553ef6f1fb6.png",
    "fpi": -6.59
   },
   {
@@ -181,8 +164,6 @@
    "short": "Oregon St",
    "color": "#dc4405",
    "alt": "#000000",
-   "logo": "logos/c787b3ff1f1c2845.png",
-   "logoDark": "logos/59ff3adf6506077c.png",
    "fpi": 3.644
   },
   {
@@ -192,8 +173,6 @@
    "short": "Fresno St",
    "color": "#b1102b",
    "alt": "#13284c",
-   "logo": "logos/9f26e788d0aff3cf.png",
-   "logoDark": "logos/ac57e6b13810addd.png",
    "fpi": -1.635
   },
   {
@@ -203,8 +182,6 @@
    "short": "Utah State",
    "color": "#0f2439",
    "alt": "#ffffff",
-   "logo": "logos/892075094c6d7518.png",
-   "logoDark": "logos/b0224467b4700ca2.png",
    "fpi": -4.593
   },
   {
@@ -214,8 +191,6 @@
    "short": "Colorado St",
    "color": "#004c23",
    "alt": "#c8c372",
-   "logo": "logos/8160a097e6c334d6.png",
-   "logoDark": "logos/8160a097e6c334d6.png",
    "fpi": -15.411
   },
   {
@@ -225,8 +200,6 @@
    "short": "Washington St",
    "color": "#a60f2d",
    "alt": "#4d4d4d",
-   "logo": "logos/a7ad84e5edc4ac0b.png",
-   "logoDark": "logos/fab62beb27f06287.png",
    "fpi": -5.881
   }
  ],

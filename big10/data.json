@@ -7,45 +7,34 @@
    "name": "Big 12",
    "path": "",
    "group": 4,
-   "logo": "logos/c046db7181745023.png",
-   "logoDark": "logos/1570a062998c6a04.png",
    "sponsor": {
-    "name": "Monster Energy",
-    "logo": "logos/af1676412c64e865.png"
+    "name": "Monster Energy"
    }
   },
   {
    "id": "sec",
    "name": "SEC",
    "path": "sec/",
-   "group": 8,
-   "logo": "logos/6e4d4654eba315be.png",
-   "logoDark": "logos/6e4d4654eba315be.png"
+   "group": 8
   },
   {
    "id": "acc",
    "name": "ACC",
    "path": "acc/",
-   "group": 1,
-   "logo": "logos/5afb22e530e72b68.png",
-   "logoDark": "logos/ca6afd1f284debd1.png"
+   "group": 1
   },
   {
    "id": "big10",
    "name": "Big Ten",
    "path": "big10/",
-   "group": 5,
-   "logo": "logos/c7eb872c98c059d8.png",
-   "logoDark": "logos/d829bbbe10b6b319.png"
+   "group": 5
   },
   {
    "id": "pac12",
    "name": "Pac-12",
    "path": "pac12/",
    "group": 9,
-   "lastConfWeek": 12,
-   "logo": "logos/f791cb82b7179397.png",
-   "logoDark": "logos/a561f8576da7470c.png"
+   "lastConfWeek": 12
   }
  ],
  "season": 2026,
@@ -54,7 +43,7 @@
   "scheduleCheckedAt": "2026-11-30T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-30T19:20Z",
+  "checkedAt": "2026-11-30T19:36Z",
   "nextResultCheck": null,
   "updatedAt": "2026-11-30T08:00Z",
   "espnCalls": 0,
@@ -148,8 +137,6 @@
    "short": "UCLA",
    "color": "#2774ae",
    "alt": "#f2a900",
-   "logo": "logos/2a03859e447653f8.png",
-   "logoDark": "logos/3f46a7a1e392a6d8.png",
    "fpi": 10.012
   },
   {
@@ -159,8 +146,6 @@
    "short": "Indiana",
    "color": "#970310",
    "alt": "#ffffff",
-   "logo": "logos/de004a8bbf2e6f1a.png",
-   "logoDark": "logos/13c30d7171166669.png",
    "fpi": 21.092
   },
   {
@@ -170,8 +155,6 @@
    "short": "Iowa",
    "color": "#231f20",
    "alt": "#fcd116",
-   "logo": "logos/309c6eaab6047306.png",
-   "logoDark": "logos/9241225b2dbe716b.png",
    "fpi": 17.294
   },
   {
@@ -181,8 +164,6 @@
    "short": "USC",
    "color": "#9d2235",
    "alt": "#ffc72c",
-   "logo": "logos/0cf85f0edfa83416.png",
-   "logoDark": "logos/0cf85f0edfa83416.png",
    "fpi": 15.98
   },
   {
@@ -192,8 +173,6 @@
    "short": "Oregon",
    "color": "#00934b",
    "alt": "#fff41b",
-   "logo": "logos/f4750374aef32303.png",
-   "logoDark": "logos/7e6f56f216d771c4.png",
    "fpi": 19.825
   },
   {
@@ -203,8 +182,6 @@
    "short": "Ohio State",
    "color": "#ba0c2f",
    "alt": "#a8adb4",
-   "logo": "logos/fc8572d017b3b606.png",
-   "logoDark": "logos/c637562beb451045.png",
    "fpi": 24.635
   },
   {
@@ -214,8 +191,6 @@
    "short": "Wisconsin",
    "color": "#a00000",
    "alt": "#ffffff",
-   "logo": "logos/5df6a70598c234ac.png",
-   "logoDark": "logos/5df6a70598c234ac.png",
    "fpi": 10.934
   },
   {
@@ -225,8 +200,6 @@
    "short": "Illinois",
    "color": "#ff5f05",
    "alt": "#13294b",
-   "logo": "logos/63c8d5221678f44e.png",
-   "logoDark": "logos/fa0d47726617dc28.png",
    "fpi": 5.93
   },
   {
@@ -236,8 +209,6 @@
    "short": "Northwestern",
    "color": "#492f92",
    "alt": "#ffffff",
-   "logo": "logos/664676ce82b36e0c.png",
-   "logoDark": "logos/c3f0e6fed1f6b3ff.png",
    "fpi": 12.22
   },
   {
@@ -247,8 +218,6 @@
    "short": "Minnesota",
    "color": "#5e0a2f",
    "alt": "#fab41c",
-   "logo": "logos/bcca1bc21dfc0afa.png",
-   "logoDark": "logos/bcca1bc21dfc0afa.png",
    "fpi": 0.033
   },
   {
@@ -258,8 +227,6 @@
    "short": "Penn State",
    "color": "#061440",
    "alt": "#ffffff",
-   "logo": "logos/b6613031750b4153.png",
-   "logoDark": "logos/5fe957a0748cabd4.png",
    "fpi": 11.244
   },
   {
@@ -269,8 +236,6 @@
    "short": "Washington",
    "color": "#33006f",
    "alt": "#e8d3a2",
-   "logo": "logos/299bf6e87f9076aa.png",
-   "logoDark": "logos/299bf6e87f9076aa.png",
    "fpi": 9.375
   },
   {
@@ -280,8 +245,6 @@
    "short": "Michigan",
    "color": "#00274c",
    "alt": "#ffcb05",
-   "logo": "logos/4bbfc28871033d95.png",
-   "logoDark": "logos/523c3368bebb014d.png",
    "fpi": 6.129
   },
   {
@@ -291,8 +254,6 @@
    "short": "Nebraska",
    "color": "#e31937",
    "alt": "#ffffff",
-   "logo": "logos/e45a619a02540904.png",
-   "logoDark": "logos/e45a619a02540904.png",
    "fpi": 13.663
   },
   {
@@ -302,8 +263,6 @@
    "short": "Purdue",
    "color": "#ceb888",
    "alt": "#000000",
-   "logo": "logos/372253c976757dec.png",
-   "logoDark": "logos/30caea092438da56.png",
    "fpi": -1.118
   },
   {
@@ -313,8 +272,6 @@
    "short": "Maryland",
    "color": "#ce1126",
    "alt": "#ffffff",
-   "logo": "logos/12705905b9531e74.png",
-   "logoDark": "logos/dc37d16f9d946e65.png",
    "fpi": -1.607
   },
   {
@@ -324,8 +281,6 @@
    "short": "Michigan St",
    "color": "#173f35",
    "alt": "#ffffff",
-   "logo": "logos/10f2ba6ba367ab9a.png",
-   "logoDark": "logos/d59dd9a533698724.png",
    "fpi": 0.251
   },
   {
@@ -335,8 +290,6 @@
    "short": "Rutgers",
    "color": "#ce0e2d",
    "alt": "#ffffff",
-   "logo": "logos/6a39232050a123ba.png",
-   "logoDark": "logos/13d05dd23b59605e.png",
    "fpi": -5.133
   }
  ],

@@ -7,45 +7,34 @@
    "name": "Big 12",
    "path": "",
    "group": 4,
-   "logo": "logos/c046db7181745023.png",
-   "logoDark": "logos/1570a062998c6a04.png",
    "sponsor": {
-    "name": "Monster Energy",
-    "logo": "logos/af1676412c64e865.png"
+    "name": "Monster Energy"
    }
   },
   {
    "id": "sec",
    "name": "SEC",
    "path": "sec/",
-   "group": 8,
-   "logo": "logos/6e4d4654eba315be.png",
-   "logoDark": "logos/6e4d4654eba315be.png"
+   "group": 8
   },
   {
    "id": "acc",
    "name": "ACC",
    "path": "acc/",
-   "group": 1,
-   "logo": "logos/5afb22e530e72b68.png",
-   "logoDark": "logos/ca6afd1f284debd1.png"
+   "group": 1
   },
   {
    "id": "big10",
    "name": "Big Ten",
    "path": "big10/",
-   "group": 5,
-   "logo": "logos/c7eb872c98c059d8.png",
-   "logoDark": "logos/d829bbbe10b6b319.png"
+   "group": 5
   },
   {
    "id": "pac12",
    "name": "Pac-12",
    "path": "pac12/",
    "group": 9,
-   "lastConfWeek": 12,
-   "logo": "logos/f791cb82b7179397.png",
-   "logoDark": "logos/a561f8576da7470c.png"
+   "lastConfWeek": 12
   }
  ],
  "season": 2026,
@@ -54,7 +43,7 @@
   "scheduleCheckedAt": "2026-11-30T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-30T19:20Z",
+  "checkedAt": "2026-11-30T19:36Z",
   "nextResultCheck": null,
   "updatedAt": "2026-11-30T08:00Z",
   "espnCalls": 0,
@@ -148,8 +137,6 @@
    "short": "Georgia",
    "color": "#ba0c2f",
    "alt": "#2c2a29",
-   "logo": "logos/2019e366ed2859c5.png",
-   "logoDark": "logos/2019e366ed2859c5.png",
    "fpi": 30.037
   },
   {
@@ -159,8 +146,6 @@
    "short": "Alabama",
    "color": "#9e1b32",
    "alt": "#ffffff",
-   "logo": "logos/0f454d4342752595.png",
-   "logoDark": "logos/7c9bdb3cbe87f90a.png",
    "fpi": 22.7
   },
   {
@@ -170,8 +155,6 @@
    "short": "Kentucky",
    "color": "#0033a0",
    "alt": "#ffffff",
-   "logo": "logos/a4d6a36697c443ed.png",
-   "logoDark": "logos/f83412e8d74b81b1.png",
    "fpi": 9.679
   },
   {
@@ -181,8 +164,6 @@
    "short": "Texas",
    "color": "#af5c37",
    "alt": "#ffffff",
-   "logo": "logos/253ed3124987ff54.png",
-   "logoDark": "logos/1fc51db63a45c38e.png",
    "fpi": 25.147
   },
   {
@@ -192,8 +173,6 @@
    "short": "Tennessee",
    "color": "#ff8200",
    "alt": "#ffffff",
-   "logo": "logos/f1ab250041cc5008.png",
-   "logoDark": "logos/30fb5179b4b1ad58.png",
    "fpi": 18.946
   },
   {
@@ -203,8 +182,6 @@
    "short": "Ole Miss",
    "color": "#13294b",
    "alt": "#cf142b",
-   "logo": "logos/b589b5a29806f21d.png",
-   "logoDark": "logos/5b708527c57cad42.png",
    "fpi": 18.497
   },
   {
@@ -214,8 +191,6 @@
    "short": "South Carolina",
    "color": "#73000a",
    "alt": "#000000",
-   "logo": "logos/79cff67a614150a0.png",
-   "logoDark": "logos/ca29b1ac3de083ef.png",
    "fpi": 9.161
   },
   {
@@ -225,8 +200,6 @@
    "short": "LSU",
    "color": "#461d76",
    "alt": "#fdd023",
-   "logo": "logos/d5a4d2cf05760cf7.png",
-   "logoDark": "logos/8b2b4392f36a9e30.png",
    "fpi": 20.658
   },
   {
@@ -236,8 +209,6 @@
    "short": "Missouri",
    "color": "#f1b82d",
    "alt": "#000000",
-   "logo": "logos/70eb8f4bd84ad046.png",
-   "logoDark": "logos/70eb8f4bd84ad046.png",
    "fpi": 12.389
   },
   {
@@ -247,8 +218,6 @@
    "short": "Oklahoma",
    "color": "#990000",
    "alt": "#ffffff",
-   "logo": "logos/3442532cbf367c96.png",
-   "logoDark": "logos/ff23b5c52ad8dd47.png",
    "fpi": 14.917
   },
   {
@@ -258,8 +227,6 @@
    "short": "Florida",
    "color": "#0021a5",
    "alt": "#fa4616",
-   "logo": "logos/4594301230989fa5.png",
-   "logoDark": "logos/0e6b9bc6a60a562d.png",
    "fpi": 13.317
   },
   {
@@ -269,8 +236,6 @@
    "short": "Auburn",
    "color": "#002b5c",
    "alt": "#f26522",
-   "logo": "logos/197b0c44867b27c8.png",
-   "logoDark": "logos/1a4af6b10a59f56a.png",
    "fpi": 11.564
   },
   {
@@ -280,8 +245,6 @@
    "short": "Mississippi St",
    "color": "#5d1725",
    "alt": "#c1c6c8",
-   "logo": "logos/ed0116f567489566.png",
-   "logoDark": "logos/2b7ccc8011f2630e.png",
    "fpi": 3.17
   },
   {
@@ -291,8 +254,6 @@
    "short": "Texas A&M",
    "color": "#500000",
    "alt": "#ffffff",
-   "logo": "logos/bcaa2b43de9a766c.png",
-   "logoDark": "logos/37d4410b3993249f.png",
    "fpi": 10.463
   },
   {
@@ -302,8 +263,6 @@
    "short": "Vanderbilt",
    "color": "#000000",
    "alt": "#cfae70",
-   "logo": "logos/e6391af62911c229.png",
-   "logoDark": "logos/adca3979340444cc.png",
    "fpi": 1.566
   },
   {
@@ -313,8 +272,6 @@
    "short": "Arkansas",
    "color": "#a32136",
    "alt": "#ffffff",
-   "logo": "logos/937b729036624fc8.png",
-   "logoDark": "logos/937b729036624fc8.png",
    "fpi": 2.427
   }
  ],
