@@ -49,19 +49,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-11-30T08:00Z",
+ "fetchedAt": "2026-11-30T18:30Z",
  "meta": {
   "scheduleCheckedAt": "2026-11-30T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-11-30T17:30Z",
+  "checkedAt": "2026-11-30T18:30Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-11-30T08:00Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-11-30T18:30Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-11-30T15:00Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-11-29T18:01Z"
+  "titleCheckedAt": "2026-11-30T18:30Z"
  },
  "calendar": [
   {
@@ -19336,7 +19336,7 @@
   "awayScore": null,
   "timeValid": true,
   "tv": "ABC",
-  "spread": "MIA -3",
+  "spread": "MIA -3.5",
   "overUnder": 58.5,
   "venue": "Bank of America Stadium",
   "city": "Charlotte, NC",
