@@ -922,7 +922,8 @@ live.applyLive = (byId) => {
 };
 // What a finished game's result did to the race (DATA game .moved, recorded by fetch_data.py when
 // it went final): each team it moved by a point or more, biggest first, rounded as the race does,
-// and any it clinched or knocked out by less.
+// and any it clinched or knocked out by less. A team it clinched or knocked out reads "clinched" or
+// "out" in place of its swing.
 function movedLine(g) {
   const m = g.moved;
   if (!m || typeof m !== "object") return "";
@@ -930,8 +931,8 @@ function movedLine(g) {
     .map(([id, v]) => {
       const ok = Array.isArray(v) && v.length === 2 && v.every(Number.isFinite);
       const d = ok ? Math.round((v[1] - v[0]) * 100) : 0;
-      // a move under a point that clinched or knocked a team out says so instead of rounding away
-      const fate = ok && !d && settles(v[0], v[1], true) ? (v[1] >= 1 ? "clinched" : "out") : "";
+      // a move that clinched or knocked a team out says so, whether it was 16 points or rounds away
+      const fate = ok && settles(v[0], v[1], true) ? (v[1] >= 1 ? "clinched" : "out") : "";
       return { i: ctx.idx[id], d, fate };
     })
     .filter((r) => r.i !== undefined && (r.d !== 0 || r.fate))

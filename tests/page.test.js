@@ -1083,6 +1083,19 @@ test("gameday: a finished game that clinched or knocked a team out by under a po
   assert.doesNotMatch(card(g.id), /class="gc[^"]* dim"/);
 });
 
+test("gameday: a finished game that clinched or knocked a team out by a big swing says so too", async () => {
+  const wk = gameday();
+  const id = (ab) => wk.teams.find((t) => t.abbr === ab).id;
+  const [g] = wk.games.filter((x) => x.week === 12);
+  Object.assign(g, { completed: true, winner: g.home, homeScore: 48, awayScore: 27,
+    moved: { [id("TTU")]: [0.84, 1], [id("BYU")]: [0.16, 0], [id("ARIZ")]: [0.2, 0.1] } });
+  const { els } = renderGameday(wk, { Date: clockAt(FRIDAY_WK12) });
+  await settle();
+  const card = els.gameday.innerHTML.split("<article").find((c) => c.includes(`data-gid="${g.id}"`));
+  const line = card.match(/<div class="gc-moved">.*?<\/div><\/div><\/div>/);
+  assert.match(text(line[0]), /^ Title odds TTU clinched BYU out ARIZ &#9660;10 down 10 points $/);
+});
+
 test("gameday: a game that would clinch a team lists it on the card, however small the move", async () => {
   const wk = gameday();
   const k = wk.exact.gameIds.indexOf(wk.games.filter((x) => x.week === 12)[0].id);
