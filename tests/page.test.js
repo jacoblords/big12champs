@@ -1054,14 +1054,14 @@ test("gameday: a finished game keeps what its result did to the race, biggest fi
   const { els, handlers } = renderGameday(wk, { Date: clockAt(FRIDAY_WK12) });
   await settle();
   const card = (gid) => els.gameday.innerHTML.split("<article").find((c) => c.includes(`data-gid="${gid}"`));
-  const line = card(g.id).match(/<div class="gc-moved">.*?<\/div><\/div><\/div>/);
+  const line = card(g.id).match(/<div class="cfb-line gc-moved">.*?<\/div><\/div><\/div>/);
   assert.ok(line, "the line is on the finished card");
   // HOU -20, BYU +11, ARIZ -1; Utah's 0.3 point rounds to nothing; unknown teams and bad values dropped
   assert.match(text(line[0]), /^ Title odds HOU &#9660;20 down 20 points BYU &#9650;11 up 11 points ARIZ &#9660;1 down 1 point $/);
   assert.doesNotMatch(card(other.id), /gc-moved/);
   // following BYU marks it in the line, and the game its result moved it by 11 points counts as moving it
   handlers.click({ target: { closest: (q) => (q === "[data-rt]" ? { dataset: { rt: String(wk.teams.findIndex((t) => t.abbr === "BYU")) } } : null) } });
-  assert.match(card(g.id), /<span class="mv me"><b>BYU<\/b>/);
+  assert.match(card(g.id), /<span class="cfb-mv cfb-me"><b>BYU<\/b>/);
   assert.doesNotMatch(card(g.id), /class="gc[^"]* dim"/);
   assert.doesNotMatch(els.gameday.innerHTML, /No other game moves its odds|no game moves its odds/);
 });
@@ -1075,7 +1075,7 @@ test("gameday: a finished game that clinched or knocked a team out by under a po
   const { els, handlers } = renderGameday(wk, { Date: clockAt(FRIDAY_WK12) });
   await settle();
   const card = (gid) => els.gameday.innerHTML.split("<article").find((c) => c.includes(`data-gid="${gid}"`));
-  const line = card(g.id).match(/<div class="gc-moved">.*?<\/div><\/div><\/div>/);
+  const line = card(g.id).match(/<div class="cfb-line gc-moved">.*?<\/div><\/div><\/div>/);
   // a 0.3-point move that settles nothing still rounds away
   assert.match(text(line[0]), /^ Title odds BYU &#9650;15 up 15 points UTAH clinched BAY out $/);
   // following Utah, the game that clinched it counts as moving it
@@ -1092,7 +1092,7 @@ test("gameday: a finished game that clinched or knocked a team out by a big swin
   const { els } = renderGameday(wk, { Date: clockAt(FRIDAY_WK12) });
   await settle();
   const card = els.gameday.innerHTML.split("<article").find((c) => c.includes(`data-gid="${g.id}"`));
-  const line = card.match(/<div class="gc-moved">.*?<\/div><\/div><\/div>/);
+  const line = card.match(/<div class="cfb-line gc-moved">.*?<\/div><\/div><\/div>/);
   assert.match(text(line[0]), /^ Title odds TTU clinched BYU out ARIZ &#9660;10 down 10 points $/);
 });
 
