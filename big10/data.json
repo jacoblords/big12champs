@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-02T03:00Z",
+ "fetchedAt": "2026-12-02T05:00Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-01T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-02T03:00Z",
+  "checkedAt": "2026-12-02T05:00Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-02T03:00Z",
+  "updatedAt": "2026-12-02T05:00Z",
   "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-02T03:00Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-01T05:00Z"
+  "titleCheckedAt": "2026-12-02T05:00Z"
  },
  "calendar": [
   {
@@ -18517,10 +18517,10 @@
   "id": "401869534",
   "week": 14,
   "date": "2026-12-06T01:00Z",
-  "home": "26",
-  "away": "84",
-  "homeName": "UCLA",
-  "awayName": "IU",
+  "home": "84",
+  "away": "26",
+  "homeName": "IU",
+  "awayName": "UCLA",
   "neutral": true,
   "confFlag": false,
   "completed": false,
@@ -18538,26 +18538,6 @@
   "name": "Big Ten Championship",
   "tbd": false,
   "leaders": {
-   "26": [
-    {
-     "cat": "Passing",
-     "name": "Ty Dieffenbach",
-     "pos": "QB",
-     "line": "117/201, 1602 YDS, 9 TD, 7 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Wayne Knight",
-     "pos": "RB",
-     "line": "166 CAR, 890 YDS, 13 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Semaj Morgan",
-     "pos": "WR",
-     "line": "54 REC, 694 YDS, 4 TD"
-    }
-   ],
    "84": [
     {
      "cat": "Passing",
@@ -18576,6 +18556,26 @@
      "name": "Charlie Becker",
      "pos": "WR",
      "line": "64 REC, 1246 YDS, 13 TD"
+    }
+   ],
+   "26": [
+    {
+     "cat": "Passing",
+     "name": "Ty Dieffenbach",
+     "pos": "QB",
+     "line": "117/201, 1602 YDS, 9 TD, 7 INT"
+    },
+    {
+     "cat": "Rushing",
+     "name": "Wayne Knight",
+     "pos": "RB",
+     "line": "166 CAR, 890 YDS, 13 TD"
+    },
+    {
+     "cat": "Receiving",
+     "name": "Semaj Morgan",
+     "pos": "WR",
+     "line": "54 REC, 694 YDS, 4 TD"
     }
    ]
   },
