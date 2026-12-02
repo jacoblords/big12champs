@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-02T03:00Z",
+ "fetchedAt": "2026-12-02T18:30Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-02T17:30Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-02T17:30Z",
+  "checkedAt": "2026-12-02T18:30Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-02T03:00Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-12-02T18:30Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-02T15:00Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-01T18:30Z"
+  "titleCheckedAt": "2026-12-02T18:30Z"
  },
  "calendar": [
   {
@@ -19323,7 +19323,7 @@
   "timeValid": true,
   "tv": "ABC",
   "spread": "MIA -3.5",
-  "overUnder": 57.5,
+  "overUnder": 56.5,
   "venue": "Bank of America Stadium",
   "city": "Charlotte, NC",
   "name": "ACC Championship",
