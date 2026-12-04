@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-02T03:00Z",
+ "fetchedAt": "2026-12-04T18:31Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-04T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:01Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-04T17:31Z",
+  "checkedAt": "2026-12-04T18:31Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-02T03:00Z",
-  "espnCalls": 0,
+  "updatedAt": "2026-12-04T18:31Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-04T15:01Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-03T18:31Z"
+  "titleCheckedAt": "2026-12-04T18:31Z"
  },
  "calendar": [
   {
@@ -16694,7 +16694,7 @@
   "awayScore": null,
   "timeValid": true,
   "tv": "ABC",
-  "spread": "UTAH -2.5",
+  "spread": "UTAH -1.5",
   "overUnder": 61.5,
   "venue": "AT&T Stadium",
   "city": "Arlington, TX",
