@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-05T05:01Z",
+ "fetchedAt": "2026-12-05T05:03Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-04T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:01Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-05T05:01Z",
+  "checkedAt": "2026-12-05T05:03Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-05T05:01Z",
-  "espnCalls": 2,
+  "updatedAt": "2026-12-05T05:03Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-05T03:01Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-05T05:01Z"
+  "titleCheckedAt": "2026-12-05T05:03Z"
  },
  "calendar": [
   {
@@ -16686,12 +16686,12 @@
   "awayName": "TTU",
   "neutral": true,
   "confFlag": false,
-  "completed": false,
+  "completed": true,
   "canceled": false,
   "postponed": false,
-  "winner": null,
-  "homeScore": null,
-  "awayScore": null,
+  "winner": "254",
+  "homeScore": 34,
+  "awayScore": 33,
   "timeValid": true,
   "tv": "ABC",
   "spread": "UTAH -1.5",
