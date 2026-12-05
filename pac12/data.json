@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-05T04:16Z",
+ "fetchedAt": "2026-12-05T04:25Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-04T09:01Z",
   "scheduleFields": 2,
   "fpiCheckedAt": "2026-11-29T14:31Z",
   "fpiRun": "2026-11-29T09:00Z",
   "cfpCheckedAt": "2026-12-05T03:01Z",
-  "checkedAt": "2026-12-05T04:16Z",
+  "checkedAt": "2026-12-05T04:25Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-05T04:16Z",
-  "espnCalls": 2,
+  "updatedAt": "2026-12-05T04:25Z",
+  "espnCalls": 1,
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-05T04:16Z"
+  "titleCheckedAt": "2026-12-05T04:25Z"
  },
  "calendar": [
   {
@@ -6616,12 +6616,12 @@
   "awayName": "SDSU",
   "neutral": false,
   "confFlag": false,
-  "completed": false,
+  "completed": true,
   "canceled": false,
   "postponed": false,
-  "winner": null,
-  "homeScore": null,
-  "awayScore": null,
+  "winner": "68",
+  "homeScore": 28,
+  "awayScore": 17,
   "timeValid": true,
   "tv": "CBS",
   "spread": "BOIS -17.5",
