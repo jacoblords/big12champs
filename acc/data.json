@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-05T18:16Z",
+ "fetchedAt": "2026-12-05T18:31Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-05T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-05T18:16Z",
+  "checkedAt": "2026-12-05T18:31Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-05T18:16Z",
-  "espnCalls": 1,
+  "updatedAt": "2026-12-05T18:31Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-05T15:01Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-04T18:31Z"
+  "titleCheckedAt": "2026-12-05T18:31Z"
  },
  "calendar": [
   {
@@ -19328,48 +19328,7 @@
   "city": "Charlotte, NC",
   "name": "ACC Championship",
   "tbd": false,
-  "leaders": {
-   "2390": [
-    {
-     "cat": "Passing",
-     "name": "Darian Mensah",
-     "pos": "QB",
-     "line": "296/394, 3748 YDS, 34 TD, 4 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Mark Fletcher Jr.",
-     "pos": "RB",
-     "line": "140 CAR, 652 YDS, 13 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Malachi Toney",
-     "pos": "WR",
-     "line": "73 REC, 1027 YDS, 13 TD"
-    }
-   ],
-   "154": [
-    {
-     "cat": "Passing",
-     "name": "Gio Lopez",
-     "pos": "QB",
-     "line": "197/297, 2917 YDS, 23 TD, 1 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Ty Clark III",
-     "pos": "RB",
-     "line": "115 CAR, 591 YDS, 11 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Carlos Hernandez",
-     "pos": "WR",
-     "line": "80 REC, 1270 YDS, 8 TD"
-    }
-   ]
-  },
+  "leaders": {},
   "pHome": 0.5843,
   "predAt": "2026-11-29T11:31Z",
   "wp": {
@@ -19597,6 +19556,66 @@
     [
      1286,
      832
+    ],
+    [
+     1314,
+     843
+    ],
+    [
+     1357,
+     823
+    ],
+    [
+     1410,
+     811
+    ],
+    [
+     1442,
+     818
+    ],
+    [
+     1482,
+     750
+    ],
+    [
+     1503,
+     702
+    ],
+    [
+     1503,
+     672
+    ],
+    [
+     1510,
+     711
+    ],
+    [
+     1544,
+     722
+    ],
+    [
+     1581,
+     719
+    ],
+    [
+     1625,
+     712
+    ],
+    [
+     1651,
+     712
+    ],
+    [
+     1662,
+     748
+    ],
+    [
+     1680,
+     744
+    ],
+    [
+     1687,
+     738
     ]
    ],
    "sc": [
@@ -19629,14 +19648,19 @@
      1278,
      10,
      21
+    ],
+    [
+     1503,
+     17,
+     21
     ]
    ],
    "final": false,
-   "detail": "8:34 - 2nd",
+   "detail": "1:53 - 2nd",
    "homeScore": 21,
-   "awayScore": 10,
+   "awayScore": 17,
    "state": "in",
-   "possession": "154"
+   "possession": "2390"
   }
  },
  "exact": {
