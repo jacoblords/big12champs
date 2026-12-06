@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-06T04:31Z",
+ "fetchedAt": "2026-12-06T04:46Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-05T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-06T04:31Z",
+  "checkedAt": "2026-12-06T04:46Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-06T04:31Z",
-  "espnCalls": 2,
+  "updatedAt": "2026-12-06T04:46Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-06T03:01Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-06T04:31Z"
+  "titleCheckedAt": "2026-12-06T04:46Z"
  },
  "calendar": [
   {
@@ -18523,12 +18523,12 @@
   "awayName": "UCLA",
   "neutral": true,
   "confFlag": false,
-  "completed": false,
+  "completed": true,
   "canceled": false,
   "postponed": false,
-  "winner": null,
-  "homeScore": null,
-  "awayScore": null,
+  "winner": "84",
+  "homeScore": 31,
+  "awayScore": 21,
   "timeValid": true,
   "tv": "Fox",
   "spread": "IU -14",
