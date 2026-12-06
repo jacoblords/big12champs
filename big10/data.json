@@ -38,15 +38,15 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-06T02:46Z",
+ "fetchedAt": "2026-12-06T03:16Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-05T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-06T03:01Z",
+  "checkedAt": "2026-12-06T03:16Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-06T02:46Z",
-  "espnCalls": 2,
+  "updatedAt": "2026-12-06T03:16Z",
+  "espnCalls": 1,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-06T03:01Z",
   "wpRules": 3,
@@ -18926,6 +18926,58 @@
     [
      1800,
      832
+    ],
+    [
+     1800,
+     840
+    ],
+    [
+     1808,
+     826
+    ],
+    [
+     1812,
+     822
+    ],
+    [
+     1844,
+     791
+    ],
+    [
+     1883,
+     790
+    ],
+    [
+     1890,
+     804
+    ],
+    [
+     1897,
+     809
+    ],
+    [
+     1938,
+     812
+    ],
+    [
+     1944,
+     831
+    ],
+    [
+     1951,
+     829
+    ],
+    [
+     1951,
+     833
+    ],
+    [
+     1956,
+     841
+    ],
+    [
+     1992,
+     845
     ]
    ],
    "sc": [
@@ -18961,11 +19013,11 @@
     ]
    ],
    "final": false,
-   "detail": "Halftime",
+   "detail": "11:14 - 3rd",
    "homeScore": 17,
    "awayScore": 14,
    "state": "in",
-   "possession": null
+   "possession": "84"
   }
  },
  "exact": {
