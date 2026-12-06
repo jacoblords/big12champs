@@ -38,19 +38,19 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-05T23:46Z",
+ "fetchedAt": "2026-12-06T00:01Z",
  "meta": {
   "scheduleCheckedAt": "2026-12-05T17:31Z",
   "fpiCheckedAt": "2026-11-29T11:31Z",
   "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-05T23:46Z",
+  "checkedAt": "2026-12-06T00:01Z",
   "nextResultCheck": null,
-  "updatedAt": "2026-12-05T23:46Z",
-  "espnCalls": 1,
+  "updatedAt": "2026-12-06T00:01Z",
+  "espnCalls": 2,
   "scheduleFields": 2,
   "cfpCheckedAt": "2026-12-05T21:01Z",
   "wpRules": 3,
-  "titleCheckedAt": "2026-12-05T18:31Z"
+  "titleCheckedAt": "2026-12-06T00:01Z"
  },
  "calendar": [
   {
@@ -18714,48 +18714,7 @@
   "city": "Atlanta, GA",
   "name": "SEC Championship",
   "tbd": false,
-  "leaders": {
-   "61": [
-    {
-     "cat": "Passing",
-     "name": "Gunner Stockton",
-     "pos": "QB",
-     "line": "196/269, 2623 YDS, 26 TD, 4 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Dwight Phillips Jr.",
-     "pos": "RB",
-     "line": "86 CAR, 634 YDS, 2 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Talyn Taylor",
-     "pos": "WR",
-     "line": "34 REC, 603 YDS, 7 TD"
-    }
-   ],
-   "251": [
-    {
-     "cat": "Passing",
-     "name": "Arch Manning",
-     "pos": "QB",
-     "line": "226/348, 2628 YDS, 22 TD, 11 INT"
-    },
-    {
-     "cat": "Rushing",
-     "name": "Raleek Brown",
-     "pos": "RB",
-     "line": "138 CAR, 608 YDS, 6 TD"
-    },
-    {
-     "cat": "Receiving",
-     "name": "Ryan Wingo",
-     "pos": "WR",
-     "line": "59 REC, 696 YDS, 4 TD"
-    }
-   ]
-  },
+  "leaders": {},
   "pHome": 0.6655,
   "predAt": "2026-11-29T11:31Z",
   "wp": {
@@ -18783,10 +18742,6 @@
     [
      78,
      683
-    ],
-    [
-     87,
-     696
     ],
     [
      132,
@@ -18837,10 +18792,6 @@
      786
     ],
     [
-     375,
-     794
-    ],
-    [
      416,
      826
     ],
@@ -18887,10 +18838,6 @@
     [
      655,
      807
-    ],
-    [
-     680,
-     816
     ],
     [
      698,
@@ -18941,10 +18888,6 @@
      867
     ],
     [
-     943,
-     866
-    ],
-    [
      988,
      836
     ],
@@ -18991,10 +18934,6 @@
     [
      1156,
      961
-    ],
-    [
-     1176,
-     964
     ],
     [
      1184,
@@ -19045,10 +18984,6 @@
      978
     ],
     [
-     1594,
-     977
-    ],
-    [
      1620,
      971
     ],
@@ -19091,10 +19026,6 @@
     [
      1762,
      962
-    ],
-    [
-     1767,
-     966
     ],
     [
      1767,
@@ -19149,10 +19080,6 @@
      930
     ],
     [
-     1950,
-     928
-    ],
-    [
      1970,
      934
     ],
@@ -19201,10 +19128,6 @@
      944
     ],
     [
-     2272,
-     957
-    ],
-    [
      2308,
      960
     ],
@@ -19235,6 +19158,46 @@
     [
      2547,
      976
+    ],
+    [
+     2595,
+     969
+    ],
+    [
+     2632,
+     971
+    ],
+    [
+     2647,
+     970
+    ],
+    [
+     2663,
+     931
+    ],
+    [
+     2700,
+     932
+    ],
+    [
+     2712,
+     934
+    ],
+    [
+     2746,
+     927
+    ],
+    [
+     2788,
+     923
+    ],
+    [
+     2830,
+     922
+    ],
+    [
+     2859,
+     957
     ]
    ],
    "sc": [
@@ -19275,11 +19238,11 @@
     ]
    ],
    "final": false,
-   "detail": "2:33 - 3rd",
+   "detail": "12:15 - 4th",
    "homeScore": 24,
    "awayScore": 10,
    "state": "in",
-   "possession": "61"
+   "possession": "251"
   }
  },
  "exact": {
