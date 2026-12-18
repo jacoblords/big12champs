@@ -38,19 +38,18 @@
   }
  ],
  "season": 2026,
- "fetchedAt": "2026-12-07T08:00Z",
+ "fetchedAt": "2026-12-18T02:31Z",
  "meta": {
-  "scheduleCheckedAt": "2026-12-17T18:31Z",
-  "fpiCheckedAt": "2026-11-29T11:01Z",
-  "fpiRun": "2026-11-29T09:00Z",
-  "checkedAt": "2026-12-17T18:31Z",
-  "nextResultCheck": null,
-  "updatedAt": "2026-12-07T08:00Z",
-  "espnCalls": 0,
+  "scheduleCheckedAt": "2026-12-18T02:31Z",
   "scheduleFields": 2,
-  "cfpCheckedAt": "2026-12-06T21:01Z",
-  "wpRules": 3,
-  "titleCheckedAt": "2026-12-05T05:03Z"
+  "fpiCheckedAt": "2026-12-18T02:31Z",
+  "fpiRun": "2026-12-17T09:00Z",
+  "cfpCheckedAt": "2026-12-18T02:31Z",
+  "titleCheckedAt": "2026-12-18T02:31Z",
+  "checkedAt": "2026-12-18T02:31Z",
+  "nextResultCheck": null,
+  "updatedAt": "2026-12-18T02:31Z",
+  "espnCalls": 78
  },
  "calendar": [
   {
@@ -137,7 +136,7 @@
    "short": "Utah",
    "color": "#be0000",
    "alt": "#ffffff",
-   "fpi": 19.847
+   "fpi": 19.777
   },
   {
    "id": "2641",
@@ -146,7 +145,7 @@
    "short": "Texas Tech",
    "color": "#da291c",
    "alt": "#000000",
-   "fpi": 17.679
+   "fpi": 17.745
   },
   {
    "id": "252",
@@ -155,16 +154,7 @@
    "short": "BYU",
    "color": "#0047ba",
    "alt": "#002e5d",
-   "fpi": 16.709
-  },
-  {
-   "id": "248",
-   "abbr": "HOU",
-   "name": "Houston Cougars",
-   "short": "Houston",
-   "color": "#c8102e",
-   "alt": "#ffffff",
-   "fpi": 11.431
+   "fpi": 16.677
   },
   {
    "id": "12",
@@ -173,16 +163,16 @@
    "short": "Arizona",
    "color": "#cc0033",
    "alt": "#003366",
-   "fpi": 13.13
+   "fpi": 13.094
   },
   {
-   "id": "239",
-   "abbr": "BAY",
-   "name": "Baylor Bears",
-   "short": "Baylor",
-   "color": "#154734",
-   "alt": "#ffb81c",
-   "fpi": 10.37
+   "id": "248",
+   "abbr": "HOU",
+   "name": "Houston Cougars",
+   "short": "Houston",
+   "color": "#c8102e",
+   "alt": "#ffffff",
+   "fpi": 11.48
   },
   {
    "id": "197",
@@ -191,7 +181,7 @@
    "short": "Oklahoma St",
    "color": "#fe5c00",
    "alt": "#000000",
-   "fpi": 11.246
+   "fpi": 11.184
   },
   {
    "id": "9",
@@ -200,34 +190,16 @@
    "short": "Arizona St",
    "color": "#ffc627",
    "alt": "#8c1d40",
-   "fpi": 3.002
+   "fpi": 2.97
   },
   {
-   "id": "2116",
-   "abbr": "UCF",
-   "name": "UCF Knights",
-   "short": "UCF",
-   "color": "#000000",
-   "alt": "#b4a169",
-   "fpi": 2.655
-  },
-  {
-   "id": "277",
-   "abbr": "WVU",
-   "name": "West Virginia Mountaineers",
-   "short": "West Virginia",
-   "color": "#eaaa00",
-   "alt": "#002855",
-   "fpi": 1.033
-  },
-  {
-   "id": "2132",
-   "abbr": "CIN",
-   "name": "Cincinnati Bearcats",
-   "short": "Cincinnati",
-   "color": "#000000",
-   "alt": "#e00122",
-   "fpi": 1.495
+   "id": "239",
+   "abbr": "BAY",
+   "name": "Baylor Bears",
+   "short": "Baylor",
+   "color": "#154734",
+   "alt": "#ffb81c",
+   "fpi": 10.284
   },
   {
    "id": "66",
@@ -236,25 +208,25 @@
    "short": "Iowa State",
    "color": "#ae192d",
    "alt": "#ffc72a",
-   "fpi": 3.425
+   "fpi": 3.416
   },
   {
-   "id": "2628",
-   "abbr": "TCU",
-   "name": "TCU Horned Frogs",
-   "short": "TCU",
-   "color": "#4d1979",
-   "alt": "#ffffff",
-   "fpi": 6.292
+   "id": "2116",
+   "abbr": "UCF",
+   "name": "UCF Knights",
+   "short": "UCF",
+   "color": "#000000",
+   "alt": "#b4a169",
+   "fpi": 2.634
   },
   {
-   "id": "2306",
-   "abbr": "KSU",
-   "name": "Kansas State Wildcats",
-   "short": "Kansas St",
-   "color": "#330a57",
-   "alt": "#e2e3e4",
-   "fpi": 0.818
+   "id": "2132",
+   "abbr": "CIN",
+   "name": "Cincinnati Bearcats",
+   "short": "Cincinnati",
+   "color": "#000000",
+   "alt": "#e00122",
+   "fpi": 1.491
   },
   {
    "id": "38",
@@ -263,7 +235,25 @@
    "short": "Colorado",
    "color": "#cfb87c",
    "alt": "#000000",
-   "fpi": 1.091
+   "fpi": 1.064
+  },
+  {
+   "id": "2628",
+   "abbr": "TCU",
+   "name": "TCU Horned Frogs",
+   "short": "TCU",
+   "color": "#4d1979",
+   "alt": "#ffffff",
+   "fpi": 6.265
+  },
+  {
+   "id": "277",
+   "abbr": "WVU",
+   "name": "West Virginia Mountaineers",
+   "short": "West Virginia",
+   "color": "#eaaa00",
+   "alt": "#002855",
+   "fpi": 1.031
   },
   {
    "id": "2305",
@@ -272,148 +262,157 @@
    "short": "Kansas",
    "color": "#0051ba",
    "alt": "#e8000d",
-   "fpi": 6.944
+   "fpi": 6.902
+  },
+  {
+   "id": "2306",
+   "abbr": "KSU",
+   "name": "Kansas State Wildcats",
+   "short": "Kansas St",
+   "color": "#330a57",
+   "alt": "#e2e3e4",
+   "fpi": 0.813
   }
  ],
  "fpi": {
-  "2": 11.564,
-  "5": -11.642,
-  "6": -9.325,
-  "8": 2.427,
-  "9": 3.002,
-  "12": 13.13,
-  "16": -28.239,
-  "21": -6.59,
-  "23": -12.714,
-  "24": -5.087,
-  "25": -6.872,
-  "26": 10.012,
-  "30": 15.98,
-  "36": -15.411,
-  "38": 1.091,
-  "41": -3.765,
-  "48": -9.304,
-  "52": 4.231,
-  "55": -5.144,
-  "57": 13.317,
-  "58": -4.859,
-  "59": -4.881,
-  "61": 30.037,
-  "62": -11.66,
-  "66": 3.425,
-  "68": 9.396,
-  "77": 12.22,
-  "84": 21.092,
-  "87": 28.068,
-  "96": 9.679,
-  "97": 15.145,
-  "98": -15.16,
-  "99": 20.658,
-  "103": -4.856,
-  "113": -16.458,
-  "120": -1.607,
-  "127": 0.251,
-  "130": 6.129,
-  "135": 0.033,
-  "142": 12.389,
-  "145": 18.497,
-  "150": 10.627,
-  "151": -6.366,
-  "152": -0.242,
-  "153": 8.396,
-  "154": 20.992,
-  "158": 13.663,
-  "164": -5.133,
-  "166": -17.17,
-  "167": 6.544,
-  "183": -0.114,
-  "189": -18.205,
-  "193": -8.034,
-  "194": 24.635,
-  "195": -9.792,
-  "197": 11.246,
-  "201": 14.917,
-  "202": -0.051,
-  "204": 3.644,
-  "213": 11.244,
-  "218": -11.857,
-  "221": 2.456,
-  "228": 5.9,
-  "235": 1.085,
-  "238": 1.566,
-  "239": 10.37,
-  "242": -15.1,
-  "245": 10.463,
-  "248": 11.431,
-  "249": 1.425,
-  "251": 25.147,
-  "252": 16.709,
-  "254": 19.847,
-  "256": 4.961,
-  "258": 6.534,
-  "259": 0.938,
-  "264": 9.375,
-  "265": -5.881,
-  "275": 10.934,
-  "276": -15.113,
-  "277": 1.033,
-  "278": -1.635,
-  "290": 2.474,
-  "295": -16.006,
-  "309": -3.319,
-  "324": -14.74,
-  "326": 3.611,
-  "328": -4.593,
-  "333": 22.7,
-  "338": -10.201,
-  "344": 3.17,
-  "349": -2.941,
-  "356": 5.93,
-  "2005": -1.133,
-  "2006": -22.841,
-  "2026": -11.489,
-  "2032": -12.441,
-  "2050": -21.051,
-  "2084": -10.487,
-  "2116": 2.655,
-  "2117": -13.219,
-  "2132": 1.495,
-  "2199": -17.888,
-  "2226": -4.589,
-  "2229": -13.309,
-  "2247": -9.066,
-  "2294": 17.294,
-  "2305": 6.944,
-  "2306": 0.818,
-  "2309": -24.459,
-  "2335": 4.445,
-  "2348": -0.143,
-  "2390": 24.375,
-  "2393": -14.265,
-  "2426": -4.297,
-  "2429": -20.546,
-  "2433": -23.476,
-  "2439": -3.259,
-  "2440": -9.232,
-  "2449": -0.609,
-  "2459": -20.906,
-  "2483": 19.825,
-  "2509": -1.118,
-  "2534": -22.279,
-  "2567": 7.357,
-  "2572": -14.777,
-  "2579": 9.161,
-  "2623": -16.42,
-  "2628": 6.292,
-  "2633": 18.946,
-  "2636": -1.449,
-  "2638": -26.728,
-  "2641": 17.679,
-  "2649": -3.123,
-  "2653": -15.007,
-  "2655": -9.269,
-  "2711": -4.522,
-  "2751": -11.124
+  "2": 11.565,
+  "5": -11.772,
+  "6": -10.964,
+  "8": 2.368,
+  "9": 2.97,
+  "12": 13.094,
+  "16": -28.043,
+  "21": -6.043,
+  "23": -12.581,
+  "24": -5.082,
+  "25": -6.842,
+  "26": 10.06,
+  "30": 16.029,
+  "36": -15.284,
+  "38": 1.064,
+  "41": -3.794,
+  "48": -9.2,
+  "52": 4.203,
+  "55": -4.04,
+  "57": 13.277,
+  "58": -4.862,
+  "59": -4.748,
+  "61": 30.741,
+  "62": -11.604,
+  "66": 3.416,
+  "68": 9.233,
+  "77": 12.21,
+  "84": 20.993,
+  "87": 27.965,
+  "96": 9.529,
+  "97": 15.152,
+  "98": -15.035,
+  "99": 20.488,
+  "103": -4.892,
+  "113": -16.414,
+  "120": -1.627,
+  "127": 0.225,
+  "130": 6.118,
+  "135": 0.039,
+  "142": 12.317,
+  "145": 18.461,
+  "150": 10.604,
+  "151": -6.395,
+  "152": -0.222,
+  "153": 8.384,
+  "154": 21.379,
+  "158": 13.55,
+  "164": -5.149,
+  "166": -17.145,
+  "167": 6.166,
+  "183": -0.127,
+  "189": -18.12,
+  "193": -7.994,
+  "194": 24.543,
+  "195": -9.812,
+  "197": 11.184,
+  "201": 14.852,
+  "202": -0.432,
+  "204": 3.832,
+  "213": 11.258,
+  "218": -11.908,
+  "221": 2.41,
+  "228": 5.903,
+  "235": 1,
+  "238": 1.605,
+  "239": 10.284,
+  "242": -15.053,
+  "245": 10.372,
+  "248": 11.48,
+  "249": 1.01,
+  "251": 24.365,
+  "252": 16.677,
+  "254": 19.777,
+  "256": 4.995,
+  "258": 6.53,
+  "259": 0.917,
+  "264": 9.382,
+  "265": -5.678,
+  "275": 10.919,
+  "276": -15.143,
+  "277": 1.031,
+  "278": -0.172,
+  "290": 3.758,
+  "295": -16.055,
+  "309": -3.607,
+  "324": -14.744,
+  "326": 3.702,
+  "328": -4.438,
+  "333": 22.694,
+  "338": -9.717,
+  "344": 3.107,
+  "349": -2.521,
+  "356": 5.906,
+  "2005": -1.11,
+  "2006": -22.794,
+  "2026": -11.547,
+  "2032": -12.675,
+  "2050": -21.075,
+  "2084": -10.191,
+  "2116": 2.634,
+  "2117": -13.243,
+  "2132": 1.491,
+  "2199": -17.856,
+  "2226": -4.681,
+  "2229": -13.228,
+  "2247": -8.981,
+  "2294": 17.264,
+  "2305": 6.902,
+  "2306": 0.813,
+  "2309": -24.438,
+  "2335": 3.651,
+  "2348": -1.532,
+  "2390": 23.982,
+  "2393": -14.187,
+  "2426": -5.009,
+  "2429": -20.705,
+  "2433": -23.751,
+  "2439": -3.248,
+  "2440": -9.126,
+  "2449": 0.02,
+  "2459": -20.839,
+  "2483": 19.78,
+  "2509": -1.096,
+  "2534": -22.228,
+  "2567": 7.343,
+  "2572": -15.047,
+  "2579": 9.168,
+  "2623": -16.334,
+  "2628": 6.265,
+  "2633": 18.892,
+  "2636": -1.446,
+  "2638": -26.669,
+  "2641": 17.745,
+  "2649": -3.218,
+  "2653": -15.191,
+  "2655": -9.449,
+  "2711": -4.497,
+  "2751": -11.08
  },
  "games": [
   {
@@ -432,6 +431,12 @@
    "winner": "153",
    "homeScore": 10,
    "awayScore": 15,
+   "timeValid": true,
+   "tv": "ESPN/Disney+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Aviva Stadium",
+   "city": "Dublin",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -454,6 +459,12 @@
    "winner": "2116",
    "homeScore": 73,
    "awayScore": 6,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Bounce House",
+   "city": "Orlando, FL",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -476,6 +487,12 @@
    "winner": "38",
    "homeScore": 13,
    "awayScore": 14,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bobby Dodd Stadium",
+   "city": "Atlanta, GA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -498,6 +515,12 @@
    "winner": "254",
    "homeScore": 66,
    "awayScore": 14,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -520,6 +543,12 @@
    "winner": "2305",
    "homeScore": 51,
    "awayScore": 6,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "David Booth Kansas Memorial Stadium",
+   "city": "Lawrence, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -542,6 +571,12 @@
    "winner": "248",
    "homeScore": 33,
    "awayScore": 20,
+   "timeValid": true,
+   "tv": "ESPNEWS/Disney+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TDECU Stadium",
+   "city": "Houston, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -564,6 +599,12 @@
    "winner": "277",
    "homeScore": 31,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Milan Puskar Stadium",
+   "city": "Morgantown, WV",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -586,6 +627,12 @@
    "winner": "66",
    "homeScore": 38,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Jack Trice Stadium",
+   "city": "Ames, IA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -608,6 +655,12 @@
    "winner": "2",
    "homeScore": 17,
    "awayScore": 16,
+   "timeValid": true,
+   "tv": "ABC/Disney+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mercedes-Benz Stadium",
+   "city": "Atlanta, GA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -630,6 +683,12 @@
    "winner": "2132",
    "homeScore": 34,
    "awayScore": 15,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Nippert Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -652,6 +711,12 @@
    "winner": "202",
    "homeScore": 24,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "H. A. Chapman Stadium",
+   "city": "Tulsa, OK",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -674,6 +739,12 @@
    "winner": "2641",
    "homeScore": 33,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -696,6 +767,12 @@
    "winner": "2306",
    "homeScore": 71,
    "awayScore": 3,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -718,6 +795,12 @@
    "winner": "252",
    "homeScore": 63,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "LaVell Edwards Stadium",
+   "city": "Provo, UT",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -740,6 +823,12 @@
    "winner": "12",
    "homeScore": 35,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Casino Del Sol Stadium",
+   "city": "Tucson, AZ",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -762,6 +851,12 @@
    "winner": "9",
    "homeScore": 70,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mountain America Stadium",
+   "city": "Tempe, AZ",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -784,6 +879,12 @@
    "winner": "142",
    "homeScore": 21,
    "awayScore": 38,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "David Booth Kansas Memorial Stadium",
+   "city": "Lawrence, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -806,6 +907,12 @@
    "winner": "245",
    "homeScore": 48,
    "awayScore": 20,
+   "timeValid": true,
+   "tv": "ABC",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Kyle Field",
+   "city": "College Station, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -828,6 +935,12 @@
    "winner": "2306",
    "homeScore": 34,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -850,6 +963,12 @@
    "winner": "277",
    "homeScore": 52,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Milan Puskar Stadium",
+   "city": "Morgantown, WV",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -872,6 +991,12 @@
    "winner": "197",
    "homeScore": 39,
    "awayScore": 31,
+   "timeValid": true,
+   "tv": "ESPNEWS/Disney+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Boone Pickens Stadium",
+   "city": "Stillwater, OK",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -894,6 +1019,12 @@
    "winner": "252",
    "homeScore": 28,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "LaVell Edwards Stadium",
+   "city": "Provo, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -916,6 +1047,12 @@
    "winner": "38",
    "homeScore": 52,
    "awayScore": 21,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Folsom Field",
+   "city": "Boulder, CO",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -938,6 +1075,12 @@
    "winner": "221",
    "homeScore": 12,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Stadium",
+   "city": "Pittsburgh, PA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -960,6 +1103,12 @@
    "winner": "248",
    "homeScore": 77,
    "awayScore": 6,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TDECU Stadium",
+   "city": "Houston, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -982,6 +1131,12 @@
    "winner": "2132",
    "homeScore": 62,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Nippert Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1004,6 +1159,12 @@
    "winner": "2641",
    "homeScore": 24,
    "awayScore": 35,
+   "timeValid": true,
+   "tv": "CBS",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Reser Stadium",
+   "city": "Corvallis, OR",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1026,6 +1187,12 @@
    "winner": "2294",
    "homeScore": 16,
    "awayScore": 13,
+   "timeValid": true,
+   "tv": "NBC",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Kinnick Stadium",
+   "city": "Iowa City, IA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1048,6 +1215,12 @@
    "winner": "2628",
    "homeScore": 63,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Amon G. Carter Stadium",
+   "city": "Fort Worth, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1070,6 +1243,12 @@
    "winner": "239",
    "homeScore": 44,
    "awayScore": 3,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "McLane Stadium",
+   "city": "Waco, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1092,6 +1271,12 @@
    "winner": "254",
    "homeScore": 43,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1114,6 +1299,12 @@
    "winner": "2641",
    "homeScore": 28,
    "awayScore": 26,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1136,6 +1327,12 @@
    "winner": "2306",
    "homeScore": 31,
    "awayScore": 20,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1158,6 +1355,12 @@
    "winner": "66",
    "homeScore": 55,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Jack Trice Stadium",
+   "city": "Ames, IA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1180,6 +1383,12 @@
    "winner": "9",
    "homeScore": 17,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Wembley Stadium",
+   "city": "London",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1202,6 +1411,12 @@
    "winner": "254",
    "homeScore": 33,
    "awayScore": 0,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1224,6 +1439,12 @@
    "winner": "2132",
    "homeScore": 35,
    "awayScore": 31,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TQL Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1246,6 +1467,12 @@
    "winner": "239",
    "homeScore": 36,
    "awayScore": 19,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "McLane Stadium",
+   "city": "Waco, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1268,6 +1495,12 @@
    "winner": "2116",
    "homeScore": 44,
    "awayScore": 30,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Bounce House",
+   "city": "Orlando, FL",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1290,6 +1523,12 @@
    "winner": "197",
    "homeScore": 59,
    "awayScore": 0,
+   "timeValid": true,
+   "tv": "ESPN+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Boone Pickens Stadium",
+   "city": "Stillwater, OK",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1312,6 +1551,12 @@
    "winner": "277",
    "homeScore": 27,
    "awayScore": 38,
+   "timeValid": true,
+   "tv": "ACC Network",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bank of America Stadium",
+   "city": "Charlotte, NC",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1334,6 +1579,12 @@
    "winner": "77",
    "homeScore": 41,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Northwestern Medicine Field at Martin Stadium",
+   "city": "Evanston, IL",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1356,6 +1607,12 @@
    "winner": "2628",
    "homeScore": 31,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Amon G. Carter Stadium",
+   "city": "Fort Worth, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1378,6 +1635,12 @@
    "winner": "252",
    "homeScore": 23,
    "awayScore": 41,
+   "timeValid": true,
+   "tv": "CBS",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Canvas Stadium",
+   "city": "Fort Collins, CO",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1400,6 +1663,12 @@
    "winner": "12",
    "homeScore": 42,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Casino Del Sol Stadium",
+   "city": "Tucson, AZ",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1422,6 +1691,12 @@
    "winner": "2641",
    "homeScore": 49,
    "awayScore": 14,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1444,6 +1719,12 @@
    "winner": "239",
    "homeScore": 23,
    "awayScore": 13,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "McLane Stadium",
+   "city": "Waco, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1466,6 +1747,12 @@
    "winner": "254",
    "homeScore": 17,
    "awayScore": 31,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Jack Trice Stadium",
+   "city": "Ames, IA",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1488,6 +1775,12 @@
    "winner": "2116",
    "homeScore": 21,
    "awayScore": 13,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Bounce House",
+   "city": "Orlando, FL",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1510,6 +1803,12 @@
    "winner": "248",
    "homeScore": 28,
    "awayScore": 42,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Allen E. Paulson Stadium",
+   "city": "Statesboro, GA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1532,6 +1831,12 @@
    "winner": "2132",
    "homeScore": 31,
    "awayScore": 26,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Nippert Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1554,6 +1859,12 @@
    "winner": "197",
    "homeScore": 24,
    "awayScore": 41,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Milan Puskar Stadium",
+   "city": "Morgantown, WV",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1576,6 +1887,12 @@
    "winner": "12",
    "homeScore": 24,
    "awayScore": 34,
+   "timeValid": true,
+   "tv": "CBS",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Martin Stadium",
+   "city": "Pullman, WA",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1598,6 +1915,12 @@
    "winner": "248",
    "homeScore": 27,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TDECU Stadium",
+   "city": "Houston, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1620,6 +1943,12 @@
    "winner": "2305",
    "homeScore": 55,
    "awayScore": 0,
+   "timeValid": true,
+   "tv": "ESPNU",
+   "spread": null,
+   "overUnder": null,
+   "venue": "David Booth Kansas Memorial Stadium",
+   "city": "Lawrence, KS",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1642,6 +1971,12 @@
    "winner": "66",
    "homeScore": 45,
    "awayScore": 42,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Jack Trice Stadium",
+   "city": "Ames, IA",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1664,6 +1999,12 @@
    "winner": "252",
    "homeScore": 10,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "ESPN/Disney+",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Amon G. Carter Stadium",
+   "city": "Fort Worth, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1686,6 +2027,12 @@
    "winner": "2641",
    "homeScore": 7,
    "awayScore": 29,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Folsom Field",
+   "city": "Boulder, CO",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1708,6 +2055,12 @@
    "winner": "239",
    "homeScore": 19,
    "awayScore": 55,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mountain America Stadium",
+   "city": "Tempe, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1730,6 +2083,12 @@
    "winner": "12",
    "homeScore": 34,
    "awayScore": 7,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Casino Del Sol Stadium",
+   "city": "Tucson, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1752,6 +2111,12 @@
    "winner": "252",
    "homeScore": 24,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "LaVell Edwards Stadium",
+   "city": "Provo, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1774,6 +2139,12 @@
    "winner": "197",
    "homeScore": 42,
    "awayScore": 28,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Boone Pickens Stadium",
+   "city": "Stillwater, OK",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1796,6 +2167,12 @@
    "winner": "12",
    "homeScore": 31,
    "awayScore": 52,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Milan Puskar Stadium",
+   "city": "Morgantown, WV",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1818,6 +2195,12 @@
    "winner": "248",
    "homeScore": 16,
    "awayScore": 35,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1840,6 +2223,12 @@
    "winner": "254",
    "homeScore": 41,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1862,6 +2251,12 @@
    "winner": "9",
    "homeScore": 30,
    "awayScore": 12,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mountain America Stadium",
+   "city": "Tempe, AZ",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1884,6 +2279,12 @@
    "winner": "277",
    "homeScore": 45,
    "awayScore": 42,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Milan Puskar Stadium",
+   "city": "Morgantown, WV",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1906,6 +2307,12 @@
    "winner": "2306",
    "homeScore": 35,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1928,6 +2335,12 @@
    "winner": "2641",
    "homeScore": 53,
    "awayScore": 25,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1950,6 +2363,12 @@
    "winner": "2628",
    "homeScore": 6,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "McLane Stadium",
+   "city": "Waco, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -1972,6 +2391,12 @@
    "winner": "252",
    "homeScore": 28,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "ABC",
+   "spread": null,
+   "overUnder": null,
+   "venue": "LaVell Edwards Stadium",
+   "city": "Provo, UT",
    "pHome": null,
    "predAt": null,
    "conf": false,
@@ -1994,6 +2419,12 @@
    "winner": "248",
    "homeScore": 35,
    "awayScore": 32,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TDECU Stadium",
+   "city": "Houston, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2016,6 +2447,12 @@
    "winner": "254",
    "homeScore": 24,
    "awayScore": 27,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Folsom Field",
+   "city": "Boulder, CO",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2038,6 +2475,12 @@
    "winner": "2132",
    "homeScore": 37,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Nippert Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2060,6 +2503,12 @@
    "winner": "277",
    "homeScore": 20,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Amon G. Carter Stadium",
+   "city": "Fort Worth, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2082,6 +2531,12 @@
    "winner": "2305",
    "homeScore": 25,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "David Booth Kansas Memorial Stadium",
+   "city": "Lawrence, KS",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2104,6 +2559,12 @@
    "winner": "2116",
    "homeScore": 39,
    "awayScore": 31,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Bounce House",
+   "city": "Orlando, FL",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2126,6 +2587,12 @@
    "winner": "9",
    "homeScore": 28,
    "awayScore": 17,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mountain America Stadium",
+   "city": "Tempe, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2148,6 +2615,12 @@
    "winner": "197",
    "homeScore": 57,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Boone Pickens Stadium",
+   "city": "Stillwater, OK",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2170,6 +2643,12 @@
    "winner": "12",
    "homeScore": 39,
    "awayScore": 3,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Casino Del Sol Stadium",
+   "city": "Tucson, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2192,6 +2671,12 @@
    "winner": "254",
    "homeScore": 21,
    "awayScore": 13,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2214,6 +2699,12 @@
    "winner": "239",
    "homeScore": 9,
    "awayScore": 41,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Acrisure Bounce House",
+   "city": "Orlando, FL",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2236,6 +2727,12 @@
    "winner": "2641",
    "homeScore": 34,
    "awayScore": 26,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2258,6 +2755,12 @@
    "winner": "38",
    "homeScore": 27,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Folsom Field",
+   "city": "Boulder, CO",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2280,6 +2783,12 @@
    "winner": "252",
    "homeScore": 27,
    "awayScore": 20,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "LaVell Edwards Stadium",
+   "city": "Provo, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2302,6 +2811,12 @@
    "winner": "2628",
    "homeScore": 22,
    "awayScore": 16,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Amon G. Carter Stadium",
+   "city": "Fort Worth, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2324,6 +2839,12 @@
    "winner": "254",
    "homeScore": 25,
    "awayScore": 49,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Nippert Stadium",
+   "city": "Cincinnati, OH",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2346,6 +2867,12 @@
    "winner": "66",
    "homeScore": 51,
    "awayScore": 49,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Jack Trice Stadium",
+   "city": "Ames, IA",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2368,6 +2895,12 @@
    "winner": "12",
    "homeScore": 29,
    "awayScore": 28,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Casino Del Sol Stadium",
+   "city": "Tucson, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2390,6 +2923,12 @@
    "winner": "254",
    "homeScore": 28,
    "awayScore": 20,
+   "timeValid": true,
+   "tv": "ABC",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Rice-Eccles Stadium",
+   "city": "Salt Lake City, UT",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2412,6 +2951,12 @@
    "winner": "239",
    "homeScore": 42,
    "awayScore": 31,
+   "timeValid": true,
+   "tv": "FS1",
+   "spread": null,
+   "overUnder": null,
+   "venue": "McLane Stadium",
+   "city": "Waco, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2434,6 +2979,12 @@
    "winner": "197",
    "homeScore": 28,
    "awayScore": 66,
+   "timeValid": true,
+   "tv": "TNT",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Bill Snyder Family Stadium",
+   "city": "Manhattan, KS",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2456,6 +3007,12 @@
    "winner": "248",
    "homeScore": 31,
    "awayScore": 24,
+   "timeValid": true,
+   "tv": "Fox",
+   "spread": null,
+   "overUnder": null,
+   "venue": "TDECU Stadium",
+   "city": "Houston, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2478,6 +3035,12 @@
    "winner": "2116",
    "homeScore": 32,
    "awayScore": 33,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "David Booth Kansas Memorial Stadium",
+   "city": "Lawrence, KS",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2500,6 +3063,12 @@
    "winner": "9",
    "homeScore": 20,
    "awayScore": 10,
+   "timeValid": true,
+   "tv": "ESPN2",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Mountain America Stadium",
+   "city": "Tempe, AZ",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2522,6 +3091,12 @@
    "winner": "2641",
    "homeScore": 53,
    "awayScore": 48,
+   "timeValid": true,
+   "tv": "ESPN",
+   "spread": null,
+   "overUnder": null,
+   "venue": "Galaxy Stadium",
+   "city": "Lubbock, TX",
    "pHome": null,
    "predAt": null,
    "conf": true,
@@ -2544,574 +3119,14 @@
    "winner": "38",
    "homeScore": 42,
    "awayScore": 32,
-   "pHome": null,
-   "predAt": "2026-11-13T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN",
    "spread": "HOU -8.5",
    "overUnder": 51.5,
    "venue": "Folsom Field",
    "city": "Boulder, CO",
-   "wp": {
-    "pts": [
-     [
-      0,
-      161
-     ],
-     [
-      41,
-      159
-     ],
-     [
-      73,
-      158
-     ],
-     [
-      147,
-      149
-     ],
-     [
-      182,
-      138
-     ],
-     [
-      241,
-      138
-     ],
-     [
-      273,
-      130
-     ],
-     [
-      351,
-      120
-     ],
-     [
-      389,
-      128
-     ],
-     [
-      427,
-      156
-     ],
-     [
-      430,
-      150
-     ],
-     [
-      434,
-      144
-     ],
-     [
-      446,
-      159
-     ],
-     [
-      526,
-      149
-     ],
-     [
-      556,
-      138
-     ],
-     [
-      572,
-      142
-     ],
-     [
-      605,
-      130
-     ],
-     [
-      657,
-      131
-     ],
-     [
-      670,
-      136
-     ],
-     [
-      706,
-      118
-     ],
-     [
-      743,
-      114
-     ],
-     [
-      781,
-      115
-     ],
-     [
-      787,
-      118
-     ],
-     [
-      862,
-      99
-     ],
-     [
-      898,
-      103
-     ],
-     [
-      905,
-      81
-     ],
-     [
-      905,
-      71
-     ],
-     [
-      943,
-      68
-     ],
-     [
-      967,
-      72
-     ],
-     [
-      1017,
-      76
-     ],
-     [
-      1051,
-      90
-     ],
-     [
-      1125,
-      86
-     ],
-     [
-      1164,
-      98
-     ],
-     [
-      1235,
-      151
-     ],
-     [
-      1235,
-      153
-     ],
-     [
-      1264,
-      133
-     ],
-     [
-      1280,
-      116
-     ],
-     [
-      1327,
-      101
-     ],
-     [
-      1355,
-      104
-     ],
-     [
-      1388,
-      67
-     ],
-     [
-      1401,
-      76
-     ],
-     [
-      1431,
-      66
-     ],
-     [
-      1439,
-      73
-     ],
-     [
-      1480,
-      73
-     ],
-     [
-      1507,
-      67
-     ],
-     [
-      1549,
-      64
-     ],
-     [
-      1566,
-      55
-     ],
-     [
-      1604,
-      61
-     ],
-     [
-      1639,
-      70
-     ],
-     [
-      1644,
-      51
-     ],
-     [
-      1654,
-      54
-     ],
-     [
-      1680,
-      52
-     ],
-     [
-      1691,
-      118
-     ],
-     [
-      1708,
-      128
-     ],
-     [
-      1726,
-      125
-     ],
-     [
-      1749,
-      135
-     ],
-     [
-      1753,
-      147
-     ],
-     [
-      1778,
-      160
-     ],
-     [
-      1785,
-      268
-     ],
-     [
-      1793,
-      273
-     ],
-     [
-      1800,
-      254
-     ],
-     [
-      1801,
-      273
-     ],
-     [
-      1804,
-      214
-     ],
-     [
-      1817,
-      298
-     ],
-     [
-      1862,
-      298
-     ],
-     [
-      1907,
-      489
-     ],
-     [
-      1915,
-      431
-     ],
-     [
-      1956,
-      448
-     ],
-     [
-      1997,
-      514
-     ],
-     [
-      2039,
-      560
-     ],
-     [
-      2047,
-      576
-     ],
-     [
-      2118,
-      633
-     ],
-     [
-      2145,
-      594
-     ],
-     [
-      2223,
-      658
-     ],
-     [
-      2250,
-      714
-     ],
-     [
-      2321,
-      736
-     ],
-     [
-      2366,
-      739
-     ],
-     [
-      2374,
-      840
-     ],
-     [
-      2374,
-      847
-     ],
-     [
-      2407,
-      837
-     ],
-     [
-      2436,
-      850
-     ],
-     [
-      2495,
-      896
-     ],
-     [
-      2502,
-      891
-     ],
-     [
-      2549,
-      882
-     ],
-     [
-      2585,
-      867
-     ],
-     [
-      2592,
-      882
-     ],
-     [
-      2611,
-      878
-     ],
-     [
-      2658,
-      943
-     ],
-     [
-      2669,
-      947
-     ],
-     [
-      2705,
-      954
-     ],
-     [
-      2744,
-      953
-     ],
-     [
-      2830,
-      948
-     ],
-     [
-      2868,
-      926
-     ],
-     [
-      2896,
-      906
-     ],
-     [
-      2919,
-      924
-     ],
-     [
-      2944,
-      896
-     ],
-     [
-      2950,
-      913
-     ],
-     [
-      3000,
-      831
-     ],
-     [
-      3000,
-      858
-     ],
-     [
-      3026,
-      853
-     ],
-     [
-      3068,
-      856
-     ],
-     [
-      3151,
-      942
-     ],
-     [
-      3193,
-      944
-     ],
-     [
-      3285,
-      956
-     ],
-     [
-      3285,
-      958
-     ],
-     [
-      3324,
-      997
-     ],
-     [
-      3361,
-      999
-     ],
-     [
-      3361,
-      999
-     ],
-     [
-      3383,
-      998
-     ],
-     [
-      3395,
-      987
-     ],
-     [
-      3416,
-      999
-     ],
-     [
-      3452,
-      998
-     ],
-     [
-      3459,
-      998
-     ],
-     [
-      3480,
-      999
-     ],
-     [
-      3484,
-      998
-     ],
-     [
-      3490,
-      999
-     ],
-     [
-      3495,
-      999
-     ],
-     [
-      3500,
-      999
-     ],
-     [
-      3535,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      430,
-      3,
-      0
-     ],
-     [
-      905,
-      10,
-      0
-     ],
-     [
-      1235,
-      10,
-      7
-     ],
-     [
-      1388,
-      17,
-      7
-     ],
-     [
-      1644,
-      20,
-      7
-     ],
-     [
-      1691,
-      20,
-      14
-     ],
-     [
-      1785,
-      20,
-      21
-     ],
-     [
-      1899,
-      20,
-      28
-     ],
-     [
-      2374,
-      20,
-      35
-     ],
-     [
-      3000,
-      26,
-      35
-     ],
-     [
-      3361,
-      26,
-      42
-     ],
-     [
-      3489,
-      32,
-      42
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 42,
-    "awayScore": 32,
-    "state": "post",
-    "possession": null
-   },
+   "pHome": null,
+   "predAt": null,
    "moved": {
     "12": [
      0.09481,
@@ -3133,7 +3148,10 @@
      0.4146,
      0.4391
     ]
-   }
+   },
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856859",
@@ -3151,573 +3169,17 @@
    "winner": "66",
    "homeScore": 41,
    "awayScore": 13,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "TNT",
-   "spread": "ISU -2.5",
-   "overUnder": 58.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Jack Trice Stadium",
    "city": "Ames, IA",
-   "wp": {
-    "pts": [
-     [
-      0,
-      500
-     ],
-     [
-      45,
-      383
-     ],
-     [
-      89,
-      360
-     ],
-     [
-      97,
-      374
-     ],
-     [
-      118,
-      376
-     ],
-     [
-      187,
-      566
-     ],
-     [
-      226,
-      389
-     ],
-     [
-      278,
-      341
-     ],
-     [
-      292,
-      410
-     ],
-     [
-      338,
-      502
-     ],
-     [
-      338,
-      498
-     ],
-     [
-      372,
-      511
-     ],
-     [
-      376,
-      540
-     ],
-     [
-      383,
-      527
-     ],
-     [
-      394,
-      521
-     ],
-     [
-      439,
-      671
-     ],
-     [
-      447,
-      661
-     ],
-     [
-      495,
-      648
-     ],
-     [
-      541,
-      658
-     ],
-     [
-      585,
-      734
-     ],
-     [
-      588,
-      726
-     ],
-     [
-      676,
-      692
-     ],
-     [
-      729,
-      807
-     ],
-     [
-      746,
-      827
-     ],
-     [
-      756,
-      828
-     ],
-     [
-      786,
-      850
-     ],
-     [
-      808,
-      849
-     ],
-     [
-      852,
-      843
-     ],
-     [
-      900,
-      838
-     ],
-     [
-      911,
-      929
-     ],
-     [
-      922,
-      930
-     ],
-     [
-      953,
-      926
-     ],
-     [
-      1021,
-      922
-     ],
-     [
-      1054,
-      924
-     ],
-     [
-      1126,
-      944
-     ],
-     [
-      1164,
-      948
-     ],
-     [
-      1164,
-      953
-     ],
-     [
-      1176,
-      958
-     ],
-     [
-      1247,
-      970
-     ],
-     [
-      1292,
-      969
-     ],
-     [
-      1373,
-      963
-     ],
-     [
-      1376,
-      969
-     ],
-     [
-      1382,
-      969
-     ],
-     [
-      1419,
-      966
-     ],
-     [
-      1470,
-      968
-     ],
-     [
-      1479,
-      958
-     ],
-     [
-      1537,
-      958
-     ],
-     [
-      1546,
-      965
-     ],
-     [
-      1609,
-      953
-     ],
-     [
-      1636,
-      947
-     ],
-     [
-      1667,
-      929
-     ],
-     [
-      1677,
-      938
-     ],
-     [
-      1680,
-      937
-     ],
-     [
-      1714,
-      941
-     ],
-     [
-      1739,
-      940
-     ],
-     [
-      1751,
-      921
-     ],
-     [
-      1755,
-      925
-     ],
-     [
-      1763,
-      937
-     ],
-     [
-      1769,
-      938
-     ],
-     [
-      1776,
-      941
-     ],
-     [
-      1780,
-      952
-     ],
-     [
-      1794,
-      952
-     ],
-     [
-      1794,
-      957
-     ],
-     [
-      1798,
-      945
-     ],
-     [
-      1800,
-      936
-     ],
-     [
-      1818,
-      969
-     ],
-     [
-      1837,
-      971
-     ],
-     [
-      1884,
-      976
-     ],
-     [
-      1925,
-      972
-     ],
-     [
-      1967,
-      966
-     ],
-     [
-      1999,
-      951
-     ],
-     [
-      2015,
-      951
-     ],
-     [
-      2068,
-      958
-     ],
-     [
-      2079,
-      967
-     ],
-     [
-      2096,
-      962
-     ],
-     [
-      2103,
-      966
-     ],
-     [
-      2168,
-      975
-     ],
-     [
-      2208,
-      966
-     ],
-     [
-      2262,
-      964
-     ],
-     [
-      2308,
-      962
-     ],
-     [
-      2318,
-      956
-     ],
-     [
-      2338,
-      958
-     ],
-     [
-      2404,
-      977
-     ],
-     [
-      2404,
-      977
-     ],
-     [
-      2451,
-      977
-     ],
-     [
-      2494,
-      975
-     ],
-     [
-      2550,
-      979
-     ],
-     [
-      2579,
-      981
-     ],
-     [
-      2645,
-      985
-     ],
-     [
-      2645,
-      980
-     ],
-     [
-      2700,
-      981
-     ],
-     [
-      2720,
-      986
-     ],
-     [
-      2775,
-      977
-     ],
-     [
-      2809,
-      978
-     ],
-     [
-      2866,
-      995
-     ],
-     [
-      2908,
-      997
-     ],
-     [
-      2964,
-      997
-     ],
-     [
-      3003,
-      999
-     ],
-     [
-      3022,
-      999
-     ],
-     [
-      3102,
-      998
-     ],
-     [
-      3152,
-      999
-     ],
-     [
-      3221,
-      999
-     ],
-     [
-      3266,
-      999
-     ],
-     [
-      3297,
-      999
-     ],
-     [
-      3307,
-      999
-     ],
-     [
-      3359,
-      999
-     ],
-     [
-      3362,
-      999
-     ],
-     [
-      3376,
-      999
-     ],
-     [
-      3407,
-      999
-     ],
-     [
-      3452,
-      999
-     ],
-     [
-      3481,
-      999
-     ],
-     [
-      3486,
-      999
-     ],
-     [
-      3486,
-      999
-     ],
-     [
-      3493,
-      999
-     ],
-     [
-      3500,
-      999
-     ],
-     [
-      3514,
-      999
-     ],
-     [
-      3531,
-      999
-     ],
-     [
-      3560,
-      999
-     ],
-     [
-      3561,
-      999
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      89,
-      7,
-      0
-     ],
-     [
-      338,
-      7,
-      7
-     ],
-     [
-      433,
-      7,
-      14
-     ],
-     [
-      746,
-      7,
-      21
-     ],
-     [
-      911,
-      7,
-      28
-     ],
-     [
-      1376,
-      7,
-      31
-     ],
-     [
-      1667,
-      13,
-      31
-     ],
-     [
-      3297,
-      13,
-      34
-     ],
-     [
-      3500,
-      13,
-      41
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 41,
-    "awayScore": 13,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "197": [
-     0.1755,
-     0.1699
-    ],
-    "252": [
-     0.3012,
-     0.3122
-    ],
-    "2641": [
-     0.4372,
-     0.4299
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856862",
@@ -3735,545 +3197,17 @@
    "winner": "2628",
    "homeScore": 20,
    "awayScore": 10,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPNU",
-   "spread": "TCU -13.5",
-   "overUnder": 44.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth, TX",
-   "wp": {
-    "pts": [
-     [
-      0,
-      730
-     ],
-     [
-      11,
-      739
-     ],
-     [
-      76,
-      703
-     ],
-     [
-      107,
-      713
-     ],
-     [
-      143,
-      731
-     ],
-     [
-      192,
-      745
-     ],
-     [
-      198,
-      732
-     ],
-     [
-      206,
-      730
-     ],
-     [
-      273,
-      730
-     ],
-     [
-      278,
-      736
-     ],
-     [
-      318,
-      716
-     ],
-     [
-      361,
-      805
-     ],
-     [
-      395,
-      799
-     ],
-     [
-      402,
-      844
-     ],
-     [
-      410,
-      837
-     ],
-     [
-      439,
-      838
-     ],
-     [
-      482,
-      860
-     ],
-     [
-      502,
-      853
-     ],
-     [
-      529,
-      851
-     ],
-     [
-      568,
-      829
-     ],
-     [
-      615,
-      836
-     ],
-     [
-      649,
-      835
-     ],
-     [
-      687,
-      826
-     ],
-     [
-      758,
-      846
-     ],
-     [
-      790,
-      860
-     ],
-     [
-      836,
-      858
-     ],
-     [
-      858,
-      893
-     ],
-     [
-      888,
-      900
-     ],
-     [
-      900,
-      900
-     ],
-     [
-      944,
-      893
-     ],
-     [
-      948,
-      874
-     ],
-     [
-      951,
-      877
-     ],
-     [
-      957,
-      887
-     ],
-     [
-      1001,
-      889
-     ],
-     [
-      1036,
-      881
-     ],
-     [
-      1069,
-      887
-     ],
-     [
-      1117,
-      868
-     ],
-     [
-      1160,
-      865
-     ],
-     [
-      1193,
-      876
-     ],
-     [
-      1235,
-      886
-     ],
-     [
-      1243,
-      893
-     ],
-     [
-      1282,
-      887
-     ],
-     [
-      1328,
-      900
-     ],
-     [
-      1370,
-      894
-     ],
-     [
-      1409,
-      893
-     ],
-     [
-      1486,
-      890
-     ],
-     [
-      1502,
-      884
-     ],
-     [
-      1536,
-      883
-     ],
-     [
-      1572,
-      888
-     ],
-     [
-      1579,
-      901
-     ],
-     [
-      1624,
-      901
-     ],
-     [
-      1645,
-      908
-     ],
-     [
-      1680,
-      909
-     ],
-     [
-      1685,
-      908
-     ],
-     [
-      1696,
-      918
-     ],
-     [
-      1720,
-      917
-     ],
-     [
-      1722,
-      917
-     ],
-     [
-      1736,
-      927
-     ],
-     [
-      1765,
-      910
-     ],
-     [
-      1771,
-      902
-     ],
-     [
-      1786,
-      904
-     ],
-     [
-      1800,
-      908
-     ],
-     [
-      1810,
-      900
-     ],
-     [
-      1881,
-      919
-     ],
-     [
-      1919,
-      934
-     ],
-     [
-      1958,
-      936
-     ],
-     [
-      2016,
-      954
-     ],
-     [
-      2028,
-      951
-     ],
-     [
-      2061,
-      945
-     ],
-     [
-      2086,
-      968
-     ],
-     [
-      2093,
-      963
-     ],
-     [
-      2124,
-      954
-     ],
-     [
-      2195,
-      970
-     ],
-     [
-      2226,
-      966
-     ],
-     [
-      2257,
-      975
-     ],
-     [
-      2297,
-      964
-     ],
-     [
-      2304,
-      964
-     ],
-     [
-      2335,
-      961
-     ],
-     [
-      2413,
-      967
-     ],
-     [
-      2449,
-      964
-     ],
-     [
-      2459,
-      979
-     ],
-     [
-      2499,
-      973
-     ],
-     [
-      2540,
-      966
-     ],
-     [
-      2573,
-      964
-     ],
-     [
-      2617,
-      953
-     ],
-     [
-      2652,
-      886
-     ],
-     [
-      2652,
-      886
-     ],
-     [
-      2700,
-      872
-     ],
-     [
-      2711,
-      914
-     ],
-     [
-      2742,
-      920
-     ],
-     [
-      2772,
-      919
-     ],
-     [
-      2810,
-      937
-     ],
-     [
-      2824,
-      944
-     ],
-     [
-      2863,
-      927
-     ],
-     [
-      2938,
-      943
-     ],
-     [
-      2980,
-      928
-     ],
-     [
-      2985,
-      944
-     ],
-     [
-      2993,
-      952
-     ],
-     [
-      3026,
-      963
-     ],
-     [
-      3032,
-      942
-     ],
-     [
-      3085,
-      937
-     ],
-     [
-      3126,
-      922
-     ],
-     [
-      3155,
-      918
-     ],
-     [
-      3220,
-      966
-     ],
-     [
-      3225,
-      982
-     ],
-     [
-      3233,
-      984
-     ],
-     [
-      3282,
-      978
-     ],
-     [
-      3322,
-      977
-     ],
-     [
-      3365,
-      992
-     ],
-     [
-      3398,
-      981
-     ],
-     [
-      3419,
-      986
-     ],
-     [
-      3425,
-      976
-     ],
-     [
-      3450,
-      977
-     ],
-     [
-      3482,
-      998
-     ],
-     [
-      3482,
-      998
-     ],
-     [
-      3491,
-      999
-     ],
-     [
-      3491,
-      999
-     ],
-     [
-      3497,
-      1000
-     ],
-     [
-      3572,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      402,
-      0,
-      7
-     ],
-     [
-      951,
-      0,
-      10
-     ],
-     [
-      2086,
-      0,
-      17
-     ],
-     [
-      2297,
-      3,
-      17
-     ],
-     [
-      2652,
-      10,
-      17
-     ],
-     [
-      2985,
-      10,
-      20
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 20,
-    "awayScore": 10,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856861",
@@ -4291,564 +3225,17 @@
    "winner": "2305",
    "homeScore": 14,
    "awayScore": 37,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN2",
-   "spread": "WVU -1.5",
-   "overUnder": 68.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Milan Puskar Stadium",
    "city": "Morgantown, WV",
-   "wp": {
-    "pts": [
-     [
-      0,
-      521
-     ],
-     [
-      40,
-      502
-     ],
-     [
-      80,
-      474
-     ],
-     [
-      139,
-      484
-     ],
-     [
-      159,
-      416
-     ],
-     [
-      194,
-      443
-     ],
-     [
-      220,
-      463
-     ],
-     [
-      295,
-      481
-     ],
-     [
-      302,
-      482
-     ],
-     [
-      329,
-      387
-     ],
-     [
-      345,
-      330
-     ],
-     [
-      368,
-      307
-     ],
-     [
-      376,
-      304
-     ],
-     [
-      436,
-      270
-     ],
-     [
-      464,
-      315
-     ],
-     [
-      513,
-      290
-     ],
-     [
-      546,
-      366
-     ],
-     [
-      592,
-      389
-     ],
-     [
-      612,
-      376
-     ],
-     [
-      619,
-      421
-     ],
-     [
-      625,
-      443
-     ],
-     [
-      635,
-      445
-     ],
-     [
-      664,
-      426
-     ],
-     [
-      737,
-      395
-     ],
-     [
-      770,
-      401
-     ],
-     [
-      819,
-      373
-     ],
-     [
-      839,
-      288
-     ],
-     [
-      849,
-      292
-     ],
-     [
-      870,
-      280
-     ],
-     [
-      894,
-      252
-     ],
-     [
-      895,
-      248
-     ],
-     [
-      911,
-      233
-     ],
-     [
-      922,
-      233
-     ],
-     [
-      1025,
-      211
-     ],
-     [
-      1049,
-      251
-     ],
-     [
-      1077,
-      253
-     ],
-     [
-      1101,
-      290
-     ],
-     [
-      1138,
-      244
-     ],
-     [
-      1148,
-      235
-     ],
-     [
-      1188,
-      231
-     ],
-     [
-      1262,
-      156
-     ],
-     [
-      1300,
-      156
-     ],
-     [
-      1377,
-      185
-     ],
-     [
-      1412,
-      142
-     ],
-     [
-      1426,
-      129
-     ],
-     [
-      1438,
-      117
-     ],
-     [
-      1471,
-      101
-     ],
-     [
-      1481,
-      81
-     ],
-     [
-      1546,
-      74
-     ],
-     [
-      1583,
-      63
-     ],
-     [
-      1661,
-      56
-     ],
-     [
-      1680,
-      56
-     ],
-     [
-      1698,
-      67
-     ],
-     [
-      1727,
-      66
-     ],
-     [
-      1737,
-      46
-     ],
-     [
-      1745,
-      49
-     ],
-     [
-      1751,
-      51
-     ],
-     [
-      1755,
-      30
-     ],
-     [
-      1761,
-      24
-     ],
-     [
-      1769,
-      24
-     ],
-     [
-      1791,
-      29
-     ],
-     [
-      1796,
-      26
-     ],
-     [
-      1800,
-      29
-     ],
-     [
-      1807,
-      29
-     ],
-     [
-      1852,
-      20
-     ],
-     [
-      1866,
-      23
-     ],
-     [
-      1910,
-      24
-     ],
-     [
-      1940,
-      18
-     ],
-     [
-      2007,
-      22
-     ],
-     [
-      2019,
-      23
-     ],
-     [
-      2067,
-      17
-     ],
-     [
-      2080,
-      14
-     ],
-     [
-      2125,
-      11
-     ],
-     [
-      2133,
-      10
-     ],
-     [
-      2205,
-      10
-     ],
-     [
-      2242,
-      10
-     ],
-     [
-      2331,
-      8
-     ],
-     [
-      2336,
-      8
-     ],
-     [
-      2377,
-      9
-     ],
-     [
-      2387,
-      10
-     ],
-     [
-      2433,
-      8
-     ],
-     [
-      2474,
-      4
-     ],
-     [
-      2491,
-      4
-     ],
-     [
-      2540,
-      4
-     ],
-     [
-      2582,
-      2
-     ],
-     [
-      2657,
-      1
-     ],
-     [
-      2692,
-      1
-     ],
-     [
-      2703,
-      1
-     ],
-     [
-      2703,
-      2
-     ],
-     [
-      2729,
-      1
-     ],
-     [
-      2757,
-      2
-     ],
-     [
-      2792,
-      1
-     ],
-     [
-      2831,
-      1
-     ],
-     [
-      2876,
-      1
-     ],
-     [
-      2885,
-      1
-     ],
-     [
-      2970,
-      1
-     ],
-     [
-      3015,
-      1
-     ],
-     [
-      3060,
-      1
-     ],
-     [
-      3090,
-      1
-     ],
-     [
-      3129,
-      1
-     ],
-     [
-      3149,
-      1
-     ],
-     [
-      3200,
-      1
-     ],
-     [
-      3216,
-      1
-     ],
-     [
-      3272,
-      1
-     ],
-     [
-      3299,
-      1
-     ],
-     [
-      3310,
-      1
-     ],
-     [
-      3352,
-      1
-     ],
-     [
-      3401,
-      1
-     ],
-     [
-      3401,
-      1
-     ],
-     [
-      3407,
-      1
-     ],
-     [
-      3419,
-      1
-     ],
-     [
-      3468,
-      1
-     ],
-     [
-      3471,
-      1
-     ],
-     [
-      3480,
-      1
-     ],
-     [
-      3484,
-      1
-     ],
-     [
-      3491,
-      1
-     ],
-     [
-      3496,
-      1
-     ],
-     [
-      3517,
-      1
-     ],
-     [
-      3547,
-      1
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      295,
-      3,
-      0
-     ],
-     [
-      368,
-      10,
-      0
-     ],
-     [
-      625,
-      10,
-      7
-     ],
-     [
-      839,
-      17,
-      7
-     ],
-     [
-      1423,
-      23,
-      7
-     ],
-     [
-      1755,
-      30,
-      7
-     ],
-     [
-      2703,
-      37,
-      7
-     ],
-     [
-      3299,
-      37,
-      14
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 14,
-    "awayScore": 37,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "252": [
-     0.3149,
-     0.3324
-    ],
-    "2641": [
-     0.432,
-     0.4215
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856857",
@@ -4866,564 +3253,17 @@
    "winner": "9",
    "homeScore": 13,
    "awayScore": 26,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPNU",
-   "spread": "UCF -3.5",
-   "overUnder": 46.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Acrisure Bounce House",
    "city": "Orlando, FL",
-   "wp": {
-    "pts": [
-     [
-      0,
-      672
-     ],
-     [
-      8,
-      652
-     ],
-     [
-      52,
-      674
-     ],
-     [
-      88,
-      625
-     ],
-     [
-      124,
-      620
-     ],
-     [
-      156,
-      631
-     ],
-     [
-      199,
-      665
-     ],
-     [
-      206,
-      658
-     ],
-     [
-      276,
-      682
-     ],
-     [
-      312,
-      668
-     ],
-     [
-      360,
-      648
-     ],
-     [
-      378,
-      627
-     ],
-     [
-      428,
-      651
-     ],
-     [
-      432,
-      671
-     ],
-     [
-      440,
-      672
-     ],
-     [
-      488,
-      668
-     ],
-     [
-      529,
-      634
-     ],
-     [
-      567,
-      635
-     ],
-     [
-      577,
-      643
-     ],
-     [
-      659,
-      619
-     ],
-     [
-      687,
-      618
-     ],
-     [
-      758,
-      603
-     ],
-     [
-      800,
-      566
-     ],
-     [
-      867,
-      503
-     ],
-     [
-      900,
-      501
-     ],
-     [
-      909,
-      471
-     ],
-     [
-      916,
-      470
-     ],
-     [
-      954,
-      493
-     ],
-     [
-      1021,
-      520
-     ],
-     [
-      1060,
-      546
-     ],
-     [
-      1134,
-      520
-     ],
-     [
-      1180,
-      483
-     ],
-     [
-      1228,
-      406
-     ],
-     [
-      1263,
-      388
-     ],
-     [
-      1304,
-      416
-     ],
-     [
-      1312,
-      365
-     ],
-     [
-      1382,
-      375
-     ],
-     [
-      1418,
-      373
-     ],
-     [
-      1461,
-      353
-     ],
-     [
-      1500,
-      346
-     ],
-     [
-      1537,
-      386
-     ],
-     [
-      1548,
-      332
-     ],
-     [
-      1574,
-      424
-     ],
-     [
-      1624,
-      431
-     ],
-     [
-      1661,
-      475
-     ],
-     [
-      1685,
-      469
-     ],
-     [
-      1687,
-      533
-     ],
-     [
-      1688,
-      501
-     ],
-     [
-      1708,
-      492
-     ],
-     [
-      1727,
-      405
-     ],
-     [
-      1738,
-      407
-     ],
-     [
-      1748,
-      460
-     ],
-     [
-      1748,
-      457
-     ],
-     [
-      1748,
-      471
-     ],
-     [
-      1753,
-      462
-     ],
-     [
-      1757,
-      420
-     ],
-     [
-      1760,
-      230
-     ],
-     [
-      1769,
-      336
-     ],
-     [
-      1780,
-      340
-     ],
-     [
-      1784,
-      325
-     ],
-     [
-      1793,
-      329
-     ],
-     [
-      1795,
-      344
-     ],
-     [
-      1800,
-      330
-     ],
-     [
-      1800,
-      338
-     ],
-     [
-      1839,
-      353
-     ],
-     [
-      1858,
-      355
-     ],
-     [
-      1897,
-      277
-     ],
-     [
-      1938,
-      296
-     ],
-     [
-      1943,
-      320
-     ],
-     [
-      1993,
-      272
-     ],
-     [
-      2027,
-      252
-     ],
-     [
-      2103,
-      223
-     ],
-     [
-      2140,
-      238
-     ],
-     [
-      2187,
-      279
-     ],
-     [
-      2197,
-      280
-     ],
-     [
-      2231,
-      248
-     ],
-     [
-      2252,
-      292
-     ],
-     [
-      2314,
-      273
-     ],
-     [
-      2334,
-      226
-     ],
-     [
-      2352,
-      254
-     ],
-     [
-      2388,
-      268
-     ],
-     [
-      2399,
-      217
-     ],
-     [
-      2426,
-      218
-     ],
-     [
-      2462,
-      212
-     ],
-     [
-      2535,
-      185
-     ],
-     [
-      2581,
-      145
-     ],
-     [
-      2652,
-      155
-     ],
-     [
-      2652,
-      127
-     ],
-     [
-      2700,
-      111
-     ],
-     [
-      2712,
-      90
-     ],
-     [
-      2781,
-      41
-     ],
-     [
-      2787,
-      38
-     ],
-     [
-      2836,
-      54
-     ],
-     [
-      2868,
-      56
-     ],
-     [
-      2888,
-      49
-     ],
-     [
-      2929,
-      10
-     ],
-     [
-      2980,
-      6
-     ],
-     [
-      3066,
-      6
-     ],
-     [
-      3081,
-      2
-     ],
-     [
-      3156,
-      3
-     ],
-     [
-      3199,
-      2
-     ],
-     [
-      3238,
-      1
-     ],
-     [
-      3244,
-      2
-     ],
-     [
-      3272,
-      2
-     ],
-     [
-      3299,
-      2
-     ],
-     [
-      3321,
-      2
-     ],
-     [
-      3329,
-      1
-     ],
-     [
-      3334,
-      1
-     ],
-     [
-      3386,
-      1
-     ],
-     [
-      3426,
-      1
-     ],
-     [
-      3434,
-      1
-     ],
-     [
-      3449,
-      1
-     ],
-     [
-      3461,
-      1
-     ],
-     [
-      3468,
-      1
-     ],
-     [
-      3480,
-      1
-     ],
-     [
-      3480,
-      1
-     ],
-     [
-      3484,
-      1
-     ],
-     [
-      3490,
-      0
-     ],
-     [
-      3566,
-      0
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      905,
-      7,
-      0
-     ],
-     [
-      1542,
-      10,
-      0
-     ],
-     [
-      1687,
-      10,
-      7
-     ],
-     [
-      1757,
-      13,
-      7
-     ],
-     [
-      1784,
-      16,
-      7
-     ],
-     [
-      2781,
-      23,
-      7
-     ],
-     [
-      3238,
-      26,
-      7
-     ],
-     [
-      3468,
-      26,
-      13
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 13,
-    "awayScore": 26,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "197": [
-     0.1695,
-     0.1603
-    ],
-    "2641": [
-     0.4215,
-     0.4266
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856858",
@@ -5441,561 +3281,17 @@
    "winner": "252",
    "homeScore": 28,
    "awayScore": 7,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "BYU -8.5",
-   "overUnder": 49.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "LaVell Edwards Stadium",
    "city": "Provo, UT",
-   "wp": {
-    "pts": [
-     [
-      3,
-      671
-     ],
-     [
-      26,
-      716
-     ],
-     [
-      56,
-      725
-     ],
-     [
-      74,
-      731
-     ],
-     [
-      99,
-      710
-     ],
-     [
-      110,
-      722
-     ],
-     [
-      144,
-      720
-     ],
-     [
-      225,
-      736
-     ],
-     [
-      269,
-      772
-     ],
-     [
-      338,
-      742
-     ],
-     [
-      338,
-      741
-     ],
-     [
-      346,
-      795
-     ],
-     [
-      355,
-      786
-     ],
-     [
-      411,
-      786
-     ],
-     [
-      436,
-      788
-     ],
-     [
-      476,
-      806
-     ],
-     [
-      476,
-      807
-     ],
-     [
-      539,
-      814
-     ],
-     [
-      565,
-      821
-     ],
-     [
-      642,
-      834
-     ],
-     [
-      683,
-      831
-     ],
-     [
-      713,
-      850
-     ],
-     [
-      728,
-      852
-     ],
-     [
-      809,
-      874
-     ],
-     [
-      855,
-      885
-     ],
-     [
-      895,
-      904
-     ],
-     [
-      898,
-      906
-     ],
-     [
-      900,
-      906
-     ],
-     [
-      900,
-      896
-     ],
-     [
-      900,
-      902
-     ],
-     [
-      900,
-      890
-     ],
-     [
-      900,
-      887
-     ],
-     [
-      900,
-      881
-     ],
-     [
-      900,
-      895
-     ],
-     [
-      900,
-      908
-     ],
-     [
-      1157,
-      900
-     ],
-     [
-      1157,
-      904
-     ],
-     [
-      1157,
-      916
-     ],
-     [
-      1157,
-      912
-     ],
-     [
-      1157,
-      921
-     ],
-     [
-      1157,
-      921
-     ],
-     [
-      1157,
-      926
-     ],
-     [
-      1592,
-      941
-     ],
-     [
-      1592,
-      943
-     ],
-     [
-      1680,
-      954
-     ],
-     [
-      1680,
-      955
-     ],
-     [
-      1689,
-      955
-     ],
-     [
-      1689,
-      946
-     ],
-     [
-      1693,
-      948
-     ],
-     [
-      1693,
-      966
-     ],
-     [
-      1700,
-      975
-     ],
-     [
-      1700,
-      979
-     ],
-     [
-      1709,
-      980
-     ],
-     [
-      1709,
-      981
-     ],
-     [
-      1727,
-      980
-     ],
-     [
-      1727,
-      979
-     ],
-     [
-      1727,
-      977
-     ],
-     [
-      1791,
-      980
-     ],
-     [
-      1800,
-      982
-     ],
-     [
-      1800,
-      980
-     ],
-     [
-      1800,
-      976
-     ],
-     [
-      1800,
-      980
-     ],
-     [
-      1800,
-      985
-     ],
-     [
-      1800,
-      986
-     ],
-     [
-      1800,
-      985
-     ],
-     [
-      1800,
-      984
-     ],
-     [
-      1800,
-      980
-     ],
-     [
-      2182,
-      987
-     ],
-     [
-      2192,
-      986
-     ],
-     [
-      2209,
-      986
-     ],
-     [
-      2241,
-      990
-     ],
-     [
-      2247,
-      991
-     ],
-     [
-      2300,
-      993
-     ],
-     [
-      2342,
-      994
-     ],
-     [
-      2350,
-      992
-     ],
-     [
-      2358,
-      991
-     ],
-     [
-      2431,
-      991
-     ],
-     [
-      2431,
-      991
-     ],
-     [
-      2473,
-      992
-     ],
-     [
-      2490,
-      988
-     ],
-     [
-      2511,
-      996
-     ],
-     [
-      2540,
-      997
-     ],
-     [
-      2581,
-      997
-     ],
-     [
-      2647,
-      999
-     ],
-     [
-      2693,
-      999
-     ],
-     [
-      2711,
-      999
-     ],
-     [
-      2756,
-      998
-     ],
-     [
-      2792,
-      996
-     ],
-     [
-      2808,
-      995
-     ],
-     [
-      2820,
-      996
-     ],
-     [
-      2829,
-      993
-     ],
-     [
-      2882,
-      988
-     ],
-     [
-      2888,
-      988
-     ],
-     [
-      2928,
-      986
-     ],
-     [
-      2935,
-      980
-     ],
-     [
-      3019,
-      978
-     ],
-     [
-      3028,
-      984
-     ],
-     [
-      3046,
-      991
-     ],
-     [
-      3092,
-      996
-     ],
-     [
-      3148,
-      996
-     ],
-     [
-      3158,
-      997
-     ],
-     [
-      3197,
-      999
-     ],
-     [
-      3234,
-      999
-     ],
-     [
-      3267,
-      999
-     ],
-     [
-      3299,
-      999
-     ],
-     [
-      3350,
-      999
-     ],
-     [
-      3392,
-      999
-     ],
-     [
-      3413,
-      999
-     ],
-     [
-      3413,
-      999
-     ],
-     [
-      3455,
-      999
-     ],
-     [
-      3462,
-      999
-     ],
-     [
-      3484,
-      999
-     ],
-     [
-      3484,
-      999
-     ],
-     [
-      3489,
-      999
-     ],
-     [
-      3497,
-      999
-     ],
-     [
-      3513,
-      999
-     ],
-     [
-      3532,
-      999
-     ],
-     [
-      3557,
-      999
-     ],
-     [
-      3585,
-      999
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      346,
-      0,
-      7
-     ],
-     [
-      890,
-      0,
-      14
-     ],
-     [
-      1700,
-      0,
-      21
-     ],
-     [
-      2922,
-      7,
-      21
-     ],
-     [
-      3197,
-      7,
-      28
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 28,
-    "awayScore": 7,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "197": [
-     0.1603,
-     0.1368
-    ],
-    "239": [
-     0.05812,
-     0.001224
-    ],
-    "252": [
-     0.3372,
-     0.4775
-    ],
-    "254": [
-     0.9247,
-     0.9163
-    ],
-    "2641": [
-     0.4266,
-     0.3775
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856863",
@@ -6013,601 +3309,17 @@
    "winner": "2641",
    "homeScore": 27,
    "awayScore": 52,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN",
-   "spread": "OKST -4",
-   "overUnder": 74.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Boone Pickens Stadium",
    "city": "Stillwater, OK",
-   "wp": {
-    "pts": [
-     [
-      14,
-      361
-     ],
-     [
-      30,
-      577
-     ],
-     [
-      53,
-      563
-     ],
-     [
-      119,
-      523
-     ],
-     [
-      162,
-      470
-     ],
-     [
-      177,
-      216
-     ],
-     [
-      182,
-      186
-     ],
-     [
-      188,
-      180
-     ],
-     [
-      262,
-      164
-     ],
-     [
-      287,
-      179
-     ],
-     [
-      294,
-      199
-     ],
-     [
-      345,
-      187
-     ],
-     [
-      377,
-      163
-     ],
-     [
-      420,
-      200
-     ],
-     [
-      456,
-      167
-     ],
-     [
-      482,
-      158
-     ],
-     [
-      537,
-      141
-     ],
-     [
-      603,
-      152
-     ],
-     [
-      616,
-      166
-     ],
-     [
-      630,
-      156
-     ],
-     [
-      707,
-      104
-     ],
-     [
-      713,
-      108
-     ],
-     [
-      778,
-      86
-     ],
-     [
-      810,
-      91
-     ],
-     [
-      816,
-      98
-     ],
-     [
-      853,
-      76
-     ],
-     [
-      871,
-      88
-     ],
-     [
-      893,
-      113
-     ],
-     [
-      913,
-      114
-     ],
-     [
-      952,
-      87
-     ],
-     [
-      997,
-      91
-     ],
-     [
-      1024,
-      99
-     ],
-     [
-      1065,
-      79
-     ],
-     [
-      1113,
-      89
-     ],
-     [
-      1119,
-      101
-     ],
-     [
-      1133,
-      90
-     ],
-     [
-      1184,
-      95
-     ],
-     [
-      1199,
-      108
-     ],
-     [
-      1273,
-      95
-     ],
-     [
-      1295,
-      95
-     ],
-     [
-      1302,
-      93
-     ],
-     [
-      1342,
-      134
-     ],
-     [
-      1347,
-      185
-     ],
-     [
-      1355,
-      182
-     ],
-     [
-      1402,
-      217
-     ],
-     [
-      1414,
-      220
-     ],
-     [
-      1442,
-      245
-     ],
-     [
-      1510,
-      281
-     ],
-     [
-      1520,
-      303
-     ],
-     [
-      1565,
-      365
-     ],
-     [
-      1565,
-      390
-     ],
-     [
-      1582,
-      218
-     ],
-     [
-      1594,
-      212
-     ],
-     [
-      1612,
-      216
-     ],
-     [
-      1651,
-      224
-     ],
-     [
-      1680,
-      217
-     ],
-     [
-      1686,
-      224
-     ],
-     [
-      1722,
-      234
-     ],
-     [
-      1737,
-      314
-     ],
-     [
-      1744,
-      243
-     ],
-     [
-      1790,
-      250
-     ],
-     [
-      1790,
-      260
-     ],
-     [
-      1800,
-      222
-     ],
-     [
-      1811,
-      292
-     ],
-     [
-      1839,
-      317
-     ],
-     [
-      1878,
-      320
-     ],
-     [
-      1917,
-      219
-     ],
-     [
-      1926,
-      103
-     ],
-     [
-      1940,
-      132
-     ],
-     [
-      1967,
-      127
-     ],
-     [
-      2023,
-      152
-     ],
-     [
-      2088,
-      105
-     ],
-     [
-      2121,
-      72
-     ],
-     [
-      2147,
-      68
-     ],
-     [
-      2181,
-      52
-     ],
-     [
-      2193,
-      60
-     ],
-     [
-      2266,
-      46
-     ],
-     [
-      2284,
-      55
-     ],
-     [
-      2320,
-      65
-     ],
-     [
-      2336,
-      54
-     ],
-     [
-      2369,
-      47
-     ],
-     [
-      2394,
-      57
-     ],
-     [
-      2435,
-      43
-     ],
-     [
-      2443,
-      45
-     ],
-     [
-      2453,
-      57
-     ],
-     [
-      2476,
-      61
-     ],
-     [
-      2483,
-      57
-     ],
-     [
-      2517,
-      38
-     ],
-     [
-      2566,
-      41
-     ],
-     [
-      2606,
-      26
-     ],
-     [
-      2667,
-      19
-     ],
-     [
-      2700,
-      17
-     ],
-     [
-      2706,
-      6
-     ],
-     [
-      2736,
-      6
-     ],
-     [
-      2780,
-      5
-     ],
-     [
-      2811,
-      1
-     ],
-     [
-      2843,
-      2
-     ],
-     [
-      2887,
-      1
-     ],
-     [
-      2966,
-      1
-     ],
-     [
-      2982,
-      1
-     ],
-     [
-      3061,
-      1
-     ],
-     [
-      3072,
-      1
-     ],
-     [
-      3081,
-      1
-     ],
-     [
-      3108,
-      1
-     ],
-     [
-      3113,
-      1
-     ],
-     [
-      3117,
-      1
-     ],
-     [
-      3156,
-      1
-     ],
-     [
-      3165,
-      1
-     ],
-     [
-      3247,
-      1
-     ],
-     [
-      3303,
-      1
-     ],
-     [
-      3356,
-      1
-     ],
-     [
-      3405,
-      1
-     ],
-     [
-      3442,
-      1
-     ],
-     [
-      3475,
-      1
-     ],
-     [
-      3488,
-      1
-     ],
-     [
-      3504,
-      1
-     ],
-     [
-      3536,
-      1
-     ],
-     [
-      3546,
-      1
-     ],
-     [
-      3552,
-      1
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      14,
-      7,
-      0
-     ],
-     [
-      177,
-      14,
-      0
-     ],
-     [
-      847,
-      21,
-      0
-     ],
-     [
-      990,
-      21,
-      3
-     ],
-     [
-      1347,
-      21,
-      10
-     ],
-     [
-      1565,
-      21,
-      17
-     ],
-     [
-      1582,
-      28,
-      17
-     ],
-     [
-      1790,
-      28,
-      20
-     ],
-     [
-      1926,
-      35,
-      20
-     ],
-     [
-      2706,
-      42,
-      20
-     ],
-     [
-      3061,
-      45,
-      20
-     ],
-     [
-      3108,
-      52,
-      20
-     ],
-     [
-      3546,
-      52,
-      27
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 27,
-    "awayScore": 52,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "12": [
-     0.0868,
-     0.07026
-    ],
-    "197": [
-     0.1368,
-     4.97e-06
-    ],
-    "252": [
-     0.4775,
-     0.3882
-    ],
-    "254": [
-     0.9163,
-     0.906
-    ],
-    "2641": [
-     0.3775,
-     0.6325
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856864",
@@ -6625,597 +3337,17 @@
    "winner": "254",
    "homeScore": 39,
    "awayScore": 40,
-   "pHome": null,
-   "predAt": "2026-11-14T10:16Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "UTAH -2.5",
-   "overUnder": 55.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Casino Del Sol Stadium",
    "city": "Tucson, AZ",
-   "wp": {
-    "pts": [
-     [
-      0,
-      411
-     ],
-     [
-      35,
-      412
-     ],
-     [
-      75,
-      427
-     ],
-     [
-      125,
-      406
-     ],
-     [
-      162,
-      450
-     ],
-     [
-      206,
-      517
-     ],
-     [
-      240,
-      527
-     ],
-     [
-      315,
-      568
-     ],
-     [
-      315,
-      504
-     ],
-     [
-      357,
-      571
-     ],
-     [
-      380,
-      573
-     ],
-     [
-      427,
-      588
-     ],
-     [
-      436,
-      586
-     ],
-     [
-      489,
-      590
-     ],
-     [
-      528,
-      626
-     ],
-     [
-      587,
-      619
-     ],
-     [
-      596,
-      582
-     ],
-     [
-      611,
-      602
-     ],
-     [
-      617,
-      617
-     ],
-     [
-      641,
-      583
-     ],
-     [
-      646,
-      560
-     ],
-     [
-      726,
-      536
-     ],
-     [
-      773,
-      533
-     ],
-     [
-      787,
-      515
-     ],
-     [
-      824,
-      531
-     ],
-     [
-      855,
-      554
-     ],
-     [
-      900,
-      604
-     ],
-     [
-      905,
-      541
-     ],
-     [
-      913,
-      523
-     ],
-     [
-      921,
-      533
-     ],
-     [
-      991,
-      570
-     ],
-     [
-      1029,
-      604
-     ],
-     [
-      1093,
-      597
-     ],
-     [
-      1132,
-      652
-     ],
-     [
-      1177,
-      670
-     ],
-     [
-      1212,
-      715
-     ],
-     [
-      1227,
-      714
-     ],
-     [
-      1261,
-      710
-     ],
-     [
-      1341,
-      680
-     ],
-     [
-      1368,
-      634
-     ],
-     [
-      1413,
-      563
-     ],
-     [
-      1413,
-      560
-     ],
-     [
-      1449,
-      578
-     ],
-     [
-      1457,
-      544
-     ],
-     [
-      1507,
-      535
-     ],
-     [
-      1513,
-      547
-     ],
-     [
-      1570,
-      524
-     ],
-     [
-      1582,
-      521
-     ],
-     [
-      1650,
-      511
-     ],
-     [
-      1706,
-      342
-     ],
-     [
-      1706,
-      339
-     ],
-     [
-      1733,
-      350
-     ],
-     [
-      1741,
-      364
-     ],
-     [
-      1765,
-      357
-     ],
-     [
-      1771,
-      360
-     ],
-     [
-      1779,
-      359
-     ],
-     [
-      1779,
-      348
-     ],
-     [
-      1795,
-      337
-     ],
-     [
-      1795,
-      337
-     ],
-     [
-      1800,
-      288
-     ],
-     [
-      1800,
-      306
-     ],
-     [
-      1815,
-      463
-     ],
-     [
-      1840,
-      515
-     ],
-     [
-      1914,
-      494
-     ],
-     [
-      1956,
-      492
-     ],
-     [
-      1987,
-      554
-     ],
-     [
-      1987,
-      547
-     ],
-     [
-      2028,
-      550
-     ],
-     [
-      2064,
-      379
-     ],
-     [
-      2093,
-      352
-     ],
-     [
-      2123,
-      326
-     ],
-     [
-      2145,
-      264
-     ],
-     [
-      2189,
-      322
-     ],
-     [
-      2209,
-      340
-     ],
-     [
-      2238,
-      268
-     ],
-     [
-      2254,
-      291
-     ],
-     [
-      2310,
-      245
-     ],
-     [
-      2353,
-      306
-     ],
-     [
-      2378,
-      302
-     ],
-     [
-      2413,
-      457
-     ],
-     [
-      2455,
-      430
-     ],
-     [
-      2498,
-      590
-     ],
-     [
-      2504,
-      609
-     ],
-     [
-      2533,
-      619
-     ],
-     [
-      2618,
-      530
-     ],
-     [
-      2642,
-      544
-     ],
-     [
-      2700,
-      424
-     ],
-     [
-      2714,
-      489
-     ],
-     [
-      2741,
-      536
-     ],
-     [
-      2741,
-      551
-     ],
-     [
-      2750,
-      544
-     ],
-     [
-      2758,
-      558
-     ],
-     [
-      2795,
-      514
-     ],
-     [
-      2802,
-      418
-     ],
-     [
-      2850,
-      342
-     ],
-     [
-      2871,
-      278
-     ],
-     [
-      2894,
-      250
-     ],
-     [
-      2937,
-      240
-     ],
-     [
-      2963,
-      182
-     ],
-     [
-      2980,
-      369
-     ],
-     [
-      3023,
-      333
-     ],
-     [
-      3111,
-      307
-     ],
-     [
-      3114,
-      785
-     ],
-     [
-      3156,
-      235
-     ],
-     [
-      3177,
-      286
-     ],
-     [
-      3253,
-      335
-     ],
-     [
-      3261,
-      305
-     ],
-     [
-      3312,
-      616
-     ],
-     [
-      3337,
-      670
-     ],
-     [
-      3407,
-      820
-     ],
-     [
-      3407,
-      830
-     ],
-     [
-      3445,
-      343
-     ],
-     [
-      3445,
-      287
-     ],
-     [
-      3453,
-      211
-     ],
-     [
-      3462,
-      246
-     ],
-     [
-      3488,
-      67
-     ],
-     [
-      3493,
-      51
-     ],
-     [
-      3499,
-      0
-     ],
-     [
-      3530,
-      1
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      315,
-      0,
-      7
-     ],
-     [
-      905,
-      3,
-      7
-     ],
-     [
-      1212,
-      3,
-      14
-     ],
-     [
-      1413,
-      10,
-      14
-     ],
-     [
-      1706,
-      17,
-      14
-     ],
-     [
-      1987,
-      17,
-      21
-     ],
-     [
-      2093,
-      24,
-      21
-     ],
-     [
-      2498,
-      24,
-      28
-     ],
-     [
-      2750,
-      27,
-      28
-     ],
-     [
-      2894,
-      33,
-      28
-     ],
-     [
-      3111,
-      33,
-      31
-     ],
-     [
-      3407,
-      33,
-      39
-     ],
-     [
-      3445,
-      40,
-      39
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 39,
-    "awayScore": 40,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "12": [
-     0.07026,
-     0.002249
-    ],
-    "252": [
-     0.3882,
-     0.3787
-    ],
-    "254": [
-     0.906,
-     0.994
-    ],
-    "2641": [
-     0.6325,
-     0.6209
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856869",
@@ -7233,570 +3365,17 @@
    "winner": "2116",
    "homeScore": 48,
    "awayScore": 17,
-   "pHome": null,
-   "predAt": "2026-11-20T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "FS1",
-   "spread": "ISU -1.5",
-   "overUnder": 48.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Acrisure Bounce House",
    "city": "Orlando, FL",
-   "wp": {
-    "pts": [
-     [
-      0,
-      500
-     ],
-     [
-      8,
-      493
-     ],
-     [
-      63,
-      486
-     ],
-     [
-      86,
-      469
-     ],
-     [
-      160,
-      469
-     ],
-     [
-      189,
-      472
-     ],
-     [
-      220,
-      467
-     ],
-     [
-      278,
-      409
-     ],
-     [
-      318,
-      401
-     ],
-     [
-      351,
-      466
-     ],
-     [
-      389,
-      458
-     ],
-     [
-      395,
-      442
-     ],
-     [
-      420,
-      461
-     ],
-     [
-      427,
-      500
-     ],
-     [
-      442,
-      509
-     ],
-     [
-      505,
-      545
-     ],
-     [
-      538,
-      549
-     ],
-     [
-      597,
-      572
-     ],
-     [
-      638,
-      564
-     ],
-     [
-      667,
-      534
-     ],
-     [
-      692,
-      498
-     ],
-     [
-      692,
-      497
-     ],
-     [
-      717,
-      528
-     ],
-     [
-      717,
-      550
-     ],
-     [
-      758,
-      554
-     ],
-     [
-      847,
-      553
-     ],
-     [
-      853,
-      537
-     ],
-     [
-      860,
-      569
-     ],
-     [
-      899,
-      609
-     ],
-     [
-      900,
-      609
-     ],
-     [
-      933,
-      614
-     ],
-     [
-      971,
-      578
-     ],
-     [
-      1011,
-      689
-     ],
-     [
-      1018,
-      705
-     ],
-     [
-      1060,
-      712
-     ],
-     [
-      1145,
-      699
-     ],
-     [
-      1185,
-      713
-     ],
-     [
-      1192,
-      741
-     ],
-     [
-      1245,
-      734
-     ],
-     [
-      1262,
-      722
-     ],
-     [
-      1271,
-      850
-     ],
-     [
-      1279,
-      913
-     ],
-     [
-      1287,
-      940
-     ],
-     [
-      1303,
-      940
-     ],
-     [
-      1314,
-      931
-     ],
-     [
-      1337,
-      923
-     ],
-     [
-      1367,
-      912
-     ],
-     [
-      1409,
-      883
-     ],
-     [
-      1420,
-      884
-     ],
-     [
-      1439,
-      888
-     ],
-     [
-      1466,
-      902
-     ],
-     [
-      1539,
-      902
-     ],
-     [
-      1572,
-      916
-     ],
-     [
-      1598,
-      907
-     ],
-     [
-      1665,
-      906
-     ],
-     [
-      1680,
-      900
-     ],
-     [
-      1688,
-      893
-     ],
-     [
-      1692,
-      929
-     ],
-     [
-      1699,
-      873
-     ],
-     [
-      1730,
-      847
-     ],
-     [
-      1730,
-      887
-     ],
-     [
-      1757,
-      893
-     ],
-     [
-      1763,
-      890
-     ],
-     [
-      1771,
-      892
-     ],
-     [
-      1800,
-      880
-     ],
-     [
-      1800,
-      902
-     ],
-     [
-      1813,
-      896
-     ],
-     [
-      1840,
-      918
-     ],
-     [
-      1863,
-      924
-     ],
-     [
-      1912,
-      931
-     ],
-     [
-      1952,
-      942
-     ],
-     [
-      1994,
-      940
-     ],
-     [
-      2035,
-      973
-     ],
-     [
-      2043,
-      969
-     ],
-     [
-      2105,
-      921
-     ],
-     [
-      2116,
-      923
-     ],
-     [
-      2128,
-      922
-     ],
-     [
-      2192,
-      905
-     ],
-     [
-      2245,
-      943
-     ],
-     [
-      2293,
-      928
-     ],
-     [
-      2309,
-      941
-     ],
-     [
-      2340,
-      960
-     ],
-     [
-      2353,
-      964
-     ],
-     [
-      2387,
-      969
-     ],
-     [
-      2430,
-      979
-     ],
-     [
-      2472,
-      979
-     ],
-     [
-      2510,
-      980
-     ],
-     [
-      2595,
-      948
-     ],
-     [
-      2602,
-      943
-     ],
-     [
-      2621,
-      968
-     ],
-     [
-      2690,
-      972
-     ],
-     [
-      2700,
-      972
-     ],
-     [
-      2735,
-      993
-     ],
-     [
-      2735,
-      993
-     ],
-     [
-      2743,
-      993
-     ],
-     [
-      2784,
-      997
-     ],
-     [
-      2810,
-      999
-     ],
-     [
-      2821,
-      998
-     ],
-     [
-      2903,
-      999
-     ],
-     [
-      2936,
-      999
-     ],
-     [
-      3007,
-      999
-     ],
-     [
-      3024,
-      999
-     ],
-     [
-      3033,
-      999
-     ],
-     [
-      3044,
-      999
-     ],
-     [
-      3067,
-      999
-     ],
-     [
-      3118,
-      999
-     ],
-     [
-      3160,
-      999
-     ],
-     [
-      3205,
-      999
-     ],
-     [
-      3217,
-      999
-     ],
-     [
-      3251,
-      999
-     ],
-     [
-      3334,
-      999
-     ],
-     [
-      3382,
-      999
-     ],
-     [
-      3406,
-      999
-     ],
-     [
-      3457,
-      999
-     ],
-     [
-      3463,
-      999
-     ],
-     [
-      3475,
-      999
-     ],
-     [
-      3487,
-      999
-     ],
-     [
-      3534,
-      999
-     ],
-     [
-      3583,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      389,
-      3,
-      0
-     ],
-     [
-      692,
-      3,
-      3
-     ],
-     [
-      1011,
-      3,
-      10
-     ],
-     [
-      1271,
-      3,
-      17
-     ],
-     [
-      1287,
-      3,
-      24
-     ],
-     [
-      1409,
-      10,
-      24
-     ],
-     [
-      2029,
-      10,
-      31
-     ],
-     [
-      2105,
-      17,
-      31
-     ],
-     [
-      2735,
-      17,
-      38
-     ],
-     [
-      3033,
-      17,
-      41
-     ],
-     [
-      3205,
-      17,
-      48
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 48,
-    "awayScore": 17,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856866",
@@ -7814,593 +3393,17 @@
    "winner": "252",
    "homeScore": 29,
    "awayScore": 31,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ABC",
-   "spread": "BYU -4.5",
-   "overUnder": 46.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "David Booth Kansas Memorial Stadium",
    "city": "Lawrence, KS",
-   "wp": {
-    "pts": [
-     [
-      6,
-      303
-     ],
-     [
-      43,
-      320
-     ],
-     [
-      77,
-      322
-     ],
-     [
-      145,
-      290
-     ],
-     [
-      153,
-      290
-     ],
-     [
-      193,
-      290
-     ],
-     [
-      236,
-      279
-     ],
-     [
-      315,
-      314
-     ],
-     [
-      351,
-      320
-     ],
-     [
-      397,
-      318
-     ],
-     [
-      432,
-      366
-     ],
-     [
-      504,
-      346
-     ],
-     [
-      548,
-      388
-     ],
-     [
-      624,
-      406
-     ],
-     [
-      669,
-      387
-     ],
-     [
-      699,
-      359
-     ],
-     [
-      730,
-      376
-     ],
-     [
-      739,
-      397
-     ],
-     [
-      772,
-      415
-     ],
-     [
-      817,
-      386
-     ],
-     [
-      833,
-      395
-     ],
-     [
-      880,
-      426
-     ],
-     [
-      882,
-      415
-     ],
-     [
-      915,
-      456
-     ],
-     [
-      944,
-      441
-     ],
-     [
-      993,
-      396
-     ],
-     [
-      1033,
-      410
-     ],
-     [
-      1071,
-      399
-     ],
-     [
-      1105,
-      410
-     ],
-     [
-      1181,
-      377
-     ],
-     [
-      1223,
-      382
-     ],
-     [
-      1304,
-      377
-     ],
-     [
-      1333,
-      338
-     ],
-     [
-      1410,
-      382
-     ],
-     [
-      1451,
-      421
-     ],
-     [
-      1462,
-      347
-     ],
-     [
-      1474,
-      382
-     ],
-     [
-      1554,
-      371
-     ],
-     [
-      1574,
-      341
-     ],
-     [
-      1595,
-      331
-     ],
-     [
-      1631,
-      327
-     ],
-     [
-      1675,
-      426
-     ],
-     [
-      1680,
-      422
-     ],
-     [
-      1696,
-      398
-     ],
-     [
-      1706,
-      398
-     ],
-     [
-      1752,
-      461
-     ],
-     [
-      1788,
-      441
-     ],
-     [
-      1799,
-      439
-     ],
-     [
-      1799,
-      438
-     ],
-     [
-      1806,
-      409
-     ],
-     [
-      1811,
-      418
-     ],
-     [
-      1880,
-      328
-     ],
-     [
-      1915,
-      335
-     ],
-     [
-      1927,
-      403
-     ],
-     [
-      1961,
-      379
-     ],
-     [
-      1966,
-      292
-     ],
-     [
-      1972,
-      299
-     ],
-     [
-      2057,
-      260
-     ],
-     [
-      2092,
-      282
-     ],
-     [
-      2141,
-      236
-     ],
-     [
-      2181,
-      262
-     ],
-     [
-      2188,
-      292
-     ],
-     [
-      2194,
-      290
-     ],
-     [
-      2242,
-      300
-     ],
-     [
-      2261,
-      281
-     ],
-     [
-      2273,
-      198
-     ],
-     [
-      2306,
-      225
-     ],
-     [
-      2371,
-      167
-     ],
-     [
-      2398,
-      170
-     ],
-     [
-      2472,
-      134
-     ],
-     [
-      2508,
-      106
-     ],
-     [
-      2515,
-      102
-     ],
-     [
-      2544,
-      108
-     ],
-     [
-      2606,
-      117
-     ],
-     [
-      2621,
-      119
-     ],
-     [
-      2676,
-      147
-     ],
-     [
-      2700,
-      146
-     ],
-     [
-      2742,
-      170
-     ],
-     [
-      2785,
-      183
-     ],
-     [
-      2839,
-      106
-     ],
-     [
-      2870,
-      107
-     ],
-     [
-      2879,
-      106
-     ],
-     [
-      2912,
-      82
-     ],
-     [
-      2982,
-      102
-     ],
-     [
-      2989,
-      113
-     ],
-     [
-      3065,
-      71
-     ],
-     [
-      3065,
-      117
-     ],
-     [
-      3151,
-      159
-     ],
-     [
-      3188,
-      174
-     ],
-     [
-      3261,
-      156
-     ],
-     [
-      3295,
-      185
-     ],
-     [
-      3345,
-      155
-     ],
-     [
-      3345,
-      156
-     ],
-     [
-      3357,
-      383
-     ],
-     [
-      3357,
-      385
-     ],
-     [
-      3409,
-      235
-     ],
-     [
-      3445,
-      248
-     ],
-     [
-      3486,
-      203
-     ],
-     [
-      3527,
-      190
-     ],
-     [
-      3533,
-      155
-     ],
-     [
-      3533,
-      152
-     ],
-     [
-      3537,
-      142
-     ],
-     [
-      3542,
-      115
-     ],
-     [
-      3569,
-      124
-     ],
-     [
-      3597,
-      96
-     ],
-     [
-      3600,
-      500
-     ],
-     [
-      3720,
-      402
-     ],
-     [
-      3720,
-      637
-     ],
-     [
-      3720,
-      517
-     ],
-     [
-      3720,
-      755
-     ],
-     [
-      3720,
-      815
-     ],
-     [
-      3720,
-      884
-     ],
-     [
-      3720,
-      478
-     ],
-     [
-      3840,
-      33
-     ],
-     [
-      3840,
-      61
-     ],
-     [
-      3840,
-      406
-     ],
-     [
-      3840,
-      417
-     ],
-     [
-      3840,
-      122
-     ],
-     [
-      3840,
-      522
-     ],
-     [
-      3960,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      730,
-      0,
-      3
-     ],
-     [
-      1455,
-      3,
-      3
-     ],
-     [
-      1799,
-      3,
-      6
-     ],
-     [
-      1961,
-      6,
-      6
-     ],
-     [
-      2188,
-      9,
-      6
-     ],
-     [
-      2508,
-      16,
-      6
-     ],
-     [
-      2870,
-      16,
-      9
-     ],
-     [
-      3357,
-      16,
-      16
-     ],
-     [
-      3720,
-      16,
-      23
-     ],
-     [
-      3720,
-      23,
-      23
-     ],
-     [
-      3840,
-      29,
-      23
-     ],
-     [
-      3840,
-      29,
-      29
-     ],
-     [
-      3960,
-      31,
-      29
-     ]
-    ],
-    "final": true,
-    "detail": "Final/3OT",
-    "homeScore": 29,
-    "awayScore": 31,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "239": [
-     0.0004078,
-     0
-    ],
-    "252": [
-     0.348,
-     0.4664
-    ],
-    "2641": [
-     0.6517,
-     0.5375
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856867",
@@ -8418,565 +3421,17 @@
    "winner": "2132",
    "homeScore": 35,
    "awayScore": 28,
-   "pHome": null,
-   "predAt": "2026-11-21T20:38Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN+",
-   "spread": "CIN -3",
-   "overUnder": 56.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Nippert Stadium",
    "city": "Cincinnati, OH",
-   "wp": {
-    "pts": [
-     [
-      0,
-      866
-     ],
-     [
-      9,
-      618
-     ],
-     [
-      68,
-      645
-     ],
-     [
-      108,
-      598
-     ],
-     [
-      138,
-      610
-     ],
-     [
-      177,
-      657
-     ],
-     [
-      201,
-      644
-     ],
-     [
-      257,
-      706
-     ],
-     [
-      305,
-      749
-     ],
-     [
-      325,
-      765
-     ],
-     [
-      336,
-      770
-     ],
-     [
-      369,
-      731
-     ],
-     [
-      410,
-      791
-     ],
-     [
-      454,
-      778
-     ],
-     [
-      505,
-      808
-     ],
-     [
-      575,
-      812
-     ],
-     [
-      613,
-      822
-     ],
-     [
-      646,
-      839
-     ],
-     [
-      701,
-      859
-     ],
-     [
-      720,
-      853
-     ],
-     [
-      751,
-      879
-     ],
-     [
-      787,
-      860
-     ],
-     [
-      803,
-      866
-     ],
-     [
-      852,
-      889
-     ],
-     [
-      891,
-      789
-     ],
-     [
-      891,
-      789
-     ],
-     [
-      900,
-      788
-     ],
-     [
-      900,
-      776
-     ],
-     [
-      909,
-      772
-     ],
-     [
-      984,
-      758
-     ],
-     [
-      999,
-      746
-     ],
-     [
-      1031,
-      753
-     ],
-     [
-      1105,
-      734
-     ],
-     [
-      1131,
-      801
-     ],
-     [
-      1163,
-      797
-     ],
-     [
-      1200,
-      812
-     ],
-     [
-      1226,
-      802
-     ],
-     [
-      1301,
-      813
-     ],
-     [
-      1337,
-      824
-     ],
-     [
-      1373,
-      802
-     ],
-     [
-      1451,
-      787
-     ],
-     [
-      1490,
-      783
-     ],
-     [
-      1529,
-      773
-     ],
-     [
-      1558,
-      780
-     ],
-     [
-      1595,
-      792
-     ],
-     [
-      1645,
-      805
-     ],
-     [
-      1653,
-      802
-     ],
-     [
-      1674,
-      811
-     ],
-     [
-      1687,
-      790
-     ],
-     [
-      1687,
-      783
-     ],
-     [
-      1688,
-      788
-     ],
-     [
-      1708,
-      733
-     ],
-     [
-      1740,
-      646
-     ],
-     [
-      1744,
-      595
-     ],
-     [
-      1745,
-      615
-     ],
-     [
-      1756,
-      628
-     ],
-     [
-      1758,
-      629
-     ],
-     [
-      1766,
-      633
-     ],
-     [
-      1774,
-      662
-     ],
-     [
-      1788,
-      787
-     ],
-     [
-      1796,
-      785
-     ],
-     [
-      1798,
-      787
-     ],
-     [
-      1800,
-      821
-     ],
-     [
-      1805,
-      812
-     ],
-     [
-      1817,
-      789
-     ],
-     [
-      1857,
-      776
-     ],
-     [
-      1893,
-      782
-     ],
-     [
-      1933,
-      770
-     ],
-     [
-      1972,
-      807
-     ],
-     [
-      1986,
-      855
-     ],
-     [
-      2017,
-      828
-     ],
-     [
-      2045,
-      851
-     ],
-     [
-      2102,
-      856
-     ],
-     [
-      2148,
-      898
-     ],
-     [
-      2189,
-      920
-     ],
-     [
-      2227,
-      930
-     ],
-     [
-      2230,
-      937
-     ],
-     [
-      2237,
-      919
-     ],
-     [
-      2304,
-      829
-     ],
-     [
-      2304,
-      835
-     ],
-     [
-      2341,
-      847
-     ],
-     [
-      2376,
-      827
-     ],
-     [
-      2411,
-      866
-     ],
-     [
-      2481,
-      837
-     ],
-     [
-      2521,
-      947
-     ],
-     [
-      2521,
-      948
-     ],
-     [
-      2560,
-      954
-     ],
-     [
-      2571,
-      848
-     ],
-     [
-      2577,
-      872
-     ],
-     [
-      2617,
-      853
-     ],
-     [
-      2648,
-      878
-     ],
-     [
-      2700,
-      894
-     ],
-     [
-      2707,
-      900
-     ],
-     [
-      2734,
-      917
-     ],
-     [
-      2814,
-      955
-     ],
-     [
-      2858,
-      865
-     ],
-     [
-      2867,
-      850
-     ],
-     [
-      2929,
-      847
-     ],
-     [
-      2976,
-      839
-     ],
-     [
-      3044,
-      800
-     ],
-     [
-      3072,
-      803
-     ],
-     [
-      3101,
-      816
-     ],
-     [
-      3186,
-      929
-     ],
-     [
-      3194,
-      926
-     ],
-     [
-      3230,
-      926
-     ],
-     [
-      3321,
-      940
-     ],
-     [
-      3355,
-      961
-     ],
-     [
-      3434,
-      970
-     ],
-     [
-      3440,
-      968
-     ],
-     [
-      3481,
-      976
-     ],
-     [
-      3486,
-      972
-     ],
-     [
-      3486,
-      975
-     ],
-     [
-      3486,
-      970
-     ],
-     [
-      3501,
-      990
-     ],
-     [
-      3528,
-      978
-     ],
-     [
-      3548,
-      990
-     ],
-     [
-      3556,
-      991
-     ],
-     [
-      3560,
-      992
-     ],
-     [
-      3560,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      325,
-      0,
-      7
-     ],
-     [
-      752,
-      0,
-      14
-     ],
-     [
-      891,
-      7,
-      14
-     ],
-     [
-      1744,
-      14,
-      14
-     ],
-     [
-      1788,
-      14,
-      21
-     ],
-     [
-      2227,
-      14,
-      28
-     ],
-     [
-      2304,
-      21,
-      28
-     ],
-     [
-      2521,
-      21,
-      35
-     ],
-     [
-      2571,
-      28,
-      35
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 35,
-    "awayScore": 28,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "9": [
-     9.71e-08,
-     0
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856868",
@@ -8994,570 +3449,17 @@
    "winner": "248",
    "homeScore": 31,
    "awayScore": 34,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "TNT",
-   "spread": "HOU -7",
-   "overUnder": 71.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Milan Puskar Stadium",
    "city": "Morgantown, WV",
-   "wp": {
-    "pts": [
-     [
-      0,
-      252
-     ],
-     [
-      42,
-      258
-     ],
-     [
-      77,
-      161
-     ],
-     [
-      90,
-      176
-     ],
-     [
-      138,
-      173
-     ],
-     [
-      176,
-      233
-     ],
-     [
-      192,
-      260
-     ],
-     [
-      204,
-      258
-     ],
-     [
-      244,
-      296
-     ],
-     [
-      267,
-      291
-     ],
-     [
-      297,
-      279
-     ],
-     [
-      316,
-      251
-     ],
-     [
-      324,
-      260
-     ],
-     [
-      380,
-      242
-     ],
-     [
-      450,
-      218
-     ],
-     [
-      492,
-      205
-     ],
-     [
-      500,
-      161
-     ],
-     [
-      508,
-      159
-     ],
-     [
-      523,
-      145
-     ],
-     [
-      532,
-      138
-     ],
-     [
-      574,
-      147
-     ],
-     [
-      605,
-      166
-     ],
-     [
-      653,
-      176
-     ],
-     [
-      670,
-      174
-     ],
-     [
-      717,
-      187
-     ],
-     [
-      765,
-      226
-     ],
-     [
-      779,
-      230
-     ],
-     [
-      837,
-      188
-     ],
-     [
-      842,
-      193
-     ],
-     [
-      856,
-      195
-     ],
-     [
-      900,
-      186
-     ],
-     [
-      917,
-      198
-     ],
-     [
-      948,
-      205
-     ],
-     [
-      956,
-      218
-     ],
-     [
-      1001,
-      235
-     ],
-     [
-      1039,
-      247
-     ],
-     [
-      1055,
-      251
-     ],
-     [
-      1089,
-      250
-     ],
-     [
-      1131,
-      312
-     ],
-     [
-      1184,
-      364
-     ],
-     [
-      1184,
-      362
-     ],
-     [
-      1230,
-      305
-     ],
-     [
-      1293,
-      279
-     ],
-     [
-      1313,
-      269
-     ],
-     [
-      1365,
-      256
-     ],
-     [
-      1408,
-      229
-     ],
-     [
-      1423,
-      224
-     ],
-     [
-      1451,
-      247
-     ],
-     [
-      1493,
-      211
-     ],
-     [
-      1556,
-      245
-     ],
-     [
-      1565,
-      355
-     ],
-     [
-      1579,
-      398
-     ],
-     [
-      1611,
-      358
-     ],
-     [
-      1623,
-      367
-     ],
-     [
-      1672,
-      411
-     ],
-     [
-      1685,
-      345
-     ],
-     [
-      1727,
-      370
-     ],
-     [
-      1727,
-      392
-     ],
-     [
-      1736,
-      425
-     ],
-     [
-      1742,
-      439
-     ],
-     [
-      1745,
-      444
-     ],
-     [
-      1787,
-      421
-     ],
-     [
-      1799,
-      435
-     ],
-     [
-      1800,
-      463
-     ],
-     [
-      1814,
-      455
-     ],
-     [
-      1858,
-      484
-     ],
-     [
-      1920,
-      586
-     ],
-     [
-      1954,
-      668
-     ],
-     [
-      1962,
-      683
-     ],
-     [
-      1987,
-      738
-     ],
-     [
-      2029,
-      744
-     ],
-     [
-      2069,
-      729
-     ],
-     [
-      2111,
-      733
-     ],
-     [
-      2134,
-      685
-     ],
-     [
-      2143,
-      704
-     ],
-     [
-      2180,
-      678
-     ],
-     [
-      2251,
-      750
-     ],
-     [
-      2278,
-      759
-     ],
-     [
-      2309,
-      768
-     ],
-     [
-      2350,
-      789
-     ],
-     [
-      2374,
-      770
-     ],
-     [
-      2426,
-      814
-     ],
-     [
-      2471,
-      857
-     ],
-     [
-      2524,
-      828
-     ],
-     [
-      2544,
-      819
-     ],
-     [
-      2573,
-      576
-     ],
-     [
-      2646,
-      646
-     ],
-     [
-      2651,
-      748
-     ],
-     [
-      2655,
-      728
-     ],
-     [
-      2700,
-      714
-     ],
-     [
-      2746,
-      752
-     ],
-     [
-      2774,
-      768
-     ],
-     [
-      2818,
-      812
-     ],
-     [
-      2887,
-      781
-     ],
-     [
-      2905,
-      752
-     ],
-     [
-      2920,
-      689
-     ],
-     [
-      2966,
-      739
-     ],
-     [
-      3000,
-      697
-     ],
-     [
-      3042,
-      713
-     ],
-     [
-      3091,
-      644
-     ],
-     [
-      3143,
-      654
-     ],
-     [
-      3178,
-      591
-     ],
-     [
-      3247,
-      576
-     ],
-     [
-      3275,
-      478
-     ],
-     [
-      3287,
-      478
-     ],
-     [
-      3329,
-      486
-     ],
-     [
-      3363,
-      377
-     ],
-     [
-      3381,
-      356
-     ],
-     [
-      3413,
-      356
-     ],
-     [
-      3478,
-      419
-     ],
-     [
-      3483,
-      356
-     ],
-     [
-      3489,
-      309
-     ],
-     [
-      3506,
-      207
-     ],
-     [
-      3515,
-      142
-     ],
-     [
-      3521,
-      130
-     ],
-     [
-      3524,
-      84
-     ],
-     [
-      3539,
-      46
-     ],
-     [
-      3590,
-      0
-     ],
-     [
-      3596,
-      46
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      77,
-      7,
-      0
-     ],
-     [
-      192,
-      7,
-      7
-     ],
-     [
-      500,
-      14,
-      7
-     ],
-     [
-      842,
-      14,
-      10
-     ],
-     [
-      1184,
-      14,
-      17
-     ],
-     [
-      1408,
-      21,
-      17
-     ],
-     [
-      1579,
-      21,
-      24
-     ],
-     [
-      1954,
-      21,
-      31
-     ],
-     [
-      2655,
-      24,
-      31
-     ],
-     [
-      3275,
-      31,
-      31
-     ],
-     [
-      3600,
-      34,
-      31
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 31,
-    "awayScore": 34,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856871",
@@ -9575,562 +3477,17 @@
    "winner": "2641",
    "homeScore": 10,
    "awayScore": 20,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "TTU -4.5",
-   "overUnder": 57.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "McLane Stadium",
    "city": "Waco, TX",
-   "wp": {
-    "pts": [
-     [
-      0,
-      401
-     ],
-     [
-      40,
-      402
-     ],
-     [
-      67,
-      415
-     ],
-     [
-      119,
-      416
-     ],
-     [
-      143,
-      378
-     ],
-     [
-      182,
-      424
-     ],
-     [
-      208,
-      406
-     ],
-     [
-      279,
-      380
-     ],
-     [
-      286,
-      392
-     ],
-     [
-      311,
-      419
-     ],
-     [
-      346,
-      405
-     ],
-     [
-      375,
-      399
-     ],
-     [
-      404,
-      367
-     ],
-     [
-      417,
-      402
-     ],
-     [
-      450,
-      378
-     ],
-     [
-      481,
-      338
-     ],
-     [
-      498,
-      195
-     ],
-     [
-      556,
-      280
-     ],
-     [
-      591,
-      283
-     ],
-     [
-      632,
-      248
-     ],
-     [
-      632,
-      249
-     ],
-     [
-      669,
-      246
-     ],
-     [
-      730,
-      263
-     ],
-     [
-      760,
-      236
-     ],
-     [
-      768,
-      228
-     ],
-     [
-      826,
-      264
-     ],
-     [
-      849,
-      268
-     ],
-     [
-      900,
-      264
-     ],
-     [
-      916,
-      255
-     ],
-     [
-      945,
-      262
-     ],
-     [
-      980,
-      250
-     ],
-     [
-      1039,
-      283
-     ],
-     [
-      1070,
-      266
-     ],
-     [
-      1113,
-      220
-     ],
-     [
-      1120,
-      228
-     ],
-     [
-      1141,
-      252
-     ],
-     [
-      1165,
-      328
-     ],
-     [
-      1230,
-      338
-     ],
-     [
-      1267,
-      366
-     ],
-     [
-      1303,
-      334
-     ],
-     [
-      1308,
-      388
-     ],
-     [
-      1308,
-      394
-     ],
-     [
-      1334,
-      421
-     ],
-     [
-      1375,
-      446
-     ],
-     [
-      1396,
-      414
-     ],
-     [
-      1414,
-      410
-     ],
-     [
-      1443,
-      455
-     ],
-     [
-      1462,
-      452
-     ],
-     [
-      1520,
-      399
-     ],
-     [
-      1591,
-      394
-     ],
-     [
-      1618,
-      453
-     ],
-     [
-      1664,
-      360
-     ],
-     [
-      1685,
-      356
-     ],
-     [
-      1706,
-      372
-     ],
-     [
-      1749,
-      424
-     ],
-     [
-      1749,
-      426
-     ],
-     [
-      1761,
-      400
-     ],
-     [
-      1767,
-      416
-     ],
-     [
-      1784,
-      422
-     ],
-     [
-      1789,
-      422
-     ],
-     [
-      1795,
-      422
-     ],
-     [
-      1795,
-      444
-     ],
-     [
-      1805,
-      430
-     ],
-     [
-      1811,
-      419
-     ],
-     [
-      1856,
-      409
-     ],
-     [
-      1876,
-      398
-     ],
-     [
-      1952,
-      335
-     ],
-     [
-      1961,
-      332
-     ],
-     [
-      1992,
-      327
-     ],
-     [
-      2017,
-      321
-     ],
-     [
-      2079,
-      454
-     ],
-     [
-      2088,
-      451
-     ],
-     [
-      2129,
-      398
-     ],
-     [
-      2140,
-      426
-     ],
-     [
-      2168,
-      407
-     ],
-     [
-      2176,
-      425
-     ],
-     [
-      2265,
-      354
-     ],
-     [
-      2304,
-      392
-     ],
-     [
-      2329,
-      202
-     ],
-     [
-      2334,
-      186
-     ],
-     [
-      2385,
-      224
-     ],
-     [
-      2438,
-      200
-     ],
-     [
-      2445,
-      159
-     ],
-     [
-      2504,
-      129
-     ],
-     [
-      2520,
-      187
-     ],
-     [
-      2569,
-      170
-     ],
-     [
-      2600,
-      134
-     ],
-     [
-      2617,
-      149
-     ],
-     [
-      2650,
-      136
-     ],
-     [
-      2700,
-      139
-     ],
-     [
-      2709,
-      92
-     ],
-     [
-      2788,
-      68
-     ],
-     [
-      2827,
-      81
-     ],
-     [
-      2870,
-      102
-     ],
-     [
-      2912,
-      100
-     ],
-     [
-      2953,
-      78
-     ],
-     [
-      2962,
-      96
-     ],
-     [
-      3020,
-      139
-     ],
-     [
-      3039,
-      175
-     ],
-     [
-      3069,
-      166
-     ],
-     [
-      3076,
-      97
-     ],
-     [
-      3121,
-      99
-     ],
-     [
-      3126,
-      110
-     ],
-     [
-      3204,
-      71
-     ],
-     [
-      3246,
-      83
-     ],
-     [
-      3326,
-      91
-     ],
-     [
-      3381,
-      77
-     ],
-     [
-      3397,
-      78
-     ],
-     [
-      3415,
-      60
-     ],
-     [
-      3424,
-      15
-     ],
-     [
-      3430,
-      12
-     ],
-     [
-      3436,
-      4
-     ],
-     [
-      3441,
-      22
-     ],
-     [
-      3446,
-      6
-     ],
-     [
-      3446,
-      1
-     ],
-     [
-      3478,
-      1
-     ],
-     [
-      3480,
-      1
-     ],
-     [
-      3521,
-      0
-     ],
-     [
-      3527,
-      1
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      632,
-      7,
-      0
-     ],
-     [
-      1308,
-      7,
-      7
-     ],
-     [
-      2325,
-      14,
-      7
-     ],
-     [
-      2953,
-      17,
-      7
-     ],
-     [
-      3115,
-      17,
-      10
-     ],
-     [
-      3446,
-      20,
-      10
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 10,
-    "awayScore": 20,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "12": [
-     0.001478,
-     0
-    ],
-    "248": [
-     0.001667,
-     0
-    ],
-    "252": [
-     0.466,
-     0.1875
-    ],
-    "2641": [
-     0.5374,
-     0.8152
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856865",
@@ -10148,565 +3505,17 @@
    "winner": "12",
    "homeScore": 28,
    "awayScore": 35,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "FS1",
-   "spread": "ARIZ -10",
-   "overUnder": 53.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Bill Snyder Family Stadium",
    "city": "Manhattan, KS",
-   "wp": {
-    "pts": [
-     [
-      0,
-      281
-     ],
-     [
-      40,
-      273
-     ],
-     [
-      75,
-      244
-     ],
-     [
-      122,
-      255
-     ],
-     [
-      144,
-      263
-     ],
-     [
-      218,
-      284
-     ],
-     [
-      225,
-      272
-     ],
-     [
-      267,
-      253
-     ],
-     [
-      281,
-      267
-     ],
-     [
-      318,
-      291
-     ],
-     [
-      331,
-      252
-     ],
-     [
-      390,
-      272
-     ],
-     [
-      437,
-      228
-     ],
-     [
-      505,
-      203
-     ],
-     [
-      585,
-      232
-     ],
-     [
-      622,
-      271
-     ],
-     [
-      671,
-      247
-     ],
-     [
-      704,
-      236
-     ],
-     [
-      758,
-      253
-     ],
-     [
-      806,
-      257
-     ],
-     [
-      849,
-      243
-     ],
-     [
-      871,
-      241
-     ],
-     [
-      896,
-      205
-     ],
-     [
-      900,
-      205
-     ],
-     [
-      949,
-      196
-     ],
-     [
-      987,
-      195
-     ],
-     [
-      991,
-      164
-     ],
-     [
-      1026,
-      164
-     ],
-     [
-      1062,
-      171
-     ],
-     [
-      1139,
-      228
-     ],
-     [
-      1182,
-      222
-     ],
-     [
-      1255,
-      261
-     ],
-     [
-      1259,
-      280
-     ],
-     [
-      1276,
-      281
-     ],
-     [
-      1313,
-      225
-     ],
-     [
-      1366,
-      227
-     ],
-     [
-      1412,
-      209
-     ],
-     [
-      1480,
-      201
-     ],
-     [
-      1530,
-      195
-     ],
-     [
-      1561,
-      158
-     ],
-     [
-      1574,
-      147
-     ],
-     [
-      1602,
-      172
-     ],
-     [
-      1617,
-      186
-     ],
-     [
-      1648,
-      170
-     ],
-     [
-      1680,
-      169
-     ],
-     [
-      1689,
-      197
-     ],
-     [
-      1734,
-      206
-     ],
-     [
-      1748,
-      186
-     ],
-     [
-      1771,
-      323
-     ],
-     [
-      1777,
-      304
-     ],
-     [
-      1794,
-      312
-     ],
-     [
-      1798,
-      320
-     ],
-     [
-      1800,
-      382
-     ],
-     [
-      1808,
-      319
-     ],
-     [
-      1836,
-      336
-     ],
-     [
-      1850,
-      349
-     ],
-     [
-      1859,
-      338
-     ],
-     [
-      1930,
-      279
-     ],
-     [
-      1950,
-      228
-     ],
-     [
-      1996,
-      237
-     ],
-     [
-      2035,
-      286
-     ],
-     [
-      2048,
-      305
-     ],
-     [
-      2054,
-      289
-     ],
-     [
-      2134,
-      249
-     ],
-     [
-      2167,
-      207
-     ],
-     [
-      2178,
-      255
-     ],
-     [
-      2209,
-      272
-     ],
-     [
-      2257,
-      268
-     ],
-     [
-      2299,
-      286
-     ],
-     [
-      2330,
-      301
-     ],
-     [
-      2372,
-      487
-     ],
-     [
-      2385,
-      522
-     ],
-     [
-      2424,
-      558
-     ],
-     [
-      2431,
-      686
-     ],
-     [
-      2482,
-      615
-     ],
-     [
-      2504,
-      522
-     ],
-     [
-      2536,
-      574
-     ],
-     [
-      2579,
-      603
-     ],
-     [
-      2596,
-      651
-     ],
-     [
-      2621,
-      584
-     ],
-     [
-      2662,
-      568
-     ],
-     [
-      2700,
-      524
-     ],
-     [
-      2707,
-      541
-     ],
-     [
-      2753,
-      510
-     ],
-     [
-      2761,
-      526
-     ],
-     [
-      2842,
-      667
-     ],
-     [
-      2849,
-      634
-     ],
-     [
-      2894,
-      578
-     ],
-     [
-      2939,
-      641
-     ],
-     [
-      2953,
-      875
-     ],
-     [
-      2963,
-      860
-     ],
-     [
-      3021,
-      866
-     ],
-     [
-      3054,
-      895
-     ],
-     [
-      3080,
-      821
-     ],
-     [
-      3122,
-      856
-     ],
-     [
-      3131,
-      770
-     ],
-     [
-      3195,
-      867
-     ],
-     [
-      3233,
-      928
-     ],
-     [
-      3237,
-      932
-     ],
-     [
-      3246,
-      939
-     ],
-     [
-      3334,
-      970
-     ],
-     [
-      3379,
-      973
-     ],
-     [
-      3458,
-      983
-     ],
-     [
-      3463,
-      976
-     ],
-     [
-      3481,
-      957
-     ],
-     [
-      3488,
-      500
-     ],
-     [
-      3494,
-      569
-     ],
-     [
-      3524,
-      670
-     ],
-     [
-      3529,
-      630
-     ],
-     [
-      3549,
-      542
-     ],
-     [
-      3549,
-      532
-     ],
-     [
-      3560,
-      446
-     ],
-     [
-      3571,
-      543
-     ],
-     [
-      3580,
-      583
-     ],
-     [
-      3600,
-      500
-     ],
-     [
-      3720,
-      245
-     ],
-     [
-      3720,
-      366
-     ],
-     [
-      3720,
-      380
-     ],
-     [
-      3720,
-      291
-     ],
-     [
-      3720,
-      320
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      991,
-      7,
-      0
-     ],
-     [
-      1259,
-      7,
-      7
-     ],
-     [
-      1561,
-      14,
-      7
-     ],
-     [
-      1767,
-      14,
-      14
-     ],
-     [
-      2039,
-      17,
-      14
-     ],
-     [
-      2366,
-      17,
-      21
-     ],
-     [
-      2945,
-      17,
-      28
-     ],
-     [
-      3237,
-      20,
-      28
-     ],
-     [
-      3488,
-      28,
-      28
-     ],
-     [
-      3720,
-      35,
-      28
-     ]
-    ],
-    "final": true,
-    "detail": "Final/OT",
-    "homeScore": 28,
-    "awayScore": 35,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856872",
@@ -10724,565 +3533,17 @@
    "winner": "254",
    "homeScore": 17,
    "awayScore": 38,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "UTAH -8.5",
-   "overUnder": 46.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Amon G. Carter Stadium",
    "city": "Fort Worth, TX",
-   "wp": {
-    "pts": [
-     [
-      0,
-      287
-     ],
-     [
-      6,
-      276
-     ],
-     [
-      18,
-      252
-     ],
-     [
-      31,
-      261
-     ],
-     [
-      53,
-      292
-     ],
-     [
-      86,
-      302
-     ],
-     [
-      104,
-      291
-     ],
-     [
-      111,
-      289
-     ],
-     [
-      174,
-      323
-     ],
-     [
-      187,
-      325
-     ],
-     [
-      249,
-      280
-     ],
-     [
-      282,
-      329
-     ],
-     [
-      296,
-      317
-     ],
-     [
-      352,
-      202
-     ],
-     [
-      367,
-      218
-     ],
-     [
-      439,
-      269
-     ],
-     [
-      478,
-      238
-     ],
-     [
-      484,
-      229
-     ],
-     [
-      524,
-      203
-     ],
-     [
-      580,
-      166
-     ],
-     [
-      591,
-      152
-     ],
-     [
-      665,
-      132
-     ],
-     [
-      665,
-      131
-     ],
-     [
-      671,
-      129
-     ],
-     [
-      712,
-      139
-     ],
-     [
-      733,
-      132
-     ],
-     [
-      787,
-      130
-     ],
-     [
-      824,
-      116
-     ],
-     [
-      838,
-      126
-     ],
-     [
-      873,
-      134
-     ],
-     [
-      875,
-      116
-     ],
-     [
-      900,
-      117
-     ],
-     [
-      941,
-      116
-     ],
-     [
-      983,
-      107
-     ],
-     [
-      1023,
-      113
-     ],
-     [
-      1028,
-      99
-     ],
-     [
-      1037,
-      100
-     ],
-     [
-      1114,
-      88
-     ],
-     [
-      1133,
-      96
-     ],
-     [
-      1186,
-      78
-     ],
-     [
-      1203,
-      72
-     ],
-     [
-      1256,
-      67
-     ],
-     [
-      1290,
-      73
-     ],
-     [
-      1309,
-      98
-     ],
-     [
-      1347,
-      120
-     ],
-     [
-      1360,
-      128
-     ],
-     [
-      1425,
-      119
-     ],
-     [
-      1452,
-      108
-     ],
-     [
-      1467,
-      123
-     ],
-     [
-      1472,
-      120
-     ],
-     [
-      1557,
-      104
-     ],
-     [
-      1571,
-      108
-     ],
-     [
-      1624,
-      124
-     ],
-     [
-      1631,
-      123
-     ],
-     [
-      1652,
-      112
-     ],
-     [
-      1680,
-      114
-     ],
-     [
-      1690,
-      112
-     ],
-     [
-      1712,
-      43
-     ],
-     [
-      1718,
-      36
-     ],
-     [
-      1729,
-      37
-     ],
-     [
-      1757,
-      34
-     ],
-     [
-      1779,
-      46
-     ],
-     [
-      1780,
-      41
-     ],
-     [
-      1800,
-      32
-     ],
-     [
-      1807,
-      29
-     ],
-     [
-      1841,
-      32
-     ],
-     [
-      1907,
-      35
-     ],
-     [
-      1932,
-      37
-     ],
-     [
-      1976,
-      36
-     ],
-     [
-      2013,
-      38
-     ],
-     [
-      2075,
-      35
-     ],
-     [
-      2106,
-      45
-     ],
-     [
-      2146,
-      90
-     ],
-     [
-      2146,
-      102
-     ],
-     [
-      2175,
-      69
-     ],
-     [
-      2200,
-      74
-     ],
-     [
-      2235,
-      81
-     ],
-     [
-      2281,
-      114
-     ],
-     [
-      2290,
-      141
-     ],
-     [
-      2353,
-      129
-     ],
-     [
-      2390,
-      164
-     ],
-     [
-      2439,
-      175
-     ],
-     [
-      2445,
-      194
-     ],
-     [
-      2491,
-      252
-     ],
-     [
-      2516,
-      272
-     ],
-     [
-      2562,
-      220
-     ],
-     [
-      2586,
-      220
-     ],
-     [
-      2613,
-      277
-     ],
-     [
-      2663,
-      278
-     ],
-     [
-      2667,
-      291
-     ],
-     [
-      2706,
-      301
-     ],
-     [
-      2734,
-      270
-     ],
-     [
-      2803,
-      328
-     ],
-     [
-      2830,
-      440
-     ],
-     [
-      2914,
-      419
-     ],
-     [
-      2933,
-      389
-     ],
-     [
-      2988,
-      333
-     ],
-     [
-      3034,
-      360
-     ],
-     [
-      3035,
-      362
-     ],
-     [
-      3073,
-      330
-     ],
-     [
-      3112,
-      354
-     ],
-     [
-      3167,
-      335
-     ],
-     [
-      3177,
-      183
-     ],
-     [
-      3214,
-      142
-     ],
-     [
-      3254,
-      99
-     ],
-     [
-      3254,
-      81
-     ],
-     [
-      3260,
-      68
-     ],
-     [
-      3306,
-      48
-     ],
-     [
-      3318,
-      78
-     ],
-     [
-      3325,
-      99
-     ],
-     [
-      3421,
-      2
-     ],
-     [
-      3421,
-      1
-     ],
-     [
-      3439,
-      1
-     ],
-     [
-      3441,
-      1
-     ],
-     [
-      3480,
-      1
-     ],
-     [
-      3486,
-      1
-     ],
-     [
-      3533,
-      1
-     ],
-     [
-      3552,
-      1
-     ],
-     [
-      3575,
-      0
-     ],
-     [
-      3600,
-      0
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      478,
-      3,
-      0
-     ],
-     [
-      665,
-      10,
-      0
-     ],
-     [
-      1712,
-      17,
-      0
-     ],
-     [
-      2147,
-      17,
-      7
-     ],
-     [
-      2483,
-      17,
-      14
-     ],
-     [
-      3034,
-      17,
-      17
-     ],
-     [
-      3254,
-      24,
-      17
-     ],
-     [
-      3421,
-      31,
-      17
-     ],
-     [
-      3487,
-      38,
-      17
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 17,
-    "awayScore": 38,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "254": [
-     0.9973,
-     1
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856870",
@@ -11300,570 +3561,17 @@
    "winner": "197",
    "homeScore": 27,
    "awayScore": 30,
-   "pHome": null,
-   "predAt": "2026-11-21T10:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN",
-   "spread": "OKST -3.5",
-   "overUnder": 62.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Mountain America Stadium",
    "city": "Tempe, AZ",
-   "wp": {
-    "pts": [
-     [
-      6,
-      306
-     ],
-     [
-      60,
-      319
-     ],
-     [
-      72,
-      297
-     ],
-     [
-      134,
-      314
-     ],
-     [
-      147,
-      280
-     ],
-     [
-      198,
-      242
-     ],
-     [
-      212,
-      249
-     ],
-     [
-      266,
-      238
-     ],
-     [
-      291,
-      201
-     ],
-     [
-      304,
-      206
-     ],
-     [
-      333,
-      198
-     ],
-     [
-      370,
-      183
-     ],
-     [
-      377,
-      194
-     ],
-     [
-      435,
-      217
-     ],
-     [
-      472,
-      216
-     ],
-     [
-      516,
-      226
-     ],
-     [
-      546,
-      222
-     ],
-     [
-      631,
-      288
-     ],
-     [
-      660,
-      276
-     ],
-     [
-      731,
-      328
-     ],
-     [
-      731,
-      325
-     ],
-     [
-      774,
-      305
-     ],
-     [
-      793,
-      316
-     ],
-     [
-      877,
-      356
-     ],
-     [
-      910,
-      345
-     ],
-     [
-      914,
-      350
-     ],
-     [
-      951,
-      365
-     ],
-     [
-      982,
-      352
-     ],
-     [
-      998,
-      335
-     ],
-     [
-      1007,
-      363
-     ],
-     [
-      1044,
-      392
-     ],
-     [
-      1054,
-      387
-     ],
-     [
-      1097,
-      383
-     ],
-     [
-      1134,
-      345
-     ],
-     [
-      1204,
-      419
-     ],
-     [
-      1221,
-      447
-     ],
-     [
-      1260,
-      388
-     ],
-     [
-      1306,
-      461
-     ],
-     [
-      1376,
-      552
-     ],
-     [
-      1381,
-      565
-     ],
-     [
-      1422,
-      548
-     ],
-     [
-      1439,
-      521
-     ],
-     [
-      1495,
-      532
-     ],
-     [
-      1533,
-      510
-     ],
-     [
-      1568,
-      488
-     ],
-     [
-      1598,
-      594
-     ],
-     [
-      1640,
-      583
-     ],
-     [
-      1684,
-      630
-     ],
-     [
-      1693,
-      802
-     ],
-     [
-      1701,
-      797
-     ],
-     [
-      1716,
-      802
-     ],
-     [
-      1724,
-      804
-     ],
-     [
-      1738,
-      791
-     ],
-     [
-      1753,
-      825
-     ],
-     [
-      1758,
-      815
-     ],
-     [
-      1773,
-      829
-     ],
-     [
-      1776,
-      835
-     ],
-     [
-      1788,
-      828
-     ],
-     [
-      1788,
-      827
-     ],
-     [
-      1795,
-      843
-     ],
-     [
-      1800,
-      871
-     ],
-     [
-      1809,
-      901
-     ],
-     [
-      1842,
-      891
-     ],
-     [
-      1878,
-      858
-     ],
-     [
-      1921,
-      879
-     ],
-     [
-      1970,
-      854
-     ],
-     [
-      1999,
-      861
-     ],
-     [
-      2061,
-      764
-     ],
-     [
-      2061,
-      768
-     ],
-     [
-      2080,
-      715
-     ],
-     [
-      2125,
-      726
-     ],
-     [
-      2164,
-      776
-     ],
-     [
-      2242,
-      747
-     ],
-     [
-      2252,
-      756
-     ],
-     [
-      2274,
-      732
-     ],
-     [
-      2297,
-      724
-     ],
-     [
-      2336,
-      747
-     ],
-     [
-      2345,
-      749
-     ],
-     [
-      2370,
-      632
-     ],
-     [
-      2398,
-      596
-     ],
-     [
-      2450,
-      634
-     ],
-     [
-      2476,
-      680
-     ],
-     [
-      2530,
-      737
-     ],
-     [
-      2536,
-      713
-     ],
-     [
-      2581,
-      705
-     ],
-     [
-      2624,
-      752
-     ],
-     [
-      2688,
-      740
-     ],
-     [
-      2700,
-      743
-     ],
-     [
-      2712,
-      719
-     ],
-     [
-      2726,
-      702
-     ],
-     [
-      2795,
-      679
-     ],
-     [
-      2824,
-      642
-     ],
-     [
-      2892,
-      590
-     ],
-     [
-      2922,
-      548
-     ],
-     [
-      2985,
-      625
-     ],
-     [
-      3011,
-      720
-     ],
-     [
-      3049,
-      474
-     ],
-     [
-      3089,
-      555
-     ],
-     [
-      3119,
-      592
-     ],
-     [
-      3192,
-      614
-     ],
-     [
-      3233,
-      487
-     ],
-     [
-      3284,
-      652
-     ],
-     [
-      3326,
-      683
-     ],
-     [
-      3378,
-      614
-     ],
-     [
-      3403,
-      624
-     ],
-     [
-      3408,
-      747
-     ],
-     [
-      3415,
-      758
-     ],
-     [
-      3464,
-      684
-     ],
-     [
-      3483,
-      581
-     ],
-     [
-      3491,
-      562
-     ],
-     [
-      3519,
-      634
-     ],
-     [
-      3529,
-      504
-     ],
-     [
-      3529,
-      579
-     ],
-     [
-      3538,
-      556
-     ],
-     [
-      3549,
-      471
-     ],
-     [
-      3596,
-      0
-     ],
-     [
-      3600,
-      500
-     ],
-     [
-      3720,
-      548
-     ],
-     [
-      3720,
-      646
-     ],
-     [
-      3720,
-      472
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      291,
-      7,
-      0
-     ],
-     [
-      731,
-      7,
-      7
-     ],
-     [
-      1376,
-      7,
-      14
-     ],
-     [
-      1693,
-      7,
-      21
-     ],
-     [
-      1800,
-      7,
-      24
-     ],
-     [
-      2061,
-      14,
-      24
-     ],
-     [
-      2530,
-      17,
-      24
-     ],
-     [
-      3049,
-      24,
-      24
-     ],
-     [
-      3408,
-      24,
-      27
-     ],
-     [
-      3529,
-      27,
-      27
-     ],
-     [
-      3720,
-      30,
-      27
-     ]
-    ],
-    "final": true,
-    "detail": "Final/OT",
-    "homeScore": 27,
-    "awayScore": 30,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856879",
@@ -11881,589 +3589,17 @@
    "winner": "2641",
    "homeScore": 48,
    "awayScore": 27,
-   "pHome": null,
-   "predAt": "2026-11-26T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN",
-   "spread": "TTU -14",
-   "overUnder": 46.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Galaxy Stadium",
    "city": "Lubbock, TX",
-   "wp": {
-    "pts": [
-     [
-      0,
-      813
-     ],
-     [
-      44,
-      799
-     ],
-     [
-      74,
-      799
-     ],
-     [
-      123,
-      785
-     ],
-     [
-      139,
-      786
-     ],
-     [
-      209,
-      770
-     ],
-     [
-      230,
-      780
-     ],
-     [
-      278,
-      799
-     ],
-     [
-      296,
-      824
-     ],
-     [
-      326,
-      821
-     ],
-     [
-      356,
-      797
-     ],
-     [
-      371,
-      815
-     ],
-     [
-      381,
-      811
-     ],
-     [
-      454,
-      756
-     ],
-     [
-      463,
-      764
-     ],
-     [
-      521,
-      729
-     ],
-     [
-      540,
-      757
-     ],
-     [
-      584,
-      774
-     ],
-     [
-      612,
-      755
-     ],
-     [
-      626,
-      768
-     ],
-     [
-      647,
-      760
-     ],
-     [
-      705,
-      726
-     ],
-     [
-      716,
-      734
-     ],
-     [
-      761,
-      667
-     ],
-     [
-      784,
-      659
-     ],
-     [
-      845,
-      614
-     ],
-     [
-      881,
-      570
-     ],
-     [
-      887,
-      556
-     ],
-     [
-      900,
-      554
-     ],
-     [
-      929,
-      626
-     ],
-     [
-      950,
-      624
-     ],
-     [
-      1023,
-      534
-     ],
-     [
-      1028,
-      602
-     ],
-     [
-      1039,
-      614
-     ],
-     [
-      1075,
-      580
-     ],
-     [
-      1121,
-      557
-     ],
-     [
-      1154,
-      553
-     ],
-     [
-      1223,
-      527
-     ],
-     [
-      1249,
-      528
-     ],
-     [
-      1292,
-      599
-     ],
-     [
-      1337,
-      700
-     ],
-     [
-      1365,
-      698
-     ],
-     [
-      1442,
-      622
-     ],
-     [
-      1446,
-      646
-     ],
-     [
-      1466,
-      648
-     ],
-     [
-      1479,
-      648
-     ],
-     [
-      1516,
-      656
-     ],
-     [
-      1525,
-      642
-     ],
-     [
-      1566,
-      661
-     ],
-     [
-      1611,
-      711
-     ],
-     [
-      1636,
-      741
-     ],
-     [
-      1642,
-      749
-     ],
-     [
-      1672,
-      818
-     ],
-     [
-      1682,
-      878
-     ],
-     [
-      1689,
-      920
-     ],
-     [
-      1702,
-      917
-     ],
-     [
-      1729,
-      925
-     ],
-     [
-      1747,
-      972
-     ],
-     [
-      1756,
-      975
-     ],
-     [
-      1756,
-      975
-     ],
-     [
-      1761,
-      976
-     ],
-     [
-      1766,
-      975
-     ],
-     [
-      1773,
-      973
-     ],
-     [
-      1792,
-      974
-     ],
-     [
-      1797,
-      975
-     ],
-     [
-      1797,
-      974
-     ],
-     [
-      1800,
-      978
-     ],
-     [
-      1814,
-      978
-     ],
-     [
-      1857,
-      983
-     ],
-     [
-      1883,
-      983
-     ],
-     [
-      1921,
-      985
-     ],
-     [
-      1933,
-      993
-     ],
-     [
-      1935,
-      994
-     ],
-     [
-      1950,
-      992
-     ],
-     [
-      2005,
-      992
-     ],
-     [
-      2033,
-      992
-     ],
-     [
-      2065,
-      996
-     ],
-     [
-      2094,
-      996
-     ],
-     [
-      2114,
-      997
-     ],
-     [
-      2121,
-      996
-     ],
-     [
-      2161,
-      998
-     ],
-     [
-      2166,
-      999
-     ],
-     [
-      2180,
-      998
-     ],
-     [
-      2243,
-      998
-     ],
-     [
-      2282,
-      998
-     ],
-     [
-      2363,
-      998
-     ],
-     [
-      2389,
-      999
-     ],
-     [
-      2469,
-      999
-     ],
-     [
-      2499,
-      998
-     ],
-     [
-      2581,
-      999
-     ],
-     [
-      2625,
-      998
-     ],
-     [
-      2656,
-      999
-     ],
-     [
-      2695,
-      999
-     ],
-     [
-      2700,
-      999
-     ],
-     [
-      2700,
-      999
-     ],
-     [
-      2747,
-      999
-     ],
-     [
-      2769,
-      999
-     ],
-     [
-      2863,
-      999
-     ],
-     [
-      2892,
-      999
-     ],
-     [
-      2920,
-      999
-     ],
-     [
-      2938,
-      999
-     ],
-     [
-      2986,
-      999
-     ],
-     [
-      2991,
-      999
-     ],
-     [
-      3051,
-      999
-     ],
-     [
-      3063,
-      999
-     ],
-     [
-      3079,
-      999
-     ],
-     [
-      3114,
-      999
-     ],
-     [
-      3192,
-      999
-     ],
-     [
-      3241,
-      999
-     ],
-     [
-      3284,
-      999
-     ],
-     [
-      3295,
-      999
-     ],
-     [
-      3375,
-      999
-     ],
-     [
-      3390,
-      999
-     ],
-     [
-      3445,
-      999
-     ],
-     [
-      3474,
-      999
-     ],
-     [
-      3486,
-      999
-     ],
-     [
-      3498,
-      999
-     ],
-     [
-      3533,
-      999
-     ],
-     [
-      3548,
-      999
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      612,
-      3,
-      0
-     ],
-     [
-      881,
-      10,
-      0
-     ],
-     [
-      1028,
-      10,
-      3
-     ],
-     [
-      1446,
-      10,
-      6
-     ],
-     [
-      1672,
-      10,
-      13
-     ],
-     [
-      1689,
-      10,
-      20
-     ],
-     [
-      1747,
-      10,
-      27
-     ],
-     [
-      1933,
-      10,
-      34
-     ],
-     [
-      2161,
-      10,
-      41
-     ],
-     [
-      2700,
-      13,
-      41
-     ],
-     [
-      2920,
-      13,
-      48
-     ],
-     [
-      3063,
-      20,
-      48
-     ],
-     [
-      3533,
-      27,
-      48
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 48,
-    "awayScore": 27,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {
-    "252": [
-     0.1563,
-     0
-    ],
-    "2641": [
-     0.8437,
-     1
-    ]
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856880",
@@ -12481,575 +3617,17 @@
    "winner": "254",
    "homeScore": 52,
    "awayScore": 28,
-   "pHome": null,
-   "predAt": "2026-11-27T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "UTAH -25.5",
-   "overUnder": 65.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Rice-Eccles Stadium",
    "city": "Salt Lake City, UT",
-   "wp": {
-    "pts": [
-     [
-      0,
-      932
-     ],
-     [
-      12,
-      939
-     ],
-     [
-      32,
-      945
-     ],
-     [
-      75,
-      944
-     ],
-     [
-      108,
-      943
-     ],
-     [
-      162,
-      955
-     ],
-     [
-      197,
-      952
-     ],
-     [
-      240,
-      964
-     ],
-     [
-      286,
-      960
-     ],
-     [
-      311,
-      962
-     ],
-     [
-      352,
-      964
-     ],
-     [
-      365,
-      962
-     ],
-     [
-      438,
-      967
-     ],
-     [
-      468,
-      970
-     ],
-     [
-      537,
-      968
-     ],
-     [
-      576,
-      969
-     ],
-     [
-      612,
-      969
-     ],
-     [
-      618,
-      972
-     ],
-     [
-      646,
-      963
-     ],
-     [
-      691,
-      955
-     ],
-     [
-      708,
-      960
-     ],
-     [
-      747,
-      965
-     ],
-     [
-      775,
-      965
-     ],
-     [
-      810,
-      974
-     ],
-     [
-      859,
-      975
-     ],
-     [
-      886,
-      982
-     ],
-     [
-      900,
-      980
-     ],
-     [
-      900,
-      977
-     ],
-     [
-      910,
-      986
-     ],
-     [
-      916,
-      986
-     ],
-     [
-      965,
-      986
-     ],
-     [
-      985,
-      987
-     ],
-     [
-      1012,
-      995
-     ],
-     [
-      1019,
-      995
-     ],
-     [
-      1046,
-      995
-     ],
-     [
-      1091,
-      994
-     ],
-     [
-      1114,
-      994
-     ],
-     [
-      1164,
-      994
-     ],
-     [
-      1187,
-      994
-     ],
-     [
-      1231,
-      996
-     ],
-     [
-      1269,
-      997
-     ],
-     [
-      1300,
-      998
-     ],
-     [
-      1309,
-      998
-     ],
-     [
-      1329,
-      998
-     ],
-     [
-      1359,
-      998
-     ],
-     [
-      1371,
-      998
-     ],
-     [
-      1410,
-      998
-     ],
-     [
-      1416,
-      998
-     ],
-     [
-      1469,
-      999
-     ],
-     [
-      1537,
-      998
-     ],
-     [
-      1550,
-      999
-     ],
-     [
-      1603,
-      999
-     ],
-     [
-      1623,
-      999
-     ],
-     [
-      1646,
-      998
-     ],
-     [
-      1646,
-      999
-     ],
-     [
-      1665,
-      998
-     ],
-     [
-      1680,
-      999
-     ],
-     [
-      1687,
-      998
-     ],
-     [
-      1712,
-      998
-     ],
-     [
-      1715,
-      998
-     ],
-     [
-      1736,
-      997
-     ],
-     [
-      1760,
-      998
-     ],
-     [
-      1784,
-      998
-     ],
-     [
-      1788,
-      999
-     ],
-     [
-      1791,
-      999
-     ],
-     [
-      1800,
-      999
-     ],
-     [
-      1810,
-      998
-     ],
-     [
-      1813,
-      999
-     ],
-     [
-      1820,
-      999
-     ],
-     [
-      1878,
-      999
-     ],
-     [
-      1888,
-      999
-     ],
-     [
-      1950,
-      999
-     ],
-     [
-      1997,
-      999
-     ],
-     [
-      2012,
-      999
-     ],
-     [
-      2120,
-      999
-     ],
-     [
-      2132,
-      999
-     ],
-     [
-      2165,
-      999
-     ],
-     [
-      2169,
-      999
-     ],
-     [
-      2205,
-      999
-     ],
-     [
-      2212,
-      999
-     ],
-     [
-      2242,
-      999
-     ],
-     [
-      2284,
-      999
-     ],
-     [
-      2294,
-      999
-     ],
-     [
-      2340,
-      999
-     ],
-     [
-      2363,
-      999
-     ],
-     [
-      2404,
-      999
-     ],
-     [
-      2416,
-      999
-     ],
-     [
-      2456,
-      999
-     ],
-     [
-      2515,
-      999
-     ],
-     [
-      2551,
-      999
-     ],
-     [
-      2618,
-      999
-     ],
-     [
-      2637,
-      999
-     ],
-     [
-      2648,
-      999
-     ],
-     [
-      2677,
-      999
-     ],
-     [
-      2700,
-      999
-     ],
-     [
-      2709,
-      999
-     ],
-     [
-      2742,
-      999
-     ],
-     [
-      2756,
-      999
-     ],
-     [
-      2782,
-      999
-     ],
-     [
-      2832,
-      999
-     ],
-     [
-      2859,
-      999
-     ],
-     [
-      2869,
-      999
-     ],
-     [
-      2908,
-      999
-     ],
-     [
-      2985,
-      999
-     ],
-     [
-      3068,
-      999
-     ],
-     [
-      3079,
-      999
-     ],
-     [
-      3125,
-      999
-     ],
-     [
-      3133,
-      999
-     ],
-     [
-      3188,
-      999
-     ],
-     [
-      3206,
-      999
-     ],
-     [
-      3255,
-      999
-     ],
-     [
-      3265,
-      999
-     ],
-     [
-      3311,
-      999
-     ],
-     [
-      3390,
-      999
-     ],
-     [
-      3440,
-      999
-     ],
-     [
-      3480,
-      999
-     ],
-     [
-      3480,
-      999
-     ],
-     [
-      3487,
-      999
-     ],
-     [
-      3498,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      241,
-      0,
-      7
-     ],
-     [
-      612,
-      0,
-      10
-     ],
-     [
-      910,
-      0,
-      17
-     ],
-     [
-      1012,
-      0,
-      24
-     ],
-     [
-      1300,
-      0,
-      31
-     ],
-     [
-      1646,
-      0,
-      38
-     ],
-     [
-      1788,
-      7,
-      38
-     ],
-     [
-      1810,
-      7,
-      45
-     ],
-     [
-      2165,
-      7,
-      52
-     ],
-     [
-      2637,
-      14,
-      52
-     ],
-     [
-      2859,
-      21,
-      52
-     ],
-     [
-      3487,
-      28,
-      52
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 52,
-    "awayScore": 28,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856875",
@@ -13067,575 +3645,17 @@
    "winner": "38",
    "homeScore": 47,
    "awayScore": 28,
-   "pHome": null,
-   "predAt": "2026-11-28T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "TNT",
-   "spread": "COLO -2.5",
-   "overUnder": 45.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Folsom Field",
    "city": "Boulder, CO",
-   "wp": {
-    "pts": [
-     [
-      4,
-      487
-     ],
-     [
-      4,
-      499
-     ],
-     [
-      44,
-      486
-     ],
-     [
-      81,
-      463
-     ],
-     [
-      154,
-      461
-     ],
-     [
-      190,
-      501
-     ],
-     [
-      242,
-      508
-     ],
-     [
-      269,
-      502
-     ],
-     [
-      334,
-      529
-     ],
-     [
-      366,
-      536
-     ],
-     [
-      388,
-      565
-     ],
-     [
-      418,
-      564
-     ],
-     [
-      473,
-      602
-     ],
-     [
-      489,
-      612
-     ],
-     [
-      508,
-      643
-     ],
-     [
-      521,
-      624
-     ],
-     [
-      591,
-      646
-     ],
-     [
-      611,
-      681
-     ],
-     [
-      667,
-      689
-     ],
-     [
-      687,
-      693
-     ],
-     [
-      731,
-      727
-     ],
-     [
-      756,
-      675
-     ],
-     [
-      792,
-      730
-     ],
-     [
-      801,
-      727
-     ],
-     [
-      839,
-      773
-     ],
-     [
-      865,
-      830
-     ],
-     [
-      865,
-      852
-     ],
-     [
-      876,
-      688
-     ],
-     [
-      886,
-      684
-     ],
-     [
-      907,
-      692
-     ],
-     [
-      928,
-      714
-     ],
-     [
-      1001,
-      753
-     ],
-     [
-      1031,
-      745
-     ],
-     [
-      1105,
-      707
-     ],
-     [
-      1126,
-      774
-     ],
-     [
-      1175,
-      765
-     ],
-     [
-      1202,
-      783
-     ],
-     [
-      1231,
-      855
-     ],
-     [
-      1238,
-      866
-     ],
-     [
-      1315,
-      879
-     ],
-     [
-      1352,
-      874
-     ],
-     [
-      1399,
-      860
-     ],
-     [
-      1429,
-      852
-     ],
-     [
-      1447,
-      871
-     ],
-     [
-      1472,
-      883
-     ],
-     [
-      1521,
-      895
-     ],
-     [
-      1525,
-      891
-     ],
-     [
-      1573,
-      906
-     ],
-     [
-      1611,
-      918
-     ],
-     [
-      1648,
-      920
-     ],
-     [
-      1687,
-      948
-     ],
-     [
-      1691,
-      960
-     ],
-     [
-      1696,
-      964
-     ],
-     [
-      1704,
-      970
-     ],
-     [
-      1714,
-      969
-     ],
-     [
-      1724,
-      969
-     ],
-     [
-      1730,
-      968
-     ],
-     [
-      1730,
-      968
-     ],
-     [
-      1746,
-      969
-     ],
-     [
-      1751,
-      968
-     ],
-     [
-      1767,
-      969
-     ],
-     [
-      1792,
-      968
-     ],
-     [
-      1800,
-      980
-     ],
-     [
-      1800,
-      977
-     ],
-     [
-      1836,
-      973
-     ],
-     [
-      1882,
-      980
-     ],
-     [
-      1952,
-      984
-     ],
-     [
-      1992,
-      984
-     ],
-     [
-      2062,
-      989
-     ],
-     [
-      2098,
-      991
-     ],
-     [
-      2108,
-      995
-     ],
-     [
-      2121,
-      996
-     ],
-     [
-      2142,
-      997
-     ],
-     [
-      2186,
-      997
-     ],
-     [
-      2186,
-      997
-     ],
-     [
-      2222,
-      997
-     ],
-     [
-      2267,
-      996
-     ],
-     [
-      2316,
-      998
-     ],
-     [
-      2333,
-      998
-     ],
-     [
-      2416,
-      998
-     ],
-     [
-      2450,
-      998
-     ],
-     [
-      2494,
-      999
-     ],
-     [
-      2532,
-      998
-     ],
-     [
-      2566,
-      998
-     ],
-     [
-      2615,
-      998
-     ],
-     [
-      2672,
-      999
-     ],
-     [
-      2698,
-      999
-     ],
-     [
-      2709,
-      999
-     ],
-     [
-      2725,
-      999
-     ],
-     [
-      2785,
-      999
-     ],
-     [
-      2794,
-      999
-     ],
-     [
-      2803,
-      999
-     ],
-     [
-      2823,
-      999
-     ],
-     [
-      2862,
-      999
-     ],
-     [
-      2877,
-      999
-     ],
-     [
-      2910,
-      999
-     ],
-     [
-      2917,
-      999
-     ],
-     [
-      2959,
-      999
-     ],
-     [
-      3053,
-      999
-     ],
-     [
-      3100,
-      999
-     ],
-     [
-      3125,
-      999
-     ],
-     [
-      3156,
-      999
-     ],
-     [
-      3199,
-      999
-     ],
-     [
-      3213,
-      999
-     ],
-     [
-      3301,
-      999
-     ],
-     [
-      3308,
-      999
-     ],
-     [
-      3336,
-      999
-     ],
-     [
-      3352,
-      999
-     ],
-     [
-      3383,
-      999
-     ],
-     [
-      3393,
-      999
-     ],
-     [
-      3461,
-      999
-     ],
-     [
-      3480,
-      999
-     ],
-     [
-      3498,
-      999
-     ],
-     [
-      3525,
-      999
-     ],
-     [
-      3568,
-      999
-     ],
-     [
-      3578,
-      999
-     ],
-     [
-      3587,
-      999
-     ],
-     [
-      3594,
-      999
-     ],
-     [
-      3599,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      508,
-      0,
-      7
-     ],
-     [
-      865,
-      0,
-      15
-     ],
-     [
-      876,
-      7,
-      15
-     ],
-     [
-      1231,
-      7,
-      22
-     ],
-     [
-      1691,
-      7,
-      29
-     ],
-     [
-      2108,
-      7,
-      36
-     ],
-     [
-      2186,
-      7,
-      38
-     ],
-     [
-      2862,
-      7,
-      45
-     ],
-     [
-      2910,
-      14,
-      45
-     ],
-     [
-      3156,
-      14,
-      47
-     ],
-     [
-      3383,
-      21,
-      47
-     ],
-     [
-      3599,
-      28,
-      47
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 47,
-    "awayScore": 28,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856878",
@@ -13653,564 +3673,17 @@
    "winner": "66",
    "homeScore": 38,
    "awayScore": 20,
-   "pHome": null,
-   "predAt": "2026-11-28T22:31Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN+",
-   "spread": "ISU -5.5",
-   "overUnder": 51.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Jack Trice Stadium",
    "city": "Ames, IA",
-   "wp": {
-    "pts": [
-     [
-      5,
-      574
-     ],
-     [
-      13,
-      578
-     ],
-     [
-      68,
-      608
-     ],
-     [
-      110,
-      591
-     ],
-     [
-      118,
-      648
-     ],
-     [
-      134,
-      648
-     ],
-     [
-      213,
-      650
-     ],
-     [
-      222,
-      663
-     ],
-     [
-      262,
-      631
-     ],
-     [
-      346,
-      579
-     ],
-     [
-      350,
-      547
-     ],
-     [
-      350,
-      546
-     ],
-     [
-      358,
-      559
-     ],
-     [
-      399,
-      593
-     ],
-     [
-      411,
-      599
-     ],
-     [
-      411,
-      600
-     ],
-     [
-      462,
-      644
-     ],
-     [
-      483,
-      627
-     ],
-     [
-      487,
-      596
-     ],
-     [
-      491,
-      548
-     ],
-     [
-      501,
-      532
-     ],
-     [
-      533,
-      534
-     ],
-     [
-      558,
-      491
-     ],
-     [
-      619,
-      480
-     ],
-     [
-      651,
-      467
-     ],
-     [
-      688,
-      471
-     ],
-     [
-      719,
-      399
-     ],
-     [
-      720,
-      379
-     ],
-     [
-      753,
-      382
-     ],
-     [
-      801,
-      354
-     ],
-     [
-      867,
-      506
-     ],
-     [
-      900,
-      503
-     ],
-     [
-      908,
-      505
-     ],
-     [
-      951,
-      423
-     ],
-     [
-      989,
-      432
-     ],
-     [
-      997,
-      413
-     ],
-     [
-      1027,
-      419
-     ],
-     [
-      1100,
-      386
-     ],
-     [
-      1148,
-      398
-     ],
-     [
-      1187,
-      442
-     ],
-     [
-      1206,
-      383
-     ],
-     [
-      1222,
-      431
-     ],
-     [
-      1248,
-      430
-     ],
-     [
-      1285,
-      414
-     ],
-     [
-      1364,
-      509
-     ],
-     [
-      1364,
-      513
-     ],
-     [
-      1374,
-      506
-     ],
-     [
-      1400,
-      479
-     ],
-     [
-      1451,
-      477
-     ],
-     [
-      1493,
-      527
-     ],
-     [
-      1532,
-      577
-     ],
-     [
-      1546,
-      767
-     ],
-     [
-      1547,
-      752
-     ],
-     [
-      1592,
-      764
-     ],
-     [
-      1600,
-      756
-     ],
-     [
-      1683,
-      779
-     ],
-     [
-      1683,
-      776
-     ],
-     [
-      1693,
-      777
-     ],
-     [
-      1751,
-      805
-     ],
-     [
-      1759,
-      802
-     ],
-     [
-      1763,
-      792
-     ],
-     [
-      1766,
-      777
-     ],
-     [
-      1774,
-      778
-     ],
-     [
-      1800,
-      790
-     ],
-     [
-      1800,
-      802
-     ],
-     [
-      1873,
-      812
-     ],
-     [
-      1919,
-      811
-     ],
-     [
-      1961,
-      830
-     ],
-     [
-      2002,
-      832
-     ],
-     [
-      2083,
-      784
-     ],
-     [
-      2124,
-      790
-     ],
-     [
-      2124,
-      788
-     ],
-     [
-      2165,
-      792
-     ],
-     [
-      2201,
-      865
-     ],
-     [
-      2207,
-      919
-     ],
-     [
-      2215,
-      924
-     ],
-     [
-      2256,
-      911
-     ],
-     [
-      2289,
-      903
-     ],
-     [
-      2334,
-      887
-     ],
-     [
-      2384,
-      904
-     ],
-     [
-      2388,
-      906
-     ],
-     [
-      2400,
-      914
-     ],
-     [
-      2441,
-      927
-     ],
-     [
-      2476,
-      912
-     ],
-     [
-      2477,
-      897
-     ],
-     [
-      2486,
-      888
-     ],
-     [
-      2538,
-      889
-     ],
-     [
-      2569,
-      890
-     ],
-     [
-      2578,
-      883
-     ],
-     [
-      2589,
-      881
-     ],
-     [
-      2684,
-      880
-     ],
-     [
-      2700,
-      881
-     ],
-     [
-      2710,
-      890
-     ],
-     [
-      2774,
-      931
-     ],
-     [
-      2780,
-      949
-     ],
-     [
-      2780,
-      951
-     ],
-     [
-      2791,
-      942
-     ],
-     [
-      2858,
-      989
-     ],
-     [
-      2862,
-      994
-     ],
-     [
-      2871,
-      996
-     ],
-     [
-      2952,
-      996
-     ],
-     [
-      2997,
-      998
-     ],
-     [
-      3042,
-      999
-     ],
-     [
-      3081,
-      999
-     ],
-     [
-      3131,
-      999
-     ],
-     [
-      3139,
-      999
-     ],
-     [
-      3186,
-      999
-     ],
-     [
-      3194,
-      999
-     ],
-     [
-      3237,
-      999
-     ],
-     [
-      3276,
-      999
-     ],
-     [
-      3310,
-      999
-     ],
-     [
-      3366,
-      999
-     ],
-     [
-      3407,
-      999
-     ],
-     [
-      3450,
-      999
-     ],
-     [
-      3488,
-      999
-     ],
-     [
-      3533,
-      999
-     ],
-     [
-      3574,
-      999
-     ],
-     [
-      3588,
-      999
-     ],
-     [
-      3590,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      719,
-      7,
-      0
-     ],
-     [
-      989,
-      7,
-      3
-     ],
-     [
-      1206,
-      10,
-      3
-     ],
-     [
-      1364,
-      10,
-      9
-     ],
-     [
-      1542,
-      10,
-      17
-     ],
-     [
-      2207,
-      10,
-      24
-     ],
-     [
-      2476,
-      13,
-      24
-     ],
-     [
-      2858,
-      13,
-      31
-     ],
-     [
-      3186,
-      13,
-      38
-     ],
-     [
-      3588,
-      20,
-      38
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 38,
-    "awayScore": 20,
-    "state": "post",
-    "possession": null
-   }
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856876",
@@ -14228,555 +3701,17 @@
    "winner": "252",
    "homeScore": 42,
    "awayScore": 10,
-   "pHome": null,
-   "predAt": "2026-11-28T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "BYU -17.5",
-   "overUnder": 54.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "LaVell Edwards Stadium",
    "city": "Provo, UT",
-   "wp": {
-    "pts": [
-     [
-      6,
-      887
-     ],
-     [
-      17,
-      933
-     ],
-     [
-      25,
-      933
-     ],
-     [
-      44,
-      929
-     ],
-     [
-      107,
-      927
-     ],
-     [
-      124,
-      931
-     ],
-     [
-      146,
-      926
-     ],
-     [
-      189,
-      913
-     ],
-     [
-      232,
-      911
-     ],
-     [
-      262,
-      920
-     ],
-     [
-      343,
-      906
-     ],
-     [
-      379,
-      912
-     ],
-     [
-      459,
-      913
-     ],
-     [
-      468,
-      907
-     ],
-     [
-      468,
-      898
-     ],
-     [
-      509,
-      895
-     ],
-     [
-      553,
-      912
-     ],
-     [
-      614,
-      921
-     ],
-     [
-      647,
-      917
-     ],
-     [
-      653,
-      922
-     ],
-     [
-      727,
-      922
-     ],
-     [
-      748,
-      928
-     ],
-     [
-      756,
-      905
-     ],
-     [
-      756,
-      905
-     ],
-     [
-      761,
-      900
-     ],
-     [
-      797,
-      906
-     ],
-     [
-      829,
-      912
-     ],
-     [
-      840,
-      907
-     ],
-     [
-      842,
-      901
-     ],
-     [
-      867,
-      892
-     ],
-     [
-      915,
-      900
-     ],
-     [
-      945,
-      910
-     ],
-     [
-      973,
-      915
-     ],
-     [
-      1032,
-      918
-     ],
-     [
-      1070,
-      924
-     ],
-     [
-      1106,
-      948
-     ],
-     [
-      1113,
-      950
-     ],
-     [
-      1151,
-      951
-     ],
-     [
-      1227,
-      943
-     ],
-     [
-      1262,
-      947
-     ],
-     [
-      1272,
-      954
-     ],
-     [
-      1308,
-      954
-     ],
-     [
-      1308,
-      958
-     ],
-     [
-      1374,
-      961
-     ],
-     [
-      1417,
-      958
-     ],
-     [
-      1427,
-      961
-     ],
-     [
-      1486,
-      952
-     ],
-     [
-      1499,
-      953
-     ],
-     [
-      1507,
-      951
-     ],
-     [
-      1540,
-      957
-     ],
-     [
-      1568,
-      959
-     ],
-     [
-      1637,
-      960
-     ],
-     [
-      1641,
-      959
-     ],
-     [
-      1653,
-      958
-     ],
-     [
-      1680,
-      953
-     ],
-     [
-      1693,
-      959
-     ],
-     [
-      1731,
-      922
-     ],
-     [
-      1738,
-      922
-     ],
-     [
-      1765,
-      924
-     ],
-     [
-      1772,
-      878
-     ],
-     [
-      1779,
-      887
-     ],
-     [
-      1789,
-      884
-     ],
-     [
-      1789,
-      881
-     ],
-     [
-      1796,
-      881
-     ],
-     [
-      1800,
-      919
-     ],
-     [
-      1800,
-      870
-     ],
-     [
-      1843,
-      878
-     ],
-     [
-      1889,
-      856
-     ],
-     [
-      1922,
-      855
-     ],
-     [
-      2003,
-      844
-     ],
-     [
-      2041,
-      847
-     ],
-     [
-      2087,
-      813
-     ],
-     [
-      2166,
-      816
-     ],
-     [
-      2174,
-      850
-     ],
-     [
-      2213,
-      883
-     ],
-     [
-      2221,
-      891
-     ],
-     [
-      2257,
-      892
-     ],
-     [
-      2346,
-      952
-     ],
-     [
-      2346,
-      952
-     ],
-     [
-      2386,
-      961
-     ],
-     [
-      2395,
-      968
-     ],
-     [
-      2431,
-      968
-     ],
-     [
-      2439,
-      967
-     ],
-     [
-      2474,
-      974
-     ],
-     [
-      2510,
-      978
-     ],
-     [
-      2568,
-      991
-     ],
-     [
-      2568,
-      993
-     ],
-     [
-      2605,
-      992
-     ],
-     [
-      2640,
-      994
-     ],
-     [
-      2673,
-      997
-     ],
-     [
-      2684,
-      995
-     ],
-     [
-      2700,
-      996
-     ],
-     [
-      2749,
-      995
-     ],
-     [
-      2760,
-      995
-     ],
-     [
-      2799,
-      999
-     ],
-     [
-      2863,
-      998
-     ],
-     [
-      2898,
-      999
-     ],
-     [
-      2898,
-      999
-     ],
-     [
-      2939,
-      999
-     ],
-     [
-      2983,
-      999
-     ],
-     [
-      2990,
-      999
-     ],
-     [
-      3022,
-      999
-     ],
-     [
-      3040,
-      999
-     ],
-     [
-      3087,
-      999
-     ],
-     [
-      3094,
-      999
-     ],
-     [
-      3132,
-      999
-     ],
-     [
-      3140,
-      999
-     ],
-     [
-      3171,
-      999
-     ],
-     [
-      3242,
-      999
-     ],
-     [
-      3274,
-      999
-     ],
-     [
-      3280,
-      999
-     ],
-     [
-      3284,
-      999
-     ],
-     [
-      3294,
-      999
-     ],
-     [
-      3374,
-      999
-     ],
-     [
-      3419,
-      999
-     ],
-     [
-      3466,
-      999
-     ],
-     [
-      3486,
-      1000
-     ],
-     [
-      3515,
-      999
-     ],
-     [
-      3581,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      17,
-      0,
-      7
-     ],
-     [
-      459,
-      3,
-      7
-     ],
-     [
-      1106,
-      3,
-      14
-     ],
-     [
-      1768,
-      10,
-      14
-     ],
-     [
-      2346,
-      10,
-      21
-     ],
-     [
-      2568,
-      10,
-      28
-     ],
-     [
-      2898,
-      10,
-      35
-     ],
-     [
-      2983,
-      10,
-      42
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 42,
-    "awayScore": 10,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856877",
@@ -14794,595 +3729,17 @@
    "winner": "197",
    "homeScore": 49,
    "awayScore": 47,
-   "pHome": null,
-   "predAt": "2026-11-28T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN2",
-   "spread": "OKST -6",
-   "overUnder": 65.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Boone Pickens Stadium",
    "city": "Stillwater, OK",
-   "wp": {
-    "pts": [
-     [
-      0,
-      693
-     ],
-     [
-      12,
-      694
-     ],
-     [
-      77,
-      673
-     ],
-     [
-      112,
-      676
-     ],
-     [
-      196,
-      699
-     ],
-     [
-      219,
-      687
-     ],
-     [
-      257,
-      669
-     ],
-     [
-      297,
-      668
-     ],
-     [
-      335,
-      648
-     ],
-     [
-      375,
-      667
-     ],
-     [
-      413,
-      618
-     ],
-     [
-      455,
-      605
-     ],
-     [
-      531,
-      529
-     ],
-     [
-      531,
-      536
-     ],
-     [
-      580,
-      676
-     ],
-     [
-      586,
-      687
-     ],
-     [
-      655,
-      675
-     ],
-     [
-      712,
-      629
-     ],
-     [
-      759,
-      606
-     ],
-     [
-      798,
-      628
-     ],
-     [
-      882,
-      509
-     ],
-     [
-      887,
-      495
-     ],
-     [
-      900,
-      488
-     ],
-     [
-      907,
-      530
-     ],
-     [
-      954,
-      496
-     ],
-     [
-      975,
-      461
-     ],
-     [
-      1022,
-      451
-     ],
-     [
-      1072,
-      424
-     ],
-     [
-      1114,
-      449
-     ],
-     [
-      1151,
-      281
-     ],
-     [
-      1166,
-      313
-     ],
-     [
-      1206,
-      364
-     ],
-     [
-      1265,
-      396
-     ],
-     [
-      1291,
-      441
-     ],
-     [
-      1301,
-      452
-     ],
-     [
-      1381,
-      442
-     ],
-     [
-      1431,
-      463
-     ],
-     [
-      1470,
-      541
-     ],
-     [
-      1498,
-      540
-     ],
-     [
-      1535,
-      598
-     ],
-     [
-      1553,
-      552
-     ],
-     [
-      1562,
-      512
-     ],
-     [
-      1569,
-      523
-     ],
-     [
-      1607,
-      494
-     ],
-     [
-      1648,
-      482
-     ],
-     [
-      1680,
-      451
-     ],
-     [
-      1692,
-      424
-     ],
-     [
-      1735,
-      439
-     ],
-     [
-      1740,
-      474
-     ],
-     [
-      1745,
-      425
-     ],
-     [
-      1753,
-      424
-     ],
-     [
-      1763,
-      435
-     ],
-     [
-      1778,
-      453
-     ],
-     [
-      1783,
-      447
-     ],
-     [
-      1784,
-      489
-     ],
-     [
-      1792,
-      507
-     ],
-     [
-      1800,
-      488
-     ],
-     [
-      1813,
-      520
-     ],
-     [
-      1821,
-      561
-     ],
-     [
-      1874,
-      711
-     ],
-     [
-      1888,
-      699
-     ],
-     [
-      1956,
-      651
-     ],
-     [
-      1991,
-      666
-     ],
-     [
-      2035,
-      759
-     ],
-     [
-      2040,
-      722
-     ],
-     [
-      2053,
-      784
-     ],
-     [
-      2124,
-      816
-     ],
-     [
-      2138,
-      852
-     ],
-     [
-      2189,
-      884
-     ],
-     [
-      2210,
-      896
-     ],
-     [
-      2285,
-      875
-     ],
-     [
-      2327,
-      860
-     ],
-     [
-      2358,
-      858
-     ],
-     [
-      2439,
-      810
-     ],
-     [
-      2504,
-      772
-     ],
-     [
-      2541,
-      754
-     ],
-     [
-      2579,
-      742
-     ],
-     [
-      2613,
-      694
-     ],
-     [
-      2627,
-      743
-     ],
-     [
-      2637,
-      761
-     ],
-     [
-      2695,
-      779
-     ],
-     [
-      2700,
-      752
-     ],
-     [
-      2708,
-      712
-     ],
-     [
-      2770,
-      802
-     ],
-     [
-      2804,
-      744
-     ],
-     [
-      2818,
-      660
-     ],
-     [
-      2882,
-      621
-     ],
-     [
-      2916,
-      656
-     ],
-     [
-      2965,
-      643
-     ],
-     [
-      3005,
-      638
-     ],
-     [
-      3014,
-      650
-     ],
-     [
-      3070,
-      687
-     ],
-     [
-      3093,
-      700
-     ],
-     [
-      3124,
-      630
-     ],
-     [
-      3140,
-      558
-     ],
-     [
-      3181,
-      515
-     ],
-     [
-      3258,
-      508
-     ],
-     [
-      3306,
-      442
-     ],
-     [
-      3383,
-      616
-     ],
-     [
-      3412,
-      603
-     ],
-     [
-      3421,
-      621
-     ],
-     [
-      3470,
-      476
-     ],
-     [
-      3475,
-      390
-     ],
-     [
-      3487,
-      397
-     ],
-     [
-      3493,
-      405
-     ],
-     [
-      3572,
-      264
-     ],
-     [
-      3577,
-      214
-     ],
-     [
-      3582,
-      224
-     ],
-     [
-      3593,
-      232
-     ],
-     [
-      3598,
-      503
-     ],
-     [
-      3720,
-      382
-     ],
-     [
-      3720,
-      185
-     ],
-     [
-      3720,
-      229
-     ],
-     [
-      3840,
-      409
-     ],
-     [
-      3840,
-      644
-     ],
-     [
-      3840,
-      590
-     ],
-     [
-      3840,
-      873
-     ],
-     [
-      3840,
-      911
-     ],
-     [
-      3840,
-      836
-     ],
-     [
-      3840,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      531,
-      7,
-      0
-     ],
-     [
-      580,
-      7,
-      7
-     ],
-     [
-      882,
-      14,
-      7
-     ],
-     [
-      1151,
-      21,
-      7
-     ],
-     [
-      1291,
-      21,
-      14
-     ],
-     [
-      1562,
-      21,
-      17
-     ],
-     [
-      1745,
-      24,
-      17
-     ],
-     [
-      1792,
-      24,
-      20
-     ],
-     [
-      1874,
-      24,
-      27
-     ],
-     [
-      2189,
-      24,
-      34
-     ],
-     [
-      2541,
-      31,
-      34
-     ],
-     [
-      3005,
-      34,
-      34
-     ],
-     [
-      3720,
-      41,
-      34
-     ],
-     [
-      3720,
-      41,
-      41
-     ],
-     [
-      3840,
-      41,
-      49
-     ],
-     [
-      3840,
-      47,
-      49
-     ]
-    ],
-    "final": true,
-    "detail": "Final/2OT",
-    "homeScore": 49,
-    "awayScore": 47,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856873",
@@ -15400,560 +3757,17 @@
    "winner": "12",
    "homeScore": 42,
    "awayScore": 21,
-   "pHome": null,
-   "predAt": "2026-11-28T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "Fox",
-   "spread": "ARIZ -8.5",
-   "overUnder": 52.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "Casino Del Sol Stadium",
    "city": "Tucson, AZ",
-   "wp": {
-    "pts": [
-     [
-      0,
-      790
-     ],
-     [
-      6,
-      797
-     ],
-     [
-      63,
-      790
-     ],
-     [
-      108,
-      842
-     ],
-     [
-      139,
-      848
-     ],
-     [
-      177,
-      865
-     ],
-     [
-      183,
-      872
-     ],
-     [
-      231,
-      780
-     ],
-     [
-      231,
-      783
-     ],
-     [
-      239,
-      768
-     ],
-     [
-      308,
-      743
-     ],
-     [
-      351,
-      786
-     ],
-     [
-      358,
-      757
-     ],
-     [
-      425,
-      778
-     ],
-     [
-      438,
-      769
-     ],
-     [
-      473,
-      787
-     ],
-     [
-      500,
-      866
-     ],
-     [
-      500,
-      862
-     ],
-     [
-      546,
-      854
-     ],
-     [
-      576,
-      847
-     ],
-     [
-      615,
-      841
-     ],
-     [
-      693,
-      829
-     ],
-     [
-      735,
-      790
-     ],
-     [
-      821,
-      809
-     ],
-     [
-      853,
-      837
-     ],
-     [
-      862,
-      863
-     ],
-     [
-      897,
-      844
-     ],
-     [
-      900,
-      844
-     ],
-     [
-      911,
-      840
-     ],
-     [
-      961,
-      853
-     ],
-     [
-      982,
-      847
-     ],
-     [
-      1016,
-      840
-     ],
-     [
-      1069,
-      936
-     ],
-     [
-      1069,
-      936
-     ],
-     [
-      1123,
-      938
-     ],
-     [
-      1154,
-      946
-     ],
-     [
-      1193,
-      975
-     ],
-     [
-      1203,
-      976
-     ],
-     [
-      1244,
-      975
-     ],
-     [
-      1272,
-      976
-     ],
-     [
-      1325,
-      982
-     ],
-     [
-      1338,
-      984
-     ],
-     [
-      1363,
-      993
-     ],
-     [
-      1363,
-      994
-     ],
-     [
-      1372,
-      993
-     ],
-     [
-      1449,
-      994
-     ],
-     [
-      1497,
-      995
-     ],
-     [
-      1519,
-      995
-     ],
-     [
-      1535,
-      996
-     ],
-     [
-      1559,
-      996
-     ],
-     [
-      1583,
-      996
-     ],
-     [
-      1611,
-      997
-     ],
-     [
-      1626,
-      995
-     ],
-     [
-      1633,
-      996
-     ],
-     [
-      1637,
-      996
-     ],
-     [
-      1668,
-      996
-     ],
-     [
-      1684,
-      997
-     ],
-     [
-      1695,
-      997
-     ],
-     [
-      1721,
-      997
-     ],
-     [
-      1735,
-      996
-     ],
-     [
-      1749,
-      995
-     ],
-     [
-      1759,
-      996
-     ],
-     [
-      1760,
-      991
-     ],
-     [
-      1770,
-      993
-     ],
-     [
-      1780,
-      997
-     ],
-     [
-      1780,
-      997
-     ],
-     [
-      1785,
-      996
-     ],
-     [
-      1800,
-      996
-     ],
-     [
-      1800,
-      996
-     ],
-     [
-      1839,
-      996
-     ],
-     [
-      1874,
-      996
-     ],
-     [
-      1915,
-      996
-     ],
-     [
-      1969,
-      996
-     ],
-     [
-      2000,
-      996
-     ],
-     [
-      2039,
-      996
-     ],
-     [
-      2114,
-      999
-     ],
-     [
-      2167,
-      996
-     ],
-     [
-      2201,
-      996
-     ],
-     [
-      2272,
-      995
-     ],
-     [
-      2315,
-      997
-     ],
-     [
-      2359,
-      999
-     ],
-     [
-      2359,
-      999
-     ],
-     [
-      2365,
-      999
-     ],
-     [
-      2444,
-      998
-     ],
-     [
-      2482,
-      999
-     ],
-     [
-      2491,
-      999
-     ],
-     [
-      2561,
-      999
-     ],
-     [
-      2600,
-      999
-     ],
-     [
-      2653,
-      999
-     ],
-     [
-      2676,
-      999
-     ],
-     [
-      2676,
-      999
-     ],
-     [
-      2710,
-      999
-     ],
-     [
-      2745,
-      998
-     ],
-     [
-      2755,
-      998
-     ],
-     [
-      2805,
-      999
-     ],
-     [
-      2811,
-      999
-     ],
-     [
-      2815,
-      999
-     ],
-     [
-      2831,
-      999
-     ],
-     [
-      2831,
-      999
-     ],
-     [
-      2848,
-      999
-     ],
-     [
-      2895,
-      999
-     ],
-     [
-      2935,
-      999
-     ],
-     [
-      2974,
-      999
-     ],
-     [
-      2996,
-      999
-     ],
-     [
-      3048,
-      999
-     ],
-     [
-      3085,
-      999
-     ],
-     [
-      3090,
-      999
-     ],
-     [
-      3100,
-      999
-     ],
-     [
-      3150,
-      999
-     ],
-     [
-      3193,
-      999
-     ],
-     [
-      3241,
-      999
-     ],
-     [
-      3278,
-      999
-     ],
-     [
-      3321,
-      999
-     ],
-     [
-      3407,
-      999
-     ],
-     [
-      3428,
-      999
-     ],
-     [
-      3462,
-      999
-     ],
-     [
-      3466,
-      999
-     ],
-     [
-      3480,
-      999
-     ],
-     [
-      3537,
-      1000
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      177,
-      0,
-      7
-     ],
-     [
-      231,
-      7,
-      7
-     ],
-     [
-      500,
-      7,
-      14
-     ],
-     [
-      1069,
-      7,
-      21
-     ],
-     [
-      1193,
-      7,
-      28
-     ],
-     [
-      1363,
-      7,
-      35
-     ],
-     [
-      1626,
-      7,
-      42
-     ],
-     [
-      2359,
-      14,
-      42
-     ],
-     [
-      3462,
-      21,
-      42
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 42,
-    "awayScore": 21,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   },
   {
    "id": "401856874",
@@ -15971,730 +3785,48 @@
    "winner": "248",
    "homeScore": 30,
    "awayScore": 27,
-   "pHome": null,
-   "predAt": "2026-11-28T11:01Z",
-   "conf": true,
-   "homeFBS": true,
-   "awayFBS": true,
    "timeValid": true,
    "tv": "ESPN2",
-   "spread": "HOU -3.5",
-   "overUnder": 57.5,
+   "spread": null,
+   "overUnder": null,
    "venue": "TDECU Stadium",
    "city": "Houston, TX",
-   "wp": {
-    "pts": [
-     [
-      0,
-      579
-     ],
-     [
-      36,
-      542
-     ],
-     [
-      54,
-      523
-     ],
-     [
-      97,
-      543
-     ],
-     [
-      149,
-      594
-     ],
-     [
-      155,
-      615
-     ],
-     [
-      201,
-      617
-     ],
-     [
-      237,
-      585
-     ],
-     [
-      279,
-      640
-     ],
-     [
-      319,
-      621
-     ],
-     [
-      392,
-      653
-     ],
-     [
-      430,
-      643
-     ],
-     [
-      462,
-      676
-     ],
-     [
-      506,
-      741
-     ],
-     [
-      511,
-      730
-     ],
-     [
-      541,
-      735
-     ],
-     [
-      582,
-      743
-     ],
-     [
-      591,
-      766
-     ],
-     [
-      635,
-      777
-     ],
-     [
-      705,
-      835
-     ],
-     [
-      744,
-      845
-     ],
-     [
-      804,
-      867
-     ],
-     [
-      834,
-      834
-     ],
-     [
-      840,
-      816
-     ],
-     [
-      899,
-      799
-     ],
-     [
-      905,
-      789
-     ],
-     [
-      905,
-      788
-     ],
-     [
-      944,
-      816
-     ],
-     [
-      988,
-      795
-     ],
-     [
-      1026,
-      831
-     ],
-     [
-      1071,
-      828
-     ],
-     [
-      1102,
-      781
-     ],
-     [
-      1145,
-      784
-     ],
-     [
-      1169,
-      794
-     ],
-     [
-      1195,
-      789
-     ],
-     [
-      1257,
-      792
-     ],
-     [
-      1293,
-      773
-     ],
-     [
-      1324,
-      623
-     ],
-     [
-      1353,
-      626
-     ],
-     [
-      1376,
-      621
-     ],
-     [
-      1442,
-      585
-     ],
-     [
-      1475,
-      610
-     ],
-     [
-      1478,
-      624
-     ],
-     [
-      1523,
-      647
-     ],
-     [
-      1557,
-      642
-     ],
-     [
-      1586,
-      683
-     ],
-     [
-      1629,
-      696
-     ],
-     [
-      1680,
-      695
-     ],
-     [
-      1691,
-      645
-     ],
-     [
-      1731,
-      577
-     ],
-     [
-      1748,
-      549
-     ],
-     [
-      1756,
-      564
-     ],
-     [
-      1761,
-      594
-     ],
-     [
-      1767,
-      588
-     ],
-     [
-      1800,
-      584
-     ],
-     [
-      1806,
-      607
-     ],
-     [
-      1858,
-      573
-     ],
-     [
-      1892,
-      642
-     ],
-     [
-      1947,
-      678
-     ],
-     [
-      2008,
-      732
-     ],
-     [
-      2025,
-      740
-     ],
-     [
-      2093,
-      715
-     ],
-     [
-      2168,
-      687
-     ],
-     [
-      2168,
-      679
-     ],
-     [
-      2221,
-      665
-     ],
-     [
-      2236,
-      648
-     ],
-     [
-      2259,
-      601
-     ],
-     [
-      2314,
-      614
-     ],
-     [
-      2397,
-      622
-     ],
-     [
-      2397,
-      632
-     ],
-     [
-      2410,
-      632
-     ],
-     [
-      2452,
-      695
-     ],
-     [
-      2478,
-      661
-     ],
-     [
-      2538,
-      727
-     ],
-     [
-      2606,
-      767
-     ],
-     [
-      2637,
-      753
-     ],
-     [
-      2659,
-      697
-     ],
-     [
-      2700,
-      688
-     ],
-     [
-      2703,
-      706
-     ],
-     [
-      2720,
-      678
-     ],
-     [
-      2747,
-      654
-     ],
-     [
-      2768,
-      682
-     ],
-     [
-      2811,
-      657
-     ],
-     [
-      2823,
-      720
-     ],
-     [
-      2853,
-      789
-     ],
-     [
-      2892,
-      792
-     ],
-     [
-      2949,
-      770
-     ],
-     [
-      2957,
-      800
-     ],
-     [
-      3030,
-      755
-     ],
-     [
-      3075,
-      691
-     ],
-     [
-      3108,
-      755
-     ],
-     [
-      3118,
-      661
-     ],
-     [
-      3164,
-      698
-     ],
-     [
-      3199,
-      501
-     ],
-     [
-      3231,
-      608
-     ],
-     [
-      3301,
-      718
-     ],
-     [
-      3310,
-      709
-     ],
-     [
-      3337,
-      802
-     ],
-     [
-      3381,
-      811
-     ],
-     [
-      3425,
-      856
-     ],
-     [
-      3459,
-      752
-     ],
-     [
-      3474,
-      800
-     ],
-     [
-      3484,
-      767
-     ],
-     [
-      3484,
-      790
-     ],
-     [
-      3500,
-      636
-     ],
-     [
-      3509,
-      255
-     ],
-     [
-      3514,
-      278
-     ],
-     [
-      3518,
-      23
-     ],
-     [
-      3523,
-      60
-     ],
-     [
-      3533,
-      58
-     ],
-     [
-      3547,
-      504
-     ],
-     [
-      3553,
-      472
-     ],
-     [
-      3553,
-      561
-     ],
-     [
-      3571,
-      612
-     ],
-     [
-      3584,
-      523
-     ],
-     [
-      3584,
-      516
-     ],
-     [
-      3594,
-      516
-     ],
-     [
-      3599,
-      755
-     ],
-     [
-      3599,
-      755
-     ],
-     [
-      3600,
-      1000
-     ]
-    ],
-    "sc": [
-     [
-      0,
-      0,
-      0
-     ],
-     [
-      506,
-      0,
-      7
-     ],
-     [
-      804,
-      0,
-      14
-     ],
-     [
-      905,
-      6,
-      14
-     ],
-     [
-      1324,
-      13,
-      14
-     ],
-     [
-      2168,
-      13,
-      17
-     ],
-     [
-      2397,
-      16,
-      17
-     ],
-     [
-      2703,
-      16,
-      20
-     ],
-     [
-      3301,
-      19,
-      20
-     ],
-     [
-      3518,
-      27,
-      20
-     ],
-     [
-      3547,
-      27,
-      27
-     ],
-     [
-      3600,
-      27,
-      30
-     ]
-    ],
-    "final": true,
-    "detail": "Final",
-    "homeScore": 30,
-    "awayScore": 27,
-    "state": "post",
-    "possession": null
-   },
-   "moved": {}
+   "pHome": null,
+   "predAt": null,
+   "conf": true,
+   "homeFBS": true,
+   "awayFBS": true
   }
  ],
- "baseline": {
-  "week": 15,
-  "at": "2026-12-06T21:01Z",
-  "odds": {
-   "254": 1.0,
-   "2641": 1.0,
-   "252": 0.0,
-   "248": 0.0,
-   "12": 0.0,
-   "239": 0.0,
-   "197": 0.0,
-   "9": 0.0,
-   "2116": 0.0,
-   "277": 0.0,
-   "2132": 0.0,
-   "66": 0.0,
-   "2628": 0.0,
-   "2306": 0.0,
-   "38": 0.0,
-   "2305": 0.0
-  }
- },
- "weekStarts": {
-  "11": {
-   "at": "2026-11-13T10:16Z",
-   "odds": {
-    "9": 4.155e-05,
-    "12": 0.09481,
-    "38": 0,
-    "66": 4.314e-09,
-    "197": 0.1141,
-    "239": 0.04589,
-    "248": 0.2147,
-    "252": 0.1935,
-    "254": 0.9221,
-    "277": 7.152e-09,
-    "2116": 0.0002786,
-    "2132": 2.196e-10,
-    "2305": 0,
-    "2306": 0,
-    "2628": 5.246e-09,
-    "2641": 0.4146
-   }
-  },
-  "12": {
-   "at": "2026-11-16T07:30Z",
-   "odds": {
-    "9": 4.693e-08,
-    "12": 0.001493,
-    "38": 0,
-    "66": 0,
-    "197": 0,
-    "239": 0.000435,
-    "248": 0.002992,
-    "252": 0.3473,
-    "254": 0.9955,
-    "277": 0,
-    "2116": 0,
-    "2132": 0,
-    "2305": 0,
-    "2306": 0,
-    "2628": 0,
-    "2641": 0.6523
-   }
-  },
-  "13": {
-   "at": "2026-11-23T05:30Z",
-   "odds": {
-    "9": 0,
-    "12": 0,
-    "38": 0,
-    "66": 0,
-    "197": 0,
-    "239": 0,
-    "248": 0,
-    "252": 0.1561,
-    "254": 1,
-    "277": 0,
-    "2116": 0,
-    "2132": 0,
-    "2305": 0,
-    "2306": 0,
-    "2628": 0,
-    "2641": 0.8439
-   }
-  },
-  "14": {
-   "at": "2026-11-30T05:00Z",
-   "odds": {
-    "254": 1.0,
-    "2641": 1.0,
-    "252": 0.0,
-    "248": 0.0,
-    "12": 0.0,
-    "239": 0.0,
-    "197": 0.0,
-    "9": 0.0,
-    "2116": 0.0,
-    "277": 0.0,
-    "2132": 0.0,
-    "66": 0.0,
-    "2628": 0.0,
-    "2306": 0.0,
-    "38": 0.0,
-    "2305": 0.0
-   }
-  },
-  "15": {
-   "at": "2026-12-06T21:01Z",
-   "odds": {
-    "254": 1.0,
-    "2641": 1.0,
-    "252": 0.0,
-    "248": 0.0,
-    "12": 0.0,
-    "239": 0.0,
-    "197": 0.0,
-    "9": 0.0,
-    "2116": 0.0,
-    "277": 0.0,
-    "2132": 0.0,
-    "66": 0.0,
-    "2628": 0.0,
-    "2306": 0.0,
-    "38": 0.0,
-    "2305": 0.0
-   }
-  }
- },
  "cfp": {
   "date": "2026-12-06T08:00Z",
   "week": 15,
   "ranks": {
-   "61": 1,
-   "254": 2,
-   "87": 3,
-   "154": 4,
-   "251": 5,
-   "2633": 6,
-   "2390": 7,
-   "252": 8,
-   "84": 9,
-   "2641": 10,
-   "2294": 11,
-   "30": 12,
-   "333": 13,
-   "201": 14,
-   "26": 15,
-   "12": 16,
-   "2483": 17,
-   "248": 18,
-   "57": 19,
-   "194": 20,
-   "145": 21,
-   "264": 22,
    "2": 23,
+   "12": 16,
+   "26": 15,
+   "30": 12,
+   "57": 19,
+   "61": 1,
+   "84": 9,
+   "87": 3,
    "96": 24,
-   "275": 25
+   "145": 21,
+   "154": 4,
+   "194": 20,
+   "201": 14,
+   "248": 18,
+   "251": 5,
+   "252": 8,
+   "254": 2,
+   "264": 22,
+   "275": 25,
+   "333": 13,
+   "2294": 11,
+   "2390": 7,
+   "2483": 17,
+   "2633": 6,
+   "2641": 10
   }
  },
  "title": {
@@ -16715,570 +3847,16 @@
   "awayScore": 33,
   "timeValid": true,
   "tv": "ABC",
-  "spread": "UTAH -1.5",
-  "overUnder": 61.5,
+  "spread": null,
+  "overUnder": null,
   "venue": "AT&T Stadium",
   "city": "Arlington, TX",
   "name": "Edward Jones Big 12 Championship",
   "tbd": false,
-  "leaders": {},
-  "pHome": 0.5381,
-  "predAt": "2026-11-29T11:01Z",
-  "wp": {
-   "pts": [
-    [
-     0,
-     522
-    ],
-    [
-     14,
-     535
-    ],
-    [
-     38,
-     499
-    ],
-    [
-     64,
-     511
-    ],
-    [
-     99,
-     546
-    ],
-    [
-     119,
-     538
-    ],
-    [
-     157,
-     503
-    ],
-    [
-     167,
-     499
-    ],
-    [
-     205,
-     435
-    ],
-    [
-     227,
-     430
-    ],
-    [
-     261,
-     485
-    ],
-    [
-     311,
-     429
-    ],
-    [
-     341,
-     449
-    ],
-    [
-     351,
-     478
-    ],
-    [
-     351,
-     480
-    ],
-    [
-     394,
-     496
-    ],
-    [
-     459,
-     526
-    ],
-    [
-     475,
-     530
-    ],
-    [
-     537,
-     479
-    ],
-    [
-     561,
-     455
-    ],
-    [
-     578,
-     447
-    ],
-    [
-     635,
-     454
-    ],
-    [
-     671,
-     431
-    ],
-    [
-     699,
-     456
-    ],
-    [
-     772,
-     416
-    ],
-    [
-     802,
-     428
-    ],
-    [
-     836,
-     341
-    ],
-    [
-     846,
-     354
-    ],
-    [
-     867,
-     285
-    ],
-    [
-     900,
-     276
-    ],
-    [
-     912,
-     271
-    ],
-    [
-     969,
-     327
-    ],
-    [
-     997,
-     426
-    ],
-    [
-     1003,
-     439
-    ],
-    [
-     1048,
-     489
-    ],
-    [
-     1069,
-     474
-    ],
-    [
-     1077,
-     273
-    ],
-    [
-     1087,
-     268
-    ],
-    [
-     1154,
-     267
-    ],
-    [
-     1236,
-     239
-    ],
-    [
-     1261,
-     245
-    ],
-    [
-     1278,
-     259
-    ],
-    [
-     1306,
-     278
-    ],
-    [
-     1329,
-     282
-    ],
-    [
-     1361,
-     258
-    ],
-    [
-     1363,
-     242
-    ],
-    [
-     1440,
-     416
-    ],
-    [
-     1440,
-     422
-    ],
-    [
-     1474,
-     403
-    ],
-    [
-     1512,
-     413
-    ],
-    [
-     1546,
-     440
-    ],
-    [
-     1586,
-     386
-    ],
-    [
-     1608,
-     393
-    ],
-    [
-     1632,
-     368
-    ],
-    [
-     1680,
-     395
-    ],
-    [
-     1680,
-     397
-    ],
-    [
-     1726,
-     339
-    ],
-    [
-     1726,
-     332
-    ],
-    [
-     1737,
-     337
-    ],
-    [
-     1758,
-     344
-    ],
-    [
-     1765,
-     351
-    ],
-    [
-     1786,
-     343
-    ],
-    [
-     1796,
-     375
-    ],
-    [
-     1796,
-     349
-    ],
-    [
-     1800,
-     346
-    ],
-    [
-     1807,
-     344
-    ],
-    [
-     1874,
-     333
-    ],
-    [
-     1941,
-     361
-    ],
-    [
-     1959,
-     308
-    ],
-    [
-     2005,
-     276
-    ],
-    [
-     2035,
-     292
-    ],
-    [
-     2090,
-     163
-    ],
-    [
-     2097,
-     175
-    ],
-    [
-     2129,
-     193
-    ],
-    [
-     2182,
-     193
-    ],
-    [
-     2219,
-     181
-    ],
-    [
-     2304,
-     169
-    ],
-    [
-     2350,
-     114
-    ],
-    [
-     2369,
-     101
-    ],
-    [
-     2391,
-     99
-    ],
-    [
-     2432,
-     85
-    ],
-    [
-     2494,
-     103
-    ],
-    [
-     2551,
-     61
-    ],
-    [
-     2571,
-     50
-    ],
-    [
-     2592,
-     18
-    ],
-    [
-     2603,
-     38
-    ],
-    [
-     2625,
-     76
-    ],
-    [
-     2655,
-     97
-    ],
-    [
-     2678,
-     108
-    ],
-    [
-     2697,
-     91
-    ],
-    [
-     2698,
-     79
-    ],
-    [
-     2710,
-     67
-    ],
-    [
-     2762,
-     75
-    ],
-    [
-     2797,
-     75
-    ],
-    [
-     2867,
-     62
-    ],
-    [
-     2880,
-     73
-    ],
-    [
-     2942,
-     151
-    ],
-    [
-     3003,
-     183
-    ],
-    [
-     3026,
-     169
-    ],
-    [
-     3105,
-     209
-    ],
-    [
-     3119,
-     238
-    ],
-    [
-     3146,
-     262
-    ],
-    [
-     3162,
-     291
-    ],
-    [
-     3172,
-     356
-    ],
-    [
-     3234,
-     318
-    ],
-    [
-     3278,
-     131
-    ],
-    [
-     3285,
-     167
-    ],
-    [
-     3367,
-     205
-    ],
-    [
-     3424,
-     174
-    ],
-    [
-     3456,
-     130
-    ],
-    [
-     3472,
-     177
-    ],
-    [
-     3480,
-     162
-    ],
-    [
-     3489,
-     274
-    ],
-    [
-     3501,
-     313
-    ],
-    [
-     3537,
-     411
-    ],
-    [
-     3576,
-     379
-    ],
-    [
-     3576,
-     267
-    ],
-    [
-     3587,
-     607
-    ],
-    [
-     3591,
-     560
-    ],
-    [
-     3598,
-     997
-    ]
-   ],
-   "sc": [
-    [
-     0,
-     0,
-     0
-    ],
-    [
-     351,
-     3,
-     0
-    ],
-    [
-     867,
-     10,
-     0
-    ],
-    [
-     997,
-     10,
-     7
-    ],
-    [
-     1077,
-     17,
-     7
-    ],
-    [
-     1440,
-     17,
-     14
-    ],
-    [
-     1726,
-     20,
-     14
-    ],
-    [
-     2090,
-     26,
-     14
-    ],
-    [
-     2592,
-     33,
-     14
-    ],
-    [
-     2625,
-     33,
-     21
-    ],
-    [
-     3105,
-     33,
-     28
-    ],
-    [
-     3598,
-     33,
-     34
-    ]
-   ],
-   "final": false,
-   "detail": "End of 4th",
-   "homeScore": 34,
-   "awayScore": 33,
-   "state": "in",
-   "possession": null
-  }
+  "leaders": {}
  },
  "exact": {
-  "key": "13e63a7b803bcafe",
+  "key": "db4fc568e1479a88",
   "gameIds": [],
   "games": 0,
   "budgetSec": 180,
@@ -17337,18 +3915,6 @@
     "games": []
    },
    {
-    "id": "248",
-    "p": 0,
-    "first": 0,
-    "pWinOut": 0,
-    "clinched": false,
-    "eliminated": true,
-    "winOutGuaranteed": false,
-    "best": null,
-    "need": null,
-    "games": []
-   },
-   {
     "id": "12",
     "p": 0,
     "first": 0,
@@ -17361,7 +3927,7 @@
     "games": []
    },
    {
-    "id": "239",
+    "id": "248",
     "p": 0,
     "first": 0,
     "pWinOut": 0,
@@ -17397,31 +3963,7 @@
     "games": []
    },
    {
-    "id": "2116",
-    "p": 0,
-    "first": 0,
-    "pWinOut": 0,
-    "clinched": false,
-    "eliminated": true,
-    "winOutGuaranteed": false,
-    "best": null,
-    "need": null,
-    "games": []
-   },
-   {
-    "id": "277",
-    "p": 0,
-    "first": 0,
-    "pWinOut": 0,
-    "clinched": false,
-    "eliminated": true,
-    "winOutGuaranteed": false,
-    "best": null,
-    "need": null,
-    "games": []
-   },
-   {
-    "id": "2132",
+    "id": "239",
     "p": 0,
     "first": 0,
     "pWinOut": 0,
@@ -17445,7 +3987,7 @@
     "games": []
    },
    {
-    "id": "2628",
+    "id": "2116",
     "p": 0,
     "first": 0,
     "pWinOut": 0,
@@ -17457,7 +3999,7 @@
     "games": []
    },
    {
-    "id": "2306",
+    "id": "2132",
     "p": 0,
     "first": 0,
     "pWinOut": 0,
@@ -17481,7 +4023,43 @@
     "games": []
    },
    {
+    "id": "2628",
+    "p": 0,
+    "first": 0,
+    "pWinOut": 0,
+    "clinched": false,
+    "eliminated": true,
+    "winOutGuaranteed": false,
+    "best": null,
+    "need": null,
+    "games": []
+   },
+   {
+    "id": "277",
+    "p": 0,
+    "first": 0,
+    "pWinOut": 0,
+    "clinched": false,
+    "eliminated": true,
+    "winOutGuaranteed": false,
+    "best": null,
+    "need": null,
+    "games": []
+   },
+   {
     "id": "2305",
+    "p": 0,
+    "first": 0,
+    "pWinOut": 0,
+    "clinched": false,
+    "eliminated": true,
+    "winOutGuaranteed": false,
+    "best": null,
+    "need": null,
+    "games": []
+   },
+   {
+    "id": "2306",
     "p": 0,
     "first": 0,
     "pWinOut": 0,
@@ -17493,6 +4071,6 @@
     "games": []
    }
   ],
-  "computedAt": "2026-11-29T11:01Z"
+  "computedAt": "2026-12-18T02:31Z"
  }
 }
